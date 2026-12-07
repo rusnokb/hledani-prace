@@ -135,6 +135,14 @@
    "removed": 40,
    "web_targets": 626,
    "ai_calls": 81
+  },
+  {
+   "date": "2026-12-07",
+   "found": 337,
+   "new": 1,
+   "removed": 32,
+   "web_targets": 626,
+   "ai_calls": 69
   }
  ],
  "listings": {
@@ -194,7 +202,7 @@
    "reason": "Pozice speciálního pedagoga odpovídá pedagogickému zaměření, ale vyžaduje jiné doplňkové vzdělání.",
    "shift_risk": false,
    "scored_hash": "c581e0a007a0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -287,9 +295,10 @@
    "shift_risk": false,
    "scored_hash": "636ee1152606:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67299237": {
    "id": "upcr:67299237",
@@ -316,7 +325,7 @@
    "reason": "Pozice sociálního pracovníka vyžaduje oborové vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "08fe5769e17c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -346,7 +355,7 @@
    "reason": "Pozice v sociálních službách s přímou péčí a ošetřováním neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "2c0fb9f5ff11:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -376,7 +385,7 @@
    "reason": "Pomocné práce v sociálních službách jsou mimo její preferované zaměření.",
    "shift_risk": false,
    "scored_hash": "ec75e11f5136:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -406,7 +415,7 @@
    "reason": "Zdravotnická profese vyžaduje specifické zdravotnické vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "e76a3cdc54e1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -436,7 +445,7 @@
    "reason": "Pozice učitele anglického jazyka na SŠ, uchazečka nemá aprobaci pro cizí jazyky.",
    "shift_risk": false,
    "scored_hash": "9bb799b3574c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -466,7 +475,7 @@
    "reason": "Odborný výcvik pro řemeslné obory vyžaduje specifické výuční list v oboru a praxi.",
    "shift_risk": false,
    "scored_hash": "cc2934973384:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -496,7 +505,7 @@
    "reason": "Odborný výcvik elektro vyžaduje elektrotechnické vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "28703ba404fd:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -557,7 +566,7 @@
    "reason": "Pozice vedoucího menšího týmu v oblasti facility managementu odpovídá zkušenostem s vedením administrativy.",
    "shift_risk": false,
    "scored_hash": "ac819acce535:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -587,7 +596,7 @@
    "reason": "Administrativní pozice na poště dobře odpovídá jejím administrativním zkušenostem a zkrácenému úvazku.",
    "shift_risk": false,
    "scored_hash": "d259e1831b63:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -741,7 +750,7 @@
    "reason": "Pozice odpovídá její dlouholeté praxi fakturantky a administrativní zkušenosti, chybí však stavební zaměření.",
    "shift_risk": false,
    "scored_hash": "02761191d929:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -802,7 +811,7 @@
    "reason": "Jde o manuální a technickou údržbářskou práci, která neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "02b3b568db75:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1018,7 +1027,7 @@
    "reason": "Jedná se o manuální práci s krmným hmyzem, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "2dbe1f6cbf99:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1048,7 +1057,7 @@
    "reason": "Jde o manuální pozici v chovu hmyzu, což neodpovídá jejím preferencím.",
    "shift_risk": false,
    "scored_hash": "6f60007c1008:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1109,7 +1118,7 @@
    "reason": "Pozice obnáší práci s hotovostí a administrativu, což odpovídá jejím administrativním zkušenostem.",
    "shift_risk": false,
    "scored_hash": "8b1b8c900daa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1139,7 +1148,7 @@
    "reason": "Pozice zahrnuje aktivní prodej a telefonickou akvizici, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "0da3c9265b3a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1200,7 +1209,7 @@
    "reason": "Jde o úklidovou práci, kterou uchazečka výslovně odmítá.",
    "shift_risk": true,
    "scored_hash": "5288e3044709:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1385,7 +1394,7 @@
    "reason": "Běžná administrativní pozice na jednu směnu v Havířově přesně odpovídá jejím požadavkům a praxi.",
    "shift_risk": false,
    "scored_hash": "d5e44a5a1212:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1415,7 +1424,7 @@
    "reason": "Jde o předškolní vzdělávání v lesní mateřské škole, což neodpovídá její aprobaci pro 2. stupeň ZŠ.",
    "shift_risk": false,
    "scored_hash": "804fd113f41d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1476,7 +1485,7 @@
    "reason": "Účetní v příspěvkové organizaci, uchazečka má administrativní a ekonomické zázemí, ale chybí komplexní účetní praxe.",
    "shift_risk": false,
    "scored_hash": "b45c68918615:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1537,7 +1546,7 @@
    "reason": "Pozice odpovídá její dlouholeté praxi fakturantky a administrativní zkušenosti.",
    "shift_risk": false,
    "scored_hash": "9fce793533a9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1567,7 +1576,7 @@
    "reason": "Odborný výcvik elektro vyžaduje strojírenské či elektro vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "6c90434d7dc5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1597,7 +1606,7 @@
    "reason": "Odborný výcvik elektro vyžaduje specifickou odbornou kvalifikaci v oboru elektro.",
    "shift_risk": false,
    "scored_hash": "8c295902a163:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1627,7 +1636,7 @@
    "reason": "Manuální a gastro pozice kuchaře odporuje preferencím uchazečky.",
    "shift_risk": false,
    "scored_hash": "f135295d502e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1657,7 +1666,7 @@
    "reason": "Jde o manuální výdej stravy, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "7071a84a33cc:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1749,7 +1758,7 @@
    "reason": "Pozice praktické sestry vyžaduje zdravotnické vzdělání a praxi, což nesplňuje.",
    "shift_risk": false,
    "scored_hash": "6ed0f8dc248f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1779,7 +1788,7 @@
    "reason": "Gastro pozice kuchaře odporuje požadavkům uchazečky.",
    "shift_risk": false,
    "scored_hash": "e9ba118450fa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1809,7 +1818,7 @@
    "reason": "Aktivizační pracovník souvisí s volnočasovými aktivitami, ale nespadá přímo do jejích preferencí.",
    "shift_risk": false,
    "scored_hash": "0985a7fd5394:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1932,7 +1941,7 @@
    "reason": "Všeobecná účetní velmi dobře odpovídá její dlouholeté administrativní a fakturační praxi.",
    "shift_risk": false,
    "scored_hash": "38c16f0939b2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1962,7 +1971,7 @@
    "reason": "Učitelka na 1. stupni ZŠ neodpovídá její aprobaci pro 2. stupeň (matematika-technická výchova).",
    "shift_risk": false,
    "scored_hash": "1ceee4ac8b51:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -1992,7 +2001,7 @@
    "reason": "Pozice vyžaduje VŠ speciální pedagogika, kterou uchazečka nemá (má učitelství pro 2. stupeň).",
    "shift_risk": false,
    "scored_hash": "dd8aed368113:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2022,7 +2031,7 @@
    "reason": "Uchazečka má aprobaci pro 2. stupeň ZŠ, tato pozice je na 1. stupni ZŠ.",
    "shift_risk": false,
    "scored_hash": "227bc4dad546:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2393,7 +2402,7 @@
    "reason": "Jedná se o pozici v mezinárodním obchodu, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "c2c50975a608:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2455,9 +2464,10 @@
    "shift_risk": false,
    "scored_hash": "804dfc308457:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67279661": {
    "id": "upcr:67279661",
@@ -2515,7 +2525,7 @@
    "reason": "Pozice odpovídá jejím dlouholetým zkušenostem s fakturací a administrativou.",
    "shift_risk": false,
    "scored_hash": "f88ac6edc0b4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2638,7 +2648,7 @@
    "reason": "Mzdové účetnictví na zkrácený úvazek nebo DPP odpovídá jejím administrativním zkušenostem.",
    "shift_risk": false,
    "scored_hash": "1a96756c741e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2699,7 +2709,7 @@
    "reason": "Aprobace ČJ/AJ/TV na SŠ pro speciální obory neodpovídá její aprobaci M-TV.",
    "shift_risk": false,
    "scored_hash": "7acbec28c6a2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2729,7 +2739,7 @@
    "reason": "Strojírenské předměty na SŠ vyžadují odborné technické vzdělání, které nemá.",
    "shift_risk": false,
    "scored_hash": "3cf51feebfcb:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2759,7 +2769,7 @@
    "reason": "Pozice vychovatelky odpovídá jejím preferencím v oblasti školství.",
    "shift_risk": false,
    "scored_hash": "1965ba4a142b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2789,7 +2799,7 @@
    "reason": "Požaduje humanitní předměty, což neodpovídá její aprobaci matematika-technická výchova.",
    "shift_risk": false,
    "scored_hash": "d0d29225e757:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2819,7 +2829,7 @@
    "reason": "Administrativní a sociální agenda v dětském domově částečně odpovídá jejímu profilu.",
    "shift_risk": false,
    "scored_hash": "a0a1cd550168:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2880,7 +2890,7 @@
    "reason": "Strojírenské předměty na SŠ vyžadují odbornou středoškolskou či vysokoškolskou specializaci.",
    "shift_risk": false,
    "scored_hash": "32f5ee4eb1ce:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2910,7 +2920,7 @@
    "reason": "Pozice rozpočtáře ve stavebnictví vyžaduje specifickou odbornou praxi, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "37ad552eb8c5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -2940,7 +2950,7 @@
    "reason": "Uchazečka má dlouhou praxi s fakturací a administrativou, ale chybí jí přímá hlubší praxe s komplexním účetnictvím a mezdami.",
    "shift_risk": false,
    "scored_hash": "52e8b63d52e0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3001,7 +3011,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "0c753ad6f5e2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3062,7 +3072,7 @@
    "reason": "Pozice školního psychologa vyžaduje magisterské studium psychologie, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "5efa3b463958:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3093,9 +3103,10 @@
    "shift_risk": false,
    "scored_hash": "f5dd5b198e08:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67262380": {
    "id": "upcr:67262380",
@@ -3339,7 +3350,7 @@
    "reason": "Pozice lékaře na interním oddělení vyžaduje vystudovanou všeobecné lékařství.",
    "shift_risk": false,
    "scored_hash": "f3277c6ce22c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3392,7 +3403,7 @@
    "reason": "Jedná se o manuální řidičskou pozici, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "2787998894b6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3418,7 +3429,7 @@
    "reason": "Jde o manuální a dělnickou pozici mechanika, což neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "439520edcc3c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3444,7 +3455,7 @@
    "reason": "Pozice strojníka stavebních strojů spadá mezi manuální a dělnické práce.",
    "shift_risk": false,
    "scored_hash": "5b4bd25ff5ba:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3470,7 +3481,7 @@
    "reason": "Výškový pracovník je manuální a řemeslná pozice, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "c5dbf2d4b9c2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3760,7 +3771,7 @@
    "reason": "Pozice vyžaduje manuální zručnost a údržbu, což odporuje profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "d73bc603b68c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3786,7 +3797,7 @@
    "reason": "Administrativní a recepční práce, ale směny zahrnují víkendy a pozice je určena pro OZP.",
    "shift_risk": true,
    "scored_hash": "16df21338819:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3812,7 +3823,7 @@
    "reason": "Jedná se o manuální práci ve výrobě (balení), což uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "0049a22086a1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3838,7 +3849,7 @@
    "reason": "Jde o čistě manuální dělnickou pozici zámečníka, což nevyhovuje profilu.",
    "shift_risk": false,
    "scored_hash": "c0d051a44dd7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3864,7 +3875,7 @@
    "reason": "Požaduje specializované technické vzdělání v IT a programování, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "aa19054f578b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3890,7 +3901,7 @@
    "reason": "Pozice projektanta slaboproudu vyžaduje specifické elektrotechnické vzdělání a vyhlášku.",
    "shift_risk": false,
    "scored_hash": "eae1cc25333d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3970,7 +3981,7 @@
    "reason": "Pozice údržby je manuálního a technického charakteru ve výrobním prostředí, což uchazečka nechce.",
    "shift_risk": false,
    "scored_hash": "bd277464d887:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -3996,7 +4007,7 @@
    "reason": "Skladnická pozice představuje manuální práci, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "58e900e020af:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4022,7 +4033,7 @@
    "reason": "Operátor výroby je manuální výrobní pozice, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "90bcbefff336:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4048,7 +4059,7 @@
    "reason": "Obráběč kovů je manuální a dělnická pozice.",
    "shift_risk": false,
    "scored_hash": "fe785be72402:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4074,7 +4085,7 @@
    "reason": "Svářeč je manuální řemeslná pozice.",
    "shift_risk": false,
    "scored_hash": "9234cbfe2e94:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4100,7 +4111,7 @@
    "reason": "Provozní zámečník je manuální a dělnická práce.",
    "shift_risk": false,
    "scored_hash": "c754e200542e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4126,7 +4137,7 @@
    "reason": "Strojní zámečník je manuální řemeslná pozice.",
    "shift_risk": false,
    "scored_hash": "61fca6727ed2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4152,7 +4163,7 @@
    "reason": "Jde o manuální a dělnickou pozici montéra, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "505fcfe529b9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4178,7 +4189,7 @@
    "reason": "Technická a montážní pozice vyžadující cestování, což neodpovídá jejímu zaměření na administrativu či školství.",
    "shift_risk": true,
    "scored_hash": "b83f53684d77:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4204,7 +4215,7 @@
    "reason": "Jedná se o manuální a výrobní pozici obráběče kovů, kterou uchazečka nechce.",
    "shift_risk": false,
    "scored_hash": "1beea40e9763:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4230,7 +4241,7 @@
    "reason": "Pozice svářeče je manuální výrobní práce, což neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "87008f20c55c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4256,7 +4267,7 @@
    "reason": "Jde o dělnickou a manuální pozici provozního zámečníka, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "ed5f1b5eb5fa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4282,7 +4293,7 @@
    "reason": "Pozice strojního zámečníka je manuální práce ve výrobě, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "494f0c1feb9d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4308,7 +4319,7 @@
    "reason": "Jedná se o manuální montážní pozici, která nesplňuje požadavky uchazečky.",
    "shift_risk": false,
    "scored_hash": "ba8096f75352:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4334,7 +4345,7 @@
    "reason": "Pozice vedoucího zakázek vyžaduje technické vzdělání a praxi ve stavebnictví či montážích, které postrádá.",
    "shift_risk": false,
    "scored_hash": "788c4ec4f6e6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4360,7 +4371,7 @@
    "reason": "Pozice ve výrobě s nepřetržitým a směnným provozem, což uchazečka výslovně odmítá.",
    "shift_risk": true,
    "scored_hash": "228a76261310:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4386,7 +4397,7 @@
    "reason": "Jedná se o směnný provoz a fyzickou práci ve skladu, kterou uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "16da892ca76a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4412,7 +4423,7 @@
    "reason": "Skladnická pozice spojená s fyzickou manipulací a manuální prací, což uchazečka nechce.",
    "shift_risk": false,
    "scored_hash": "1ddf7ecc984e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4438,7 +4449,7 @@
    "reason": "Pozice v gastro provozu a potravinářské výrobě, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "860113c8df16:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4464,7 +4475,7 @@
    "reason": "Jde o manuální a výrobní práci v přípravně, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "fff4b458d2b0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4490,7 +4501,7 @@
    "reason": "Jedná se o dvousměnný provoz a manuální práci, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "a49499683b21:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4650,7 +4661,7 @@
    "reason": "Jde o manuální a dělnickou pozici v hutní výrobě, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "3edff78cc319:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4676,7 +4687,7 @@
    "reason": "Projektant vzduchotechniky vyžaduje specializované VŠ/SŠ vzdělání TZB, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "377b1ec14515:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4702,7 +4713,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "fc30c2e7781d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4728,7 +4739,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "7ea4f11b76d6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4754,7 +4765,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "ef70a146e52d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4780,7 +4791,7 @@
    "reason": "Pozice zdravotní sestry je zdravotnická práce, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "41a51eb7bbf5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4806,7 +4817,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "5e2ce567a6b8:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4832,7 +4843,7 @@
    "reason": "Pozice zdravotní sestry je zdravotnická práce, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "76a30dd1fe3d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4858,7 +4869,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "e8edd4e36bf5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4884,7 +4895,7 @@
    "reason": "Zdravotnická pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "ba45996ba2ec:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4910,7 +4921,7 @@
    "reason": "Servisní technik laserových zařízení vyžaduje specifickou elektrotechnickou vyhlášku a zaměření, chybí praxe.",
    "shift_risk": false,
    "scored_hash": "54edfdd6f650:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -4936,7 +4947,7 @@
    "reason": "Jde o manuální a výrobní pozici, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "4beac6f8de99:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5092,7 +5103,7 @@
    "reason": "Jedná se o manuální výrobní práci, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "655b0a0c8dd6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5118,7 +5129,7 @@
    "reason": "Pozice stavbyvedoucího vyžaduje specifické stavební vzdělání a praxi, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "5f7830744aaf:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5249,7 +5260,7 @@
    "reason": "Jedná se o víkendovou brigádu v gastro provozu, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "d28f06f52763:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5275,7 +5286,7 @@
    "reason": "Gastro pozice kuchaře, kterou uchazečka výslovně nechce.",
    "shift_risk": false,
    "scored_hash": "6a983e67d11b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5409,7 +5420,7 @@
    "reason": "Pozice nákupčí částečně odpovídá administrativnímu a ekonomickému profilu, ale chybí bližší specifikace náplně práce.",
    "shift_risk": false,
    "scored_hash": "87f266499905:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5435,7 +5446,7 @@
    "reason": "Pozice prodavačky v maloobchodě představuje prodej a obvykle i sménný provoz, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "241711883792:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5893,7 +5904,7 @@
    "reason": "Směnový provoz je v rozporu s požadavkem na jednosměnný nebo pružný režim.",
    "shift_risk": true,
    "scored_hash": "928993d839a5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5919,7 +5930,7 @@
    "reason": "Pomocný pracovník ve výrobě je manuální pozice, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "82b3b326137c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -5972,7 +5983,7 @@
    "reason": "Strojník ve výrobě spadá pod výrobní a dělnické pozice.",
    "shift_risk": false,
    "scored_hash": "32057bcdb747:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6160,7 +6171,7 @@
    "reason": "Manuální a dělnická pozice v provozu, což odporuje požadavkům uchazečky.",
    "shift_risk": true,
    "scored_hash": "a534c6b4f27d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6186,7 +6197,7 @@
    "reason": "Dělnická a výrobní práce, kterou uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "9a550dfc55d2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6212,7 +6223,7 @@
    "reason": "Manuální svářečská pozice nevyhovuje profilu uchazečky.",
    "shift_risk": true,
    "scored_hash": "f581cdb8074c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6238,7 +6249,7 @@
    "reason": "Výrobní a strojní pozice, uchazečka odmítá manuální práci.",
    "shift_risk": true,
    "scored_hash": "b2344b9be5f4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6264,7 +6275,7 @@
    "reason": "Manuální řemeslná pozice, kterou uchazečka nehledá.",
    "shift_risk": true,
    "scored_hash": "f5b7816837a7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6290,7 +6301,7 @@
    "reason": "Obráběčská pozice ve výrobě, nesplňuje požadavky na zaměření.",
    "shift_risk": true,
    "scored_hash": "293b13f9faf9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6316,7 +6327,7 @@
    "reason": "Manuální práce v provozu neodpovídá zaměření uchazečky.",
    "shift_risk": true,
    "scored_hash": "630942946e9c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6342,7 +6353,7 @@
    "reason": "Stavební řemeslná práce, uchazečka odmítá manuální pozice.",
    "shift_risk": false,
    "scored_hash": "596956495270:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6368,7 +6379,7 @@
    "reason": "Manuální stavební pozice, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "841b072273c3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6907,7 +6918,7 @@
    "reason": "Administrativní pozice v kontaktu se zákazníky, ale požadavek na elektro obor a angličtinu jí zcela nesedí.",
    "shift_risk": false,
    "scored_hash": "75d58f220215:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6960,7 +6971,7 @@
    "reason": "Administrativa a nákup, avšak požadavek na elektro vzdělání a angličtinu neodpovídá její aprobaci.",
    "shift_risk": false,
    "scored_hash": "b5a5fe8ca325:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -6986,7 +6997,7 @@
    "reason": "Technická a údržbářská pozice v protipožárních systémech neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "b281e74deb51:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7173,7 +7184,7 @@
    "reason": "Jde o manuální dělnickou pozici svářeče, kterou uchazečka vysloveně nechce.",
    "shift_risk": false,
    "scored_hash": "9eb34728266d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7199,7 +7210,7 @@
    "reason": "Obchodní referent může obsahovat prodejní či akviziční prvky, kterým se chce uchazečka vyhnout.",
    "shift_risk": false,
    "scored_hash": "b16f989e5fa3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7225,7 +7236,7 @@
    "reason": "Jde o řidiče a fyzicky náročnou práci s barely, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "dd0ede59e0f6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7359,7 +7370,7 @@
    "reason": "Inženýrská pozice v automotive vyžaduje odpovídající technické vzdělání a praxi.",
    "shift_risk": false,
    "scored_hash": "f0225d55e77a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7520,7 +7531,7 @@
    "reason": "Pozice obsahuje střídavé směny, což uchazečka výslovně odmítá.",
    "shift_risk": true,
    "scored_hash": "b20323b0c852:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7546,7 +7557,7 @@
    "reason": "Pozice obchodního zástupce (Business Development) v zahraničí neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "774afbbb3ac0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7573,9 +7584,10 @@
    "shift_risk": false,
    "scored_hash": "16613eb6386f:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:27424481:726e412628": {
    "id": "web:27424481:726e412628",
@@ -7598,7 +7610,7 @@
    "reason": "Jde o vedoucí inženýrskou pozici, navíc s vysokými nároky na manažerskou praxi, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "3758aa990f42:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7651,7 +7663,7 @@
    "reason": "Pozice EHS inženýra v Číně zcela neodpovídá profilu ani místu působení uchazečky.",
    "shift_risk": false,
    "scored_hash": "7c7c6fa69cc9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7677,7 +7689,7 @@
    "reason": "Práce operátora v zabezpečovacích systémech může obnášet směnný provoz, který uchazečka nechce.",
    "shift_risk": true,
    "scored_hash": "4e5ac2493d34:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7703,7 +7715,7 @@
    "reason": "Pozice domovníka představuje manuální práci, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "a2bb96e7ae1a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7729,7 +7741,7 @@
    "reason": "Pozice odpovídá požadavkům na administrativu a recepci, uchazečka má odpovídající praxi.",
    "shift_risk": false,
    "scored_hash": "de06de2652aa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7755,7 +7767,7 @@
    "reason": "Jedná se o výjezdovou skupinu a ostrahu, což představuje nepřetržitý nebo směnný provoz.",
    "shift_risk": true,
    "scored_hash": "c020f3d33d7d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7781,7 +7793,7 @@
    "reason": "Pozice servisního technika vyžaduje manuální a technickou práci v terénu, což uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "75925805ee7c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7807,7 +7819,7 @@
    "reason": "Strážní služba obvykle obnáší směnný a nepřetržitý provoz, což je v rozporu s preferencemi.",
    "shift_risk": true,
    "scored_hash": "b0ff1617bc4f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7887,7 +7899,7 @@
    "reason": "Jedná se o obchodní pozici, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "1dc463e43cf9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -7967,7 +7979,7 @@
    "reason": "Pozice elektrikáře vyžaduje výuční list a elektro praxi, navíc se jedná o výrobní prostředí.",
    "shift_risk": true,
    "scored_hash": "1ab7066fa92d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8020,7 +8032,7 @@
    "reason": "Technik elektro údržby je pozice vyžadující odbornou elektro kvalifikaci.",
    "shift_risk": false,
    "scored_hash": "90dd31a2b943:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8046,7 +8058,7 @@
    "reason": "Vedoucí personálního oddělení přesahuje její dosavadní řídící praxi a chybí zde angličtina.",
    "shift_risk": false,
    "scored_hash": "e98afa0615a7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8099,7 +8111,7 @@
    "reason": "Pozice inspektora kvality ve výrobě neodpovídá jejímu profilu.",
    "shift_risk": false,
    "scored_hash": "d59d82b76126:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8152,7 +8164,7 @@
    "reason": "Technik elektro údržby vyžaduje specifické technické vzdělání.",
    "shift_risk": false,
    "scored_hash": "90dd31a2b943:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8178,7 +8190,7 @@
    "reason": "Vedoucí pozice v HR a požadavek na angličtinu neodpovídají jejímu profilu.",
    "shift_risk": false,
    "scored_hash": "b8bb4b583572:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8231,7 +8243,7 @@
    "reason": "Práce inspektora kvality probíhá ve výrobní lince, což je manuální práce.",
    "shift_risk": true,
    "scored_hash": "d59d82b76126:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8284,7 +8296,7 @@
    "reason": "Pozice vedoucího stavby vyžaduje stavební VŠ vzdělání a odpovídající praxi, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "f25194cb4fb9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8310,7 +8322,7 @@
    "reason": "Pozice koordinátora výroby vyžaduje technickou VŠ a angličtinu, což neodpovídá jejímu profilu.",
    "shift_risk": false,
    "scored_hash": "d7b23bc04149:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8444,7 +8456,7 @@
    "reason": "Pozice detektiva v supermarketu nesplňuje žádná kritéria uchazečky a často obnáší směnný provoz.",
    "shift_risk": true,
    "scored_hash": "436a205bdf47:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8470,7 +8482,7 @@
    "reason": "Práce strážného je ostraha objektů, často ve směnném provozu, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "7ca385e0a89a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8496,7 +8508,7 @@
    "reason": "Pozice strážného psovoda je bezpečnostní služba často ve směnném provozu, zcela mimo profil uchazečky.",
    "shift_risk": true,
    "scored_hash": "53018bb188f8:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8522,7 +8534,7 @@
    "reason": "Jde o manuální a technickou stavební pozici na železnici, která neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "4b3ba736aeba:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8548,7 +8560,7 @@
    "reason": "Pozice rozpočtáře v stavebnictví vyžaduje specifickou odbornou praxi, kterou uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "76ab0c440c2c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8628,7 +8640,7 @@
    "reason": "Technická specialistka na Slovensku, vyžaduje časté cestování nebo pobyt mimo region.",
    "shift_risk": false,
    "scored_hash": "737759d3f9b0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8681,7 +8693,7 @@
    "reason": "Manuální montáž ocelových konstrukcí neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "73db8044c14c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8707,7 +8719,7 @@
    "reason": "Svářečská pozice je manuální prací, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "f4f10ba0f3ab:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8733,7 +8745,7 @@
    "reason": "Obsluha strojů je výrobní a manuální pozice, kterou uchazečka nechce.",
    "shift_risk": false,
    "scored_hash": "e108430aef0b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8759,7 +8771,7 @@
    "reason": "Obrábění kovů je manuální a výrobní pozice, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "1b5e3c4bb17b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8785,7 +8797,7 @@
    "reason": "Strojní zámečnictví je manuální práce, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "1553ef6d8ec6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8811,7 +8823,7 @@
    "reason": "Příprava výroby a zpracování dokumentace částečně odpovídá administrativním zkušenostem uchazečky.",
    "shift_risk": false,
    "scored_hash": "95f18a21acc1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8837,7 +8849,7 @@
    "reason": "Obsluha tryskacího zařízení je výrobní a manuální práce.",
    "shift_risk": false,
    "scored_hash": "370253598576:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8863,7 +8875,7 @@
    "reason": "Pozice účetní odpovídá administrativní praxi uchazečky a jejím zkušenostem s fakturací.",
    "shift_risk": false,
    "scored_hash": "eec4f984f9fd:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8941,7 +8953,7 @@
    "reason": "Pozice softwarového vývojáře vyžaduje hluboké IT vzdělání a zkušenosti s programováním.",
    "shift_risk": false,
    "scored_hash": "174ae3e9eee1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -8967,7 +8979,7 @@
    "reason": "Jedná se o manuální skladovou a doplňkovou práci, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "8b8000d3c32e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9155,7 +9167,7 @@
    "reason": "Jde o manuální a výrobní pozici lakýrníka, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "0d8056128b23:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9181,7 +9193,7 @@
    "reason": "Pozice elektrikáře v údržbě je manuální a technická práce mimo její obor.",
    "shift_risk": false,
    "scored_hash": "83584c70b477:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9207,7 +9219,7 @@
    "reason": "Svářeč kovů je čistě manuální a dělnická pozice.",
    "shift_risk": false,
    "scored_hash": "fd4bb482e7b5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9233,7 +9245,7 @@
    "reason": "Modelář ve slévárenství je spíše technická či řemeslná pozice mimo její hlavní zaměření.",
    "shift_risk": false,
    "scored_hash": "dccdbe018be2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9259,7 +9271,7 @@
    "reason": "Slévárenský pracovník je těžká dělnická práce, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "fbd5694b25b4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9339,7 +9351,7 @@
    "reason": "Pozice kuchaře spadá do gastra, které uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "46f4bd292c97:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9365,7 +9377,7 @@
    "reason": "Pozice číšníka spadá do gastra, které uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "ce54a9cbde06:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9391,7 +9403,7 @@
    "reason": "Recepční odpovídá administrativním požadavkům, ale místo v Beskydech je dál od bydliště.",
    "shift_risk": false,
    "scored_hash": "5cafeeed2426:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9417,7 +9429,7 @@
    "reason": "Pozice pokojské spadá do úklidových prací, které uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "23689b4b2704:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -9443,7 +9455,7 @@
    "reason": "Pozice údržbáře je manuální prací, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "7db4cab99e76:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10248,7 +10260,7 @@
    "reason": "Pozice řidiče nákladního vozidla je v rozporu s preferencemi uchazečky.",
    "shift_risk": false,
    "scored_hash": "6d86b7f7cdc3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10274,7 +10286,7 @@
    "reason": "Pozice mechanika je čistě manuální a výrobní práce.",
    "shift_risk": false,
    "scored_hash": "f0358ac68ec4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10327,7 +10339,7 @@
    "reason": "Pozice v sociálních službách neodpovídá pedagogickému ani administrativnímu zaměření uchazečky.",
    "shift_risk": true,
    "scored_hash": "78e6b2037fec:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10353,7 +10365,7 @@
    "reason": "Jedná se o krátkodobou sezónní brigádu se odpoledním provozem, což neodpovídá dlouhodobému hledání stabilního zaměstnání.",
    "shift_risk": false,
    "scored_hash": "ed6dc78a6a7f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10379,7 +10391,7 @@
    "reason": "Vedení plavecké výuky odpovídá zájmu o sport a pedagogické praxi, jde však o krátkodobou DPP dopoledne.",
    "shift_risk": false,
    "scored_hash": "564a84973b9d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10405,7 +10417,7 @@
    "reason": "Manuální a výrobní pozice CNC operátora, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "92eefefd8e46:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10431,7 +10443,7 @@
    "reason": "Výrobní a strojírenská pozice v dělnickém provozu neodpovídá profilu.",
    "shift_risk": false,
    "scored_hash": "0207bbcf56d1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10457,7 +10469,7 @@
    "reason": "Výrobní pozice CNC seřizovače je manuálního charakteru.",
    "shift_risk": false,
    "scored_hash": "4982c0f0ca08:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10483,7 +10495,7 @@
    "reason": "Dělnická a řemeslná pozice údržbáře/elektrikáře je pro uchazečku nevhodná.",
    "shift_risk": false,
    "scored_hash": "01f7c61d8782:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10509,7 +10521,7 @@
    "reason": "Jde o manuální a technickou výrobní pozici CNC programátora, což uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "82e361104ddd:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10535,7 +10547,7 @@
    "reason": "Pozice stavbyvedoucího v rekultivacích je stavebně-technického charakteru mimo profil uchazečky.",
    "shift_risk": false,
    "scored_hash": "5a280f9b77d4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10561,7 +10573,7 @@
    "reason": "Pozice projektanta v pozemním stavitelství neodpovídá pedagogickému ani administrativnímu profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "655d827d4bd6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10668,7 +10680,7 @@
    "reason": "Práce v sociálních službách představuje přímou obslužnou péči a nerovnoměrnou pracovní dobu.",
    "shift_risk": true,
    "scored_hash": "d73eb8874786:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10694,7 +10706,7 @@
    "reason": "Pozice všeobecné sestry vyžaduje specifické zdravotnické vzdělání, které uchazečka nemá.",
    "shift_risk": true,
    "scored_hash": "928ddeb923da:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10720,7 +10732,7 @@
    "reason": "Pozice kuchaře spadá do gastronomie, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "7c868927b4d9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -10960,7 +10972,7 @@
    "reason": "Jedná se o manuální práci v sociálních službách, kterou uchazečka výslovně odmítá.",
    "shift_risk": true,
    "scored_hash": "b94d046a8000:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11013,7 +11025,7 @@
    "reason": "Zdravotnická pozice sestry neodpovídá vzdělání ani zaměření uchazečky.",
    "shift_risk": true,
    "scored_hash": "fc3a6af7dfa5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11039,7 +11051,7 @@
    "reason": "Pozice všeobecné sestry vyžaduje specifické zdravotnické vzdělání a praxi, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "60491573788a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11065,7 +11077,7 @@
    "reason": "Lékařská pozice vyžaduje vystudovanou medicínu, což neodpovídá profilu.",
    "shift_risk": false,
    "scored_hash": "6f87206e8557:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11091,7 +11103,7 @@
    "reason": "Pozice vyžaduje dvanáctihodinové denní a noční směny ve zdravotnictví, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "53886871ca86:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11144,7 +11156,7 @@
    "reason": "Zdravotnická pozice pro sestry v intenzivní péči, uchazečka nesplňuje kvalifikaci.",
    "shift_risk": false,
    "scored_hash": "5aa5d00baa7d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11170,7 +11182,7 @@
    "reason": "Lékařské rezidenční místo, zcela mimo obor uchazečky.",
    "shift_risk": false,
    "scored_hash": "53fa288536f1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11196,7 +11208,7 @@
    "reason": "Vrchní sestra je zdravotnická a manažerská pozice vyžadující odborné zdravotnické vzdělání.",
    "shift_risk": false,
    "scored_hash": "2757b7ad3ab1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11222,7 +11234,7 @@
    "reason": "Pozice lékaře vyžaduje specifické lékařské vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "31751af8afe3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11248,7 +11260,7 @@
    "reason": "Pozice psychologa vyžaduje specifické VŠ vzdělání v oboru psychologie.",
    "shift_risk": false,
    "scored_hash": "45f08e495051:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11301,7 +11313,7 @@
    "reason": "Jedná se o manuální pozici ve stravovacím provozu, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "a85815879e91:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11327,7 +11339,7 @@
    "reason": "Pozice praktického lékaře vyžaduje vystudovanou medicínu.",
    "shift_risk": false,
    "scored_hash": "5814f2f5ecae:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11380,7 +11392,7 @@
    "reason": "Pozice lékaře vyžaduje lékařskou fakultu.",
    "shift_risk": false,
    "scored_hash": "3e57bb5b8902:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11487,7 +11499,7 @@
    "reason": "Práce v sociálních službách s přímou péčí plně neodpovídá jejím preferencím.",
    "shift_risk": false,
    "scored_hash": "3ef052e32486:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11594,7 +11606,7 @@
    "reason": "Práce v přímé obslužné péči neodpovídá preferovanému zaměření na školství či administrativu.",
    "shift_risk": false,
    "scored_hash": "57a86206ddfa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11717,19 +11729,18 @@
    "contract": "",
    "url": "https://www.doubrava.cz/cs/hledame-knihovnika-knihovnici-do-nasi-knihovny/3709-r-8",
    "source_url": "https://www.doubrava.cz/cs",
-   "description": "Máte rádi knihy, práci s lidmi, klidné a příjemné prostředí knihovny? Přidejte se k nám.",
-   "content_hash": "edd8ea8ea4db",
-   "first_seen": "2026-11-12",
+   "description": "Hledáme nového kolegu nebo kolegyni na pozici knihovníka či knihovnice do obecní knihovny. Požadujeme vztah ke knihám, práci s lidmi a schopnost zajišťovat provoz v klidném a příjemném prostředí knihovny.",
+   "content_hash": "16be087dc9c3",
+   "first_seen": "2026-12-07",
    "score": 7,
    "category": "Veřejná správa",
    "reason": "Práce v knihovně odpovídá požadavkům na kulturní instituce a veřejnou správu.",
    "shift_risk": false,
-   "scored_hash": "edd8ea8ea4db:2",
-   "last_seen": "2026-11-12",
-   "missing_runs": 2,
-   "status": "removed",
-   "is_new": false,
-   "removed_on": "2026-11-19"
+   "scored_hash": "16be087dc9c3:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": true
   },
   "web:00562424:46caa4b298": {
    "id": "web:00562424:46caa4b298",
@@ -11753,9 +11764,10 @@
    "shift_risk": false,
    "scored_hash": "f776d3fbfe9b:2",
    "last_seen": "2026-11-16",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00297046:b131f88a76": {
    "id": "web:00297046:b131f88a76",
@@ -11770,15 +11782,15 @@
    "contract": "",
    "url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/beskydsky-pivovarek-hleda-posily-do-tymu-3327cs.html",
    "source_url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/",
-   "description": "Beskydský pivovárek hledá posily do týmu na pozice číšníci, na úklid, pomoc v kuchyni.",
-   "content_hash": "47dabe896f91",
+   "description": "Beskydský pivovárek hledá posily do týmu na pozice číšníky, na úklid a pomoc v kuchyni.",
+   "content_hash": "f943360c3a1f",
    "first_seen": "2026-10-18",
    "score": 0,
    "category": "Jiné",
    "reason": "Gastro a úklidové pozice jsou v rozporu s požadavky uchazečky.",
    "shift_risk": false,
-   "scored_hash": "47dabe896f91:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "f943360c3a1f:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11796,15 +11808,15 @@
    "contract": "",
    "url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/uklid-zeleznicni-stanice-ve-meste-frydlant-nad-ostravici-3321cs.html",
    "source_url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/",
-   "description": "Nabídka úklidu železniční stanice ve městě Frýdlant nad Ostravicí.",
-   "content_hash": "df2496dac1e8",
+   "description": "Pracovní pozice zaměřená na úklid železniční stanice ve městě Frýdlant nad Ostravicí.",
+   "content_hash": "7bb565766ad8",
    "first_seen": "2026-10-18",
    "score": 1,
    "category": "Jiné",
    "reason": "Úklidové práce neodpovídají profilu a zaměření uchazečky.",
    "shift_risk": false,
-   "scored_hash": "df2496dac1e8:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "7bb565766ad8:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11831,9 +11843,10 @@
    "shift_risk": false,
    "scored_hash": "9f59f8c533d6:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00296643:b7fbbdfac3": {
    "id": "web:00296643:b7fbbdfac3",
@@ -11936,7 +11949,7 @@
    "reason": "Učitelka 1. stupně neodpovídá její aprobaci pro 2. stupeň ZŠ.",
    "shift_risk": false,
    "scored_hash": "ee5c058eaa34:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -11962,7 +11975,7 @@
    "reason": "Učitelka anglického jazyka, pro kterou nemá příslušnou aprobaci.",
    "shift_risk": false,
    "scored_hash": "931bced403ca:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12015,7 +12028,7 @@
    "reason": "Nejasná pozice v průmyslovém podniku, hrozí riziko provozu.",
    "shift_risk": true,
    "scored_hash": "d0d43aa62b05:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12041,7 +12054,7 @@
    "reason": "Nejasná pozice v energetice, hrozí riziko provozu.",
    "shift_risk": true,
    "scored_hash": "17e21d378d6b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12067,7 +12080,7 @@
    "reason": "Nejasná pozice v energetice, hrozí riziko provozu.",
    "shift_risk": true,
    "scored_hash": "17e21d378d6b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12093,7 +12106,7 @@
    "reason": "Nepřesná specifikace pozice v technické škole, obor nevyplývá z názvu.",
    "shift_risk": false,
    "scored_hash": "c32981b4f67e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12119,7 +12132,7 @@
    "reason": "Pozice pro speciální vzdělávací obory neodpovídá aprobaci uchazečky.",
    "shift_risk": false,
    "scored_hash": "6c08d063c085:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12145,7 +12158,7 @@
    "reason": "Aprobace nezahrnuje anglický jazyk.",
    "shift_risk": false,
    "scored_hash": "d8c692681b91:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12171,7 +12184,7 @@
    "reason": "Odborný výcvik pro instalatéry a strojaře vyžaduje specifické řemeslné vzdělání.",
    "shift_risk": false,
    "scored_hash": "c733a1886506:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12197,7 +12210,7 @@
    "reason": "Odborný výcvik v oblasti elektro vyžaduje elektrotechnické vzdělání.",
    "shift_risk": false,
    "scored_hash": "0cd0c5efe2c1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12223,7 +12236,7 @@
    "reason": "Vedení kroužků pro děti odpovídá zájmům a pedagogickému vzdělání.",
    "shift_risk": false,
    "scored_hash": "e293e6c6625f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12276,7 +12289,7 @@
    "reason": "Gastro pozice (kuchařka) je pro uchazečku nevhodná.",
    "shift_risk": false,
    "scored_hash": "b7edbbf7d4cd:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12302,7 +12315,7 @@
    "reason": "Aprobace nezahrnuje český jazyk a literaturę na střední škole.",
    "shift_risk": false,
    "scored_hash": "1e89b606e25d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12328,7 +12341,7 @@
    "reason": "Pozice psychologa vyžaduje specifické magisterské studium psychologie.",
    "shift_risk": false,
    "scored_hash": "1272965ac51c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12342,19 +12355,19 @@
    "place": "Karviná",
    "km": 25.6,
    "wage": "",
-   "shift": "Minimálně 1 hod./týdně",
+   "shift": "minimálně 1 hod./týdně",
    "contract": "",
    "url": "https://www.juventus.cz/kariera",
    "source_url": "https://www.juventus.cz/kariera",
-   "description": "Hledáme vedoucí pro keramické, sportovní, taneční, hudební, výtvarné, polytechnické, přírodovědné, turistické či předškolní kroužky. Požadavky: min. 18 let, pedagogické vzdělání (např. studium pedagogiky nebo výuční list + CŽV), zdravotní způsobilost, čistý trestní rejstřík, odborná způsobilost v oboru, flexibilita a kreativita. Zkušenosti s prací s dětmi výhodou.",
-   "content_hash": "9427dcd3b3bc",
+   "description": "Hledáme vedoucí pro keramické, sportovní, taneční, hudební, výtvarné, polytechnické, přírodovědné, turistické či předškolní kroužky. Požadavky: věk od 18 let, pedagogické vzdělání (např. studium pedagogiky či odpovídající střední vzdělání s doplňujícím studiem), zdravotní způsobilost, čistý trestní rejstřík, odborná způsobilost v oboru a flexibilita.",
+   "content_hash": "dc22e34cb0ee",
    "first_seen": "2026-10-18",
    "score": 5,
    "category": "Školství",
    "reason": "Vedení zájmových kroužků odpovídá pedagogickému vzdělání, jde však o velmi krátké úvazky.",
    "shift_risk": false,
-   "scored_hash": "9427dcd3b3bc:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "dc22e34cb0ee:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12407,7 +12420,7 @@
    "reason": "Vedení zájmových útvarů odpovídá jejímu pedagogickému vzdělání, jedná se však o minimální úvazek formou DPČ.",
    "shift_risk": false,
    "scored_hash": "0067fd754f00:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12433,7 +12446,7 @@
    "reason": "Odborné předměty elektrotechnika a IT na SŠ vyžadují specializované vysokoškolské vzdělání.",
    "shift_risk": false,
    "scored_hash": "c78f8b6945c3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12459,7 +12472,7 @@
    "reason": "Všeobecné předměty bez specifikace M/F na SŠ neodpovídají přesné aprobaci.",
    "shift_risk": false,
    "scored_hash": "4a8723491ac7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12485,7 +12498,7 @@
    "reason": "Pozice vyžaduje odborné vzdělání v oboru elektrotechnika, což neodpovídá její aprobaci na 2. stupeň ZŠ.",
    "shift_risk": false,
    "scored_hash": "65b5f6b32c86:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12565,7 +12578,7 @@
    "reason": "Pozice vyžaduje odborné vzdělání v oboru elektro, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "524775eae835:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12592,9 +12605,10 @@
    "shift_risk": false,
    "scored_hash": "5a9bb0909ecb:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:70958149:8a14683b72": {
    "id": "web:70958149:8a14683b72",
@@ -12698,7 +12712,7 @@
    "reason": "Pozice psychologa vyžaduje specifické VŠ vzdělání v psychologii, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "a7dffebd02a5:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12724,7 +12738,7 @@
    "reason": "Finanční referentka a účetní podpora skvěle odpovídá její dlouholeté praxi fakturantky.",
    "shift_risk": false,
    "scored_hash": "7589619bc4bf:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12750,7 +12764,7 @@
    "reason": "Pozice pedagoga volného času odpovídá hledaným volnočasovým a školským pozicím.",
    "shift_risk": false,
    "scored_hash": "5a28d4f6a9d7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12776,7 +12790,7 @@
    "reason": "Ideální shoda díky zaměření na technické obory a pedagogickou praxi.",
    "shift_risk": false,
    "scored_hash": "17bd531e3740:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12802,7 +12816,7 @@
    "reason": "Lektorská pozice na kroužky představuje spíše kratší úvazek.",
    "shift_risk": false,
    "scored_hash": "439c27d46073:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12828,7 +12842,7 @@
    "reason": "Lektorská pozice odpovídá zájmům o sport, ale jde o kratší úvazek.",
    "shift_risk": false,
    "scored_hash": "e39ff82621dd:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12935,7 +12949,7 @@
    "reason": "Jedná se o práci v zemědělství na farmě, což nevyhovuje požadavkům uchazečky na kancelářskou nebo pedagogickou práci.",
    "shift_risk": false,
    "scored_hash": "a83800825b8c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12961,7 +12975,7 @@
    "reason": "Nabídka ze sléváren spadá do průmyslového a výrobního sektoru, který uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "b5cfc2376349:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -12987,7 +13001,7 @@
    "reason": "Nabídka ze sléváren spadá do průmyslového a výrobního sektoru, který uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "b5cfc2376349:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13013,7 +13027,7 @@
    "reason": "Jedná se o manuální a dělnickou pozici obsluhy CNC strojů, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "069a62d7b6ae:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13039,7 +13053,7 @@
    "reason": "Pozice účetní v příspěvkové organizaci dobře navazuje na administrativní praxi uchazečky, vyžaduje však hlubší znalost rozpočtového účetnictví.",
    "shift_risk": false,
    "scored_hash": "99aeb1760d29:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13092,7 +13106,7 @@
    "reason": "Jedná se o pozici na 1. stupni ZŠ, což neodpovídá její aprobaci pro 2. stupeň.",
    "shift_risk": false,
    "scored_hash": "65f725cd9606:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13137,18 +13151,18 @@
    "contract": "",
    "url": "https://zsnabrezi.cz/",
    "source_url": "https://zsnabrezi.cz/",
-   "description": "Do školní kuchyně ZŠ Na Nábřeží hledáme vyučeného kuchaře či kuchařku s praxí. Pro další informace kontaktujte vedoucí školní jídelny na telefonním čísle 596 802 537 nebo emailem.",
-   "content_hash": "2501ba11c90f",
+   "description": "Do kuchyně ZŠ Na Nábřeží hledáme vyučeného kuchaře či kuchařku s praxí. Pro další informace kontaktujte vedoucí školní jídelny na tel. č. 596 802 537.",
+   "content_hash": "6d82182b1a21",
    "first_seen": "2026-12-04",
    "score": 0,
    "category": "Jiné",
    "reason": "Jedná se o gastro pozici (kuchař/ka), kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
-   "scored_hash": "2501ba11c90f:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "6d82182b1a21:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "web:00562424:12e7aad231": {
    "id": "web:00562424:12e7aad231",
@@ -13172,7 +13186,7 @@
    "shift_risk": false,
    "scored_hash": "8e9235e4fd5a:2",
    "last_seen": "2026-11-19",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "status": "active",
    "is_new": false
   },
@@ -13228,7 +13242,7 @@
    "reason": "Pozice účetní dobře odpovídá jejím administrativním a fakturačním zkušenostem.",
    "shift_risk": false,
    "scored_hash": "a26e3c31adff:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13320,7 +13334,7 @@
    "reason": "Administrativní pozice přesně odpovídá jejím dlouholetým zkušenostem v oboru.",
    "shift_risk": false,
    "scored_hash": "d754f1eb2d7a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -13381,7 +13395,7 @@
    "reason": "Odborná výuka svařování vyžaduje specifickou průmyslovou kvalifikaci, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "1d80c3cc1fd7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -14138,10 +14152,10 @@
    "reason": "Pozice referentky na obecním úřadě odpovídá administrativnímu zaměření ve veřejné správě.",
    "shift_risk": false,
    "scored_hash": "cd8e5fd450e2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "web:48805271:71ea9111e6": {
    "id": "web:48805271:71ea9111e6",
@@ -14196,9 +14210,10 @@
    "shift_risk": false,
    "scored_hash": "1a6a8f4ca2a3:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67305287": {
    "id": "upcr:67305287",
@@ -14256,7 +14271,7 @@
    "reason": "Úklidová práce ve škole, kterou uchazečka nechce.",
    "shift_risk": false,
    "scored_hash": "528030ad8004:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -14809,7 +14824,7 @@
    "reason": "Pozice řidiče VZV je manuální prací, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "9f2ca03f0f0b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -14835,7 +14850,7 @@
    "reason": "Pozice kuchaře v gastro provozu neodpovídá profilu uchazečky.",
    "shift_risk": true,
    "scored_hash": "a5b89fadaad3:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -14996,7 +15011,7 @@
    "reason": "Učitel odborného výcviku pro elektrikáře vyžaduje širší oborové vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "b1035201e462:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15022,7 +15037,7 @@
    "reason": "Odborné předměty pro elektrikáře na SŠ vyžadují specifickou elektrotechnickou kvalifikaci.",
    "shift_risk": false,
    "scored_hash": "c7d0b6b98f01:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15133,7 +15148,7 @@
    "reason": "Pozice mzdové účetní odpovídá její dlouholeté administrativní praxi a požadavkům na jednosměnný provoz.",
    "shift_risk": false,
    "scored_hash": "ced32676bcb6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15163,7 +15178,7 @@
    "reason": "Jedná se o manažerskou pozici v úklidové službě a vyžaduje řídící praxi, kterou nemá.",
    "shift_risk": false,
    "scored_hash": "a1fc54f1c7a2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15463,7 +15478,7 @@
    "reason": "Jde o manuální a řemeslnou pozici mechanika, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "e4bd3cc33465:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15489,7 +15504,7 @@
    "reason": "Jedná se o manuální skladnickou práci, kterou uchazečka výslovně nechce.",
    "shift_risk": false,
    "scored_hash": "bb9102686f8d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15542,7 +15557,7 @@
    "reason": "Pozice v sociálních službách zaměřená na obslužnou péči klientů není pro uchazečku vhodná.",
    "shift_risk": false,
    "scored_hash": "e69acf4c80d6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15568,7 +15583,7 @@
    "reason": "Pozice kuchaře v nepřetržitém provozu s 11hodinovými směnami. Uchazečka odmítá gastro i směny.",
    "shift_risk": true,
    "scored_hash": "dcdda5bae1a1:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15594,7 +15609,7 @@
    "reason": "Jedná se o úklidovou práci, která neodpovídá požadované kvalifikaci uchazečky.",
    "shift_risk": false,
    "scored_hash": "ee0fc35ff5e7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -15683,9 +15698,10 @@
    "shift_risk": false,
    "scored_hash": "d465f05be915:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:25838148:637fe5cf53": {
    "id": "web:25838148:637fe5cf53",
@@ -15977,7 +15993,7 @@
    "reason": "Jedná se o manuální výrobní pozici, kterou uchazečka nehledá.",
    "shift_risk": false,
    "scored_hash": "a05c4611e915:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16003,7 +16019,7 @@
    "reason": "Skladnická pozice představuje manuální práci, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "71a347112207:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16029,7 +16045,7 @@
    "reason": "Údržbářská pozice je manuální prací, což neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "ed784ee64d22:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16136,7 +16152,7 @@
    "reason": "Pozice servisního technika vyžaduje manuální práci a zámečnické činnosti, což uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "57d9626b836f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16224,7 +16240,7 @@
    "reason": "Jedná se o gastro pozici kuchařky, což je obor, který uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "01c25a680980:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16255,9 +16271,10 @@
    "shift_risk": false,
    "scored_hash": "92400163eb64:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67307876": {
    "id": "upcr:67307876",
@@ -16284,7 +16301,7 @@
    "reason": "Mzdová a účetní podpora odpovídá její dlouholeté praxi fakturantky a administrativní pracovnice.",
    "shift_risk": false,
    "scored_hash": "f4fbb50d26e9:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16345,7 +16362,7 @@
    "reason": "Administrativní pozice vyhrazená pro OZP, uchazečka však nesplňuje specifické zdravotní zvýhodnění.",
    "shift_risk": false,
    "scored_hash": "aeb4f3241e71:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16459,7 +16476,7 @@
    "reason": "Jde o vedoucí pozici ve skladu, uchazečka nemá potřebnou řídící praxi.",
    "shift_risk": false,
    "scored_hash": "41e7a1d21d49:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16512,7 +16529,7 @@
    "reason": "Jde o manuální a výrobní pozici seřizovače strojů, kterou uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "3905d49f7566:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16538,7 +16555,7 @@
    "reason": "Pozice operátora výroby je dělnická/výrobní práce, kterou uchazečka výslovně odmítá.",
    "shift_risk": true,
    "scored_hash": "b9c583a121d6:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16564,7 +16581,7 @@
    "reason": "Jde o výrobní pozici operátora technického oddělení spojenou s obsluhou strojů ve výrobě.",
    "shift_risk": true,
    "scored_hash": "6760b547e83f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16755,7 +16772,7 @@
    "reason": "Pozice sociálního pedagoga spadá do oblasti školských pozic a odpovídá pedagogickému zaměření uchazečky.",
    "shift_risk": false,
    "scored_hash": "5f41b633d7b0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16785,7 +16802,7 @@
    "reason": "Práce kuchařky spadá do gastro oboru, který uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "4a426aacadb7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16815,7 +16832,7 @@
    "reason": "Pozice učitele autoškoly vyžaduje specifická řidičská oprávnění a profesní osvědčení, která nemá.",
    "shift_risk": false,
    "scored_hash": "898f6fb4deb2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16872,7 +16889,7 @@
    "reason": "Lékařská pozice vyžaduje úplné lékařské vzdělání a atestaci, což uchazečka nesplňuje.",
    "shift_risk": false,
    "scored_hash": "5d8907707b9a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16898,7 +16915,7 @@
    "reason": "Text inzerátu výslovně uvádí třísměnný pracovní cyklus, proto je skóre nulové.",
    "shift_risk": true,
    "scored_hash": "cf3d4ba8cf3e:2",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16924,7 +16941,7 @@
    "reason": "Práce v gastro provozu a obsluze neodpovídá zaměření uchazečky.",
    "shift_risk": false,
    "scored_hash": "102a71c11b3a:2",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16950,7 +16967,7 @@
    "reason": "Pozice kuchařky spadá do gastronomie, kterou uchazečka nechce dělat.",
    "shift_risk": false,
    "scored_hash": "4b86d43b6843:2",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -16976,7 +16993,7 @@
    "reason": "Dělnická a technická údržbářská pozice vyžadující elektro vyhlášku neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "ea9ebde6b9cb:2",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17299,7 +17316,7 @@
    "reason": "Učitelka předškolní a mimoškolní pedagogiky neodpovídá aprobaci pro 2. stupeň ZŠ či SŠ, jde o jiný typ pedagogického zaměření.",
    "shift_risk": false,
    "scored_hash": "cabcc98cce54:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17329,7 +17346,7 @@
    "reason": "Pozice účetní odpovídá administrativním zkušenostem uchazečky, avšak požaduje hlubší účetní znalosti než její běžná praxe fakturantki.",
    "shift_risk": false,
    "scored_hash": "c15909c43344:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17359,7 +17376,7 @@
    "reason": "Všeobecná administrativa v Třinci skvěle odpovídá jejím dlouholetým zkušenostem s fakturací a administrativou.",
    "shift_risk": false,
    "scored_hash": "50ac9da847a2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17439,7 +17456,7 @@
    "reason": "Pozice elektro konstruktéra vyžaduje specializované VŠ vzdělání v oboru elektro a angličtinu.",
    "shift_risk": false,
    "scored_hash": "2de17524cf0e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17465,7 +17482,7 @@
    "reason": "Nabídka vyžaduje směnný provoz a elektro vzdělání, což neodpovídá požadavkům uchazečky.",
    "shift_risk": true,
    "scored_hash": "0088542c94d2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17491,7 +17508,7 @@
    "reason": "Technický konzultant je na pomezí obchodu a techniky, pozice není pro profil plně ideální.",
    "shift_risk": false,
    "scored_hash": "ce50c2b48f0e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17518,9 +17535,10 @@
    "shift_risk": true,
    "scored_hash": "7fcfca0345d1:2",
    "last_seen": "2026-11-23",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00847461:c0e5b39f7a": {
    "id": "web:00847461:c0e5b39f7a",
@@ -17588,15 +17606,15 @@
    "contract": "",
    "url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/resort-bila-hleda-vice-pracovnich-pozic-3397cs.html",
    "source_url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/",
-   "description": "Resort Bílá hledá pracovníky na více pracovních pozic. Volejte: 725 222 111.",
-   "content_hash": "8a633dd6b0d9",
+   "description": "Resort Bílá nabízí volné pracovní pozice. Volejte: 725 222 111.",
+   "content_hash": "fc1c4c4805b0",
    "first_seen": "2026-11-12",
    "score": 3,
    "category": "Jiné",
    "reason": "Obecní inzerát na různé pozice v resortu, bližší specifikace chybí, riziko služeb či provozu.",
    "shift_risk": true,
-   "scored_hash": "8a633dd6b0d9:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "fc1c4c4805b0:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17623,9 +17641,10 @@
    "shift_risk": false,
    "scored_hash": "2e2b85a9860d:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00296643:6024de73e4": {
    "id": "web:00296643:6024de73e4",
@@ -17863,7 +17882,7 @@
    "reason": "IT pozice vývojáře interních systémů vyžaduje specifickou technickou kvalifikaci, kterou uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "819f40136b1d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -17889,7 +17908,7 @@
    "reason": "Manuální pozice skladníka odporuje požadavkům uchazečky.",
    "shift_risk": false,
    "scored_hash": "42eab3928938:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18047,7 +18066,7 @@
    "reason": "Zdravotnická pozice sestry vyžaduje specifické zdravotnické vzdělání.",
    "shift_risk": false,
    "scored_hash": "43f50494bd02:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18073,7 +18092,7 @@
    "reason": "Zdravotnická pozice sestry na operačních sálech vyžaduje zdravotnickou kvalifikaci.",
    "shift_risk": false,
    "scored_hash": "0f74575ab91d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18099,7 +18118,7 @@
    "reason": "Specializovaná zdravotnická pozice sestry neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "02727c49956e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18206,9 +18225,10 @@
    "shift_risk": false,
    "scored_hash": "b648f3746cc2:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:70640289:1425ea4f6d": {
    "id": "web:70640289:1425ea4f6d",
@@ -18216,22 +18236,22 @@
    "source": "Web zaměstnavatele",
    "title": "učitel/učitelka 1. stupně základní školy",
    "employer": "Základní škola a Mateřská škola Písečná",
-   "place": "Základní škola Chomutov, Písečná 5144",
+   "place": "Chomutov",
    "km": 10.4,
    "wage": "",
    "shift": "",
    "contract": "",
    "url": "https://zspisecna.cz/clanky/nabidka-pracovni-pozice-ucitel-ucitelka-1-stupne-zakladni-skoly",
    "source_url": "https://zspisecna.cz/",
-   "description": "Nabídka pracovní pozice na pozici učitel / učitelka 1. stupně základní školy.",
-   "content_hash": "168c9b67ace9",
+   "description": "Nabídka pracovní pozice učitele či učitelky pro 1. stupeň základní školy.",
+   "content_hash": "d20ddbffe131",
    "first_seen": "2026-11-16",
    "score": 3,
    "category": "Školství",
    "reason": "Učitelka 1. stupně ZŠ neodpovídá aprobaci uchazečky pro 2. stupeň ZŠ (matematika-technická výchova).",
    "shift_risk": false,
-   "scored_hash": "168c9b67ace9:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "d20ddbffe131:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18257,7 +18277,7 @@
    "reason": "Výtvarná výchova není její aprobací, kvalifikaci splňuje pro jiné předměty.",
    "shift_risk": false,
    "scored_hash": "0c421bef50b4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18337,7 +18357,7 @@
    "reason": "Pozice vyžaduje anglického učitele, což nesplňuje její aprobaci matematiky, fyziky či techniky.",
    "shift_risk": false,
    "scored_hash": "3b07b7865801:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18363,7 +18383,7 @@
    "reason": "Pozice učitele na 2. stupni ZŠ odpovídá její praxi, byť specifický Montessori přístup vyžaduje zaučení.",
    "shift_risk": false,
    "scored_hash": "7c4e75a3db1e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18393,7 +18413,7 @@
    "reason": "Pozice psychologa vyžaduje jednooborovou psychologii, kterou uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "590827da306e:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18423,7 +18443,7 @@
    "reason": "Referentka pro vztahy s veřejností na městském úřadě odpovídá administrativnímu zaměření a VŠ vzdělání.",
    "shift_risk": false,
    "scored_hash": "2a7d7d6300e7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18454,9 +18474,10 @@
    "shift_risk": false,
    "scored_hash": "d87eaa708029:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67310833": {
    "id": "upcr:67310833",
@@ -18484,9 +18505,10 @@
    "shift_risk": false,
    "scored_hash": "9e1487b5111e:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67310222": {
    "id": "upcr:67310222",
@@ -18513,7 +18535,7 @@
    "reason": "Pozice účetní s fakturací a administrativou odpovídá dlouholeté praxi uchazečky jako fakturantka.",
    "shift_risk": false,
    "scored_hash": "aa1e772e9b42:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -18967,9 +18989,10 @@
    "shift_risk": false,
    "scored_hash": "c775e197265b:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00296678:8a30adb503": {
    "id": "web:00296678:8a30adb503",
@@ -19020,9 +19043,10 @@
    "shift_risk": false,
    "scored_hash": "dcc2d618f61c:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00494232:0be60eb364": {
    "id": "web:00494232:0be60eb364",
@@ -19073,9 +19097,10 @@
    "shift_risk": true,
    "scored_hash": "1f12092b06c1:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:00297577:537aa9ae58": {
    "id": "web:00297577:537aa9ae58",
@@ -19124,7 +19149,7 @@
    "reason": "Výuka předmětů Právo a Veřejná správa vyžaduje specifické odborné vzdělání, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "f29e2a3eaf80:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19150,7 +19175,7 @@
    "reason": "Výuka administrativních předmětů částečně odpovídá jejímu gymnáziu se zaměřením na ekonomiku a administrativu.",
    "shift_risk": false,
    "scored_hash": "788da5144f62:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19176,7 +19201,7 @@
    "reason": "Výuka IT předmětů na SŠ neodpovídá její aprobaci matematika – technická výchova.",
    "shift_risk": false,
    "scored_hash": "9eabc9cd7570:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19203,9 +19228,10 @@
    "shift_risk": false,
    "scored_hash": "1878ede4fb18:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:48004286:464e3e951e": {
    "id": "web:48004286:464e3e951e",
@@ -19256,9 +19282,10 @@
    "shift_risk": true,
    "scored_hash": "31a2bb0ed96a:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "web:75026635:ec6eba9281": {
    "id": "web:75026635:ec6eba9281",
@@ -19281,7 +19308,7 @@
    "reason": "Pozice sociálního pedagoga vyžaduje specifické VŠ vzdělání v sociální pedagogice, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "69d1842c4b3c:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19312,7 +19339,7 @@
    "shift_risk": false,
    "scored_hash": "abba87bf7146:2",
    "last_seen": "2026-12-04",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "status": "active",
    "is_new": false
   },
@@ -19341,7 +19368,7 @@
    "reason": "Obsluha casina, nevhodné pro profil.",
    "shift_risk": false,
    "scored_hash": "d4d6ef757eb8:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19367,7 +19394,7 @@
    "reason": "Výrobní pozice ve sťažené kvalitě neodpovídá profilu.",
    "shift_risk": false,
    "scored_hash": "5f161eaecdb4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19393,7 +19420,7 @@
    "reason": "Technická dělnická pozice, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "82aa577311fa:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19486,15 +19513,15 @@
    "contract": "",
    "url": "https://www.frydekmistek.cz/uredni-deska/vyberove-rizeni-matrikar-ka-oddeleni-matriky-ovv-t-14-12-2026/",
    "source_url": "https://www.frydekmistek.cz/magistrat/volna-pracovni-mista/",
-   "description": "Výběrové řízení na pozici matrikář/ka oddělení matriky OVV. Termín pro podání přihlášky je do 14. 12. 2026. Přihlášku s požadovanými doklady je nutné zaslat na email podatelna@frydekmistek.cz nebo poštou na adresu odboru vnitřních věcí.",
-   "content_hash": "967d21c872d0",
+   "description": "Výběrové řízení na pozici matrikář/ka oddělení matriky odboru vnitřních věcí. Termín pro podání přihlášek je do 14. 12. 2026. Přihlášku s požadovanými doklady je nutné zaslat na e-mail podatelna@frydekmistek.cz nebo poštou na adresu Magistrátu města.",
+   "content_hash": "c730a285eda9",
    "first_seen": "2026-11-23",
    "score": 8,
    "category": "Veřejná správa",
    "reason": "Pozice referentky na úřadě odpovídá administrativním zkušenostem uchazečky a požadavkům na veřejnou správu.",
    "shift_risk": false,
-   "scored_hash": "967d21c872d0:2",
-   "last_seen": "2026-12-04",
+   "scored_hash": "c730a285eda9:2",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19574,14 +19601,15 @@
    "content_hash": "88ba57ffb38a",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 1,
    "category": "Jiné",
    "reason": "Úklidová práce, kterou uchazečka nechce.",
    "shift_risk": true,
-   "scored_hash": "88ba57ffb38a:2"
+   "scored_hash": "88ba57ffb38a:2",
+   "removed_on": "2026-12-07"
   },
   "upcr:67313177": {
    "id": "upcr:67313177",
@@ -19608,7 +19636,7 @@
    "reason": "Vhodná administrativní pozice, ale je určena pro OZP.",
    "shift_risk": false,
    "scored_hash": "7a21f6374f10:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19638,7 +19666,7 @@
    "reason": "Administrativní pozice dobře odpovídá předchozí praxi fakturantky.",
    "shift_risk": false,
    "scored_hash": "e344498e19ee:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19668,7 +19696,7 @@
    "reason": "Vedoucí pozice vyžaduje řídící praxi a specifické vzdělání, které nemá.",
    "shift_risk": false,
    "scored_hash": "633aa928894b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19694,14 +19722,15 @@
    "content_hash": "4d5eabc3c7e3",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 8,
    "category": "Administrativa",
    "reason": "Sekretářka a administrativa ve škole velmi dobře odpovídá zkušenostem.",
    "shift_risk": false,
-   "scored_hash": "4d5eabc3c7e3:2"
+   "scored_hash": "4d5eabc3c7e3:2",
+   "removed_on": "2026-12-07"
   },
   "upcr:67312823": {
    "id": "upcr:67312823",
@@ -19728,7 +19757,7 @@
    "reason": "Jednoduchá administrativa a účetní podpora, určeno pro OZP.",
    "shift_risk": false,
    "scored_hash": "67ecd1c0128f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19758,7 +19787,7 @@
    "reason": "Recepční a asistentka v autosalonu skvěle odpovídá administrativní praxi.",
    "shift_risk": false,
    "scored_hash": "3461d3844719:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19811,7 +19840,7 @@
    "reason": "Jde o pečovatelskou službu, což spadá do zdravotnicko-sociální oblasti, kterou uchazečka odmítá.",
    "shift_risk": false,
    "scored_hash": "278aadd297eb:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -19833,14 +19862,15 @@
    "content_hash": "0121bebeb9ab",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 2,
    "category": "Jiné",
    "reason": "Pozice všeobecné sestry vyžaduje specifické zdravotnické vzdělání a praxi.",
    "shift_risk": false,
-   "scored_hash": "0121bebeb9ab:2"
+   "scored_hash": "0121bebeb9ab:2",
+   "removed_on": "2026-12-07"
   },
   "web:60337842:e2f1e3f26e": {
    "id": "web:60337842:e2f1e3f26e",
@@ -19859,14 +19889,15 @@
    "content_hash": "c8163213c04a",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 2,
    "category": "Jiné",
    "reason": "Pozice všeobecné sestry vyžaduje zdravotnickou kvalifikaci, kterou uchazečka nemá.",
    "shift_risk": false,
-   "scored_hash": "c8163213c04a:2"
+   "scored_hash": "c8163213c04a:2",
+   "removed_on": "2026-12-07"
   },
   "web:65468562:404f256395": {
    "id": "web:65468562:404f256395",
@@ -20097,7 +20128,7 @@
    "reason": "Jde o vedoucí výrobní pozici (mistr), uchazečka nemá řídící praxi a pozice je v provozu.",
    "shift_risk": false,
    "scored_hash": "c674c5693e31:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20123,7 +20154,7 @@
    "reason": "Pozice vyžaduje specializované VŠ vzdělání v oboru elektro, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "b10a11ec38f2:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20145,14 +20176,15 @@
    "content_hash": "01a8d67d4526",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 3,
    "category": "Administrativa",
    "reason": "Požaduje SŠ elektro a komunikativní angličtinu, kterou uchazečka neuvádí v profilu.",
    "shift_risk": false,
-   "scored_hash": "01a8d67d4526:2"
+   "scored_hash": "01a8d67d4526:2",
+   "removed_on": "2026-12-07"
   },
   "web:07527624:47194c0a4b": {
    "id": "web:07527624:47194c0a4b",
@@ -20175,7 +20207,7 @@
    "reason": "Pozice údržbáře vyžaduje SOU elektro a jde o manuální práci se zmínkou směnnosti.",
    "shift_risk": true,
    "scored_hash": "468a52653e55:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20197,14 +20229,15 @@
    "content_hash": "9a27785aa87a",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 3,
    "category": "Administrativa",
    "reason": "Pozice nákupčího vyžaduje elektrotechnické vzdělání a angličtinu, což uchazečka nesplňuje.",
    "shift_risk": false,
-   "scored_hash": "9a27785aa87a:2"
+   "scored_hash": "9a27785aa87a:2",
+   "removed_on": "2026-12-07"
   },
   "web:07527624:f47afb2553": {
    "id": "web:07527624:f47afb2553",
@@ -20227,7 +20260,7 @@
    "reason": "Jde o vedoucí pozici ve výrobě (mistr výroby), což uchazečka nemá v oblibě a nemá řídící praxi.",
    "shift_risk": false,
    "scored_hash": "3061802b5536:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20253,7 +20286,7 @@
    "reason": "Pozice vyžaduje VŠ v oboru elektro, což neodpovídá vzdělání uchazečky.",
    "shift_risk": false,
    "scored_hash": "7fe7d920818b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20275,14 +20308,15 @@
    "content_hash": "9d19bafb27ef",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 3,
    "category": "Administrativa",
    "reason": "Požadavek na elektro vzdělání a angličtinu nesplňuje profil uchazečky.",
    "shift_risk": false,
-   "scored_hash": "9d19bafb27ef:2"
+   "scored_hash": "9d19bafb27ef:2",
+   "removed_on": "2026-12-07"
   },
   "web:07527624:9f3fd82cb3": {
    "id": "web:07527624:9f3fd82cb3",
@@ -20301,14 +20335,15 @@
    "content_hash": "04f48f5a0b8f",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 3,
    "category": "Administrativa",
    "reason": "Pozice nákupčího v průmyslovém podniku vyžaduje oborové elektro vzdělání a cizí jazyk.",
    "shift_risk": false,
-   "scored_hash": "04f48f5a0b8f:2"
+   "scored_hash": "04f48f5a0b8f:2",
+   "removed_on": "2026-12-07"
   },
   "web:07527624:9595b2415c": {
    "id": "web:07527624:9595b2415c",
@@ -20331,7 +20366,7 @@
    "reason": "Pozice v obchodním oddělení vyžaduje elektro vzdělání a kontakt se zákazníky, což přesahuje její zaměření.",
    "shift_risk": false,
    "scored_hash": "522d8f7fbdd7:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20357,7 +20392,7 @@
    "reason": "Jedná se o údržbářskou pozici ve směnném provozu, což uchazečka odmítá.",
    "shift_risk": true,
    "scored_hash": "13e1d3cb4d2b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20383,7 +20418,7 @@
    "reason": "Požadované elektro vzdělání a angličtina neodpovídají profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "483ea34a84c0:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20436,7 +20471,7 @@
    "reason": "Pozice konstruktéra vyžaduje specifickou praxi v dřevovýrobě a technické přípravě, kterou uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "0bebc87cef7f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20514,7 +20549,7 @@
    "reason": "Technicko-administrativní pozice v dopravě a výrobě, vhodná s přihlédnutím k technickému vzdělání.",
    "shift_risk": false,
    "scored_hash": "ec06f3ee10ff:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20540,7 +20575,7 @@
    "reason": "Sociální služby neodpovídají vzdělání ani zaměření uchazečky.",
    "shift_risk": false,
    "scored_hash": "0ceec01c85e4:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20621,9 +20656,10 @@
    "shift_risk": false,
    "scored_hash": "b1525a7751ae:2",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
-   "is_new": false
+   "missing_runs": 2,
+   "status": "removed",
+   "is_new": false,
+   "removed_on": "2026-12-07"
   },
   "upcr:67314167": {
    "id": "upcr:67314167",
@@ -20650,7 +20686,7 @@
    "reason": "Pozice sociálního pracovníka vyžaduje speciální vzdělání dle zákona o sociálních službách, které uchazečka nemá.",
    "shift_risk": false,
    "scored_hash": "e25453c2b7ef:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20676,7 +20712,7 @@
    "reason": "Jedná se o manuální a dělnickou pozici ve svozu odpadu, což uchazečka výslovně odmítá.",
    "shift_risk": false,
    "scored_hash": "44333541da7d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20702,7 +20738,7 @@
    "reason": "Pozice provozního elektrikáře je čistě technická a řemeslná práce, pro kterou nemá patřičnou kvalifikaci.",
    "shift_risk": false,
    "scored_hash": "868ce2fe439b:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20780,7 +20816,7 @@
    "reason": "Jde o vedoucí pozici ve výrobě, na kterou uchazečka nemá potřebnou manažerskou praxi v průmyslu.",
    "shift_risk": false,
    "scored_hash": "df79fdaa9837:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20806,7 +20842,7 @@
    "reason": "Pozice obsahuje obchodní agendu a požaduje angličtinu, přičemž uchazečka odmítá obchodní pozice.",
    "shift_risk": false,
    "scored_hash": "15b333f2eeeb:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20832,7 +20868,7 @@
    "reason": "Nákupní referent vyžaduje SŠ elektro a angličtinu, což nesplňuje její profil technické výchovy a polštiny.",
    "shift_risk": false,
    "scored_hash": "4eba9b671c04:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20858,7 +20894,7 @@
    "reason": "Pozice vyžaduje 12hodinové směny v přímé obslužné péči, což odporuje požadavku na absenci směnného provozu.",
    "shift_risk": true,
    "scored_hash": "1dcdd32ad91a:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20880,14 +20916,15 @@
    "content_hash": "1a194e02e006",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 2,
    "category": "Jiné",
    "reason": "Pozice sociálního pracovníka vyžaduje specifické vzdělání v sociální oblasti, které uchazečka nemá.",
    "shift_risk": false,
-   "scored_hash": "1a194e02e006:2"
+   "scored_hash": "1a194e02e006:2",
+   "removed_on": "2026-12-07"
   },
   "web:45235201:1ea78cadad": {
    "id": "web:45235201:1ea78cadad",
@@ -20910,7 +20947,7 @@
    "reason": "Práce terénní pečovatelky spadá do oblasti sociálních služeb a péče, kterou uchazečka nepožaduje.",
    "shift_risk": false,
    "scored_hash": "1e92d67ae331:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20936,7 +20973,7 @@
    "reason": "Pozice zdravotní sestry nevyhovuje vzděláním ani zaměřením uchazečky.",
    "shift_risk": false,
    "scored_hash": "8045e667932d:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20962,7 +20999,7 @@
    "reason": "Práce v sociálních službách je mimo obor vzdělání i dosavadní praxe uchazečky.",
    "shift_risk": false,
    "scored_hash": "911443ebd00f:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -20988,7 +21025,7 @@
    "reason": "Manuální práce v prádelně neodpovídá profilu uchazečky.",
    "shift_risk": false,
    "scored_hash": "1ba09dcc9002:2",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
    "is_new": false
@@ -21088,14 +21125,15 @@
    "content_hash": "37a89dce34de",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 2,
    "category": "Veřejná správa",
    "reason": "Pozice sociálního pracovníka vyžaduje specifické odborné vzdělání, které uchazečka nemá.",
    "shift_risk": false,
-   "scored_hash": "37a89dce34de:2"
+   "scored_hash": "37a89dce34de:2",
+   "removed_on": "2026-12-07"
   },
   "web:00847461:b08b653464": {
    "id": "web:00847461:b08b653464",
@@ -21114,14 +21152,15 @@
    "content_hash": "9022e66b5a4d",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
-   "missing_runs": 1,
-   "status": "active",
+   "missing_runs": 2,
+   "status": "removed",
    "is_new": false,
    "score": 0,
    "category": "Jiné",
    "reason": "Pozice zdravotní sestry neodpovídá pedagogickému ani administrativnímu zaměření uchazečky.",
    "shift_risk": false,
-   "scored_hash": "9022e66b5a4d:2"
+   "scored_hash": "9022e66b5a4d:2",
+   "removed_on": "2026-12-07"
   },
   "upcr:67315457": {
    "id": "upcr:67315457",
@@ -21143,10 +21182,10 @@
    "description": "Hledáme  flexibilní administrativní výpomoc z domova.\n\nNáplní práce je vyhledávání informací z veřejně dostupných zdrojů a jejich zpracování do přehledné databáze.\n\nOčekáváme studium na vysoké nebo střední škole, dobrou znalost práce s počítačem, zejména MS Excel, a pečlivý přístup k práci. Důležitá je také schopnost pracovat samostatně a zodpovědně.\n\nNabízíme práci plně z domova a flexibilní pracovní dobu, kterou lze přizpůsobit svým dalším povinnostem.\n\nV případě zájmu nám, prosím, zašlete životopis na hr@vzdelavanimetis.eu s předmětem e-mailu „Administrativní výpomoc“.",
    "content_hash": "ddf88a05d1ed",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314859": {
    "id": "upcr:67314859",
@@ -21168,10 +21207,10 @@
    "description": "známení o vyhlášení výběrového řízení č. 22/2026 \nTajemník Magistrátu města Havířova vyhlašuje výběrové řízení na obsazení funkce úředníka zajišťujícího výkon veřejného opatrovnictví. \n1. Zaměstnavatel: \nStatutární město Havířov, Magistrát města Havířova \n2. Druh práce: \nZajišťování a výkon agendy veřejného opatrovnictví. \n3. Místo výkonu práce: \nHavířov-Město, Svornosti 86/2. \n4. Předpoklady pro vznik pracovního poměru: \n\tstátní občan ČR případně cizí státní občan s trvalým pobytem na území ČR, \n\tvěk minimálně 18 let, \n\tzpůsobilost k právním úkonům, \n\tbezúhonnost, \n\tovládání jednacího jazyka, \n\tdosažené vzdělání: minimálně vyšší odborné vzdělání \n\n5. Požadavky pro vznik pracovního poměru: \ndobrá znalost práce na PC (minimálně Word, Excel), \nznalost právních předpisů: zejména zákona č. 128/2000 Sb., o obcích (obecní zřízení), Hlavy III zákona č. 89/2012 Sb., občanský zákoník, zákon č. 108/2006 Sb., o sociálních službách, \nvelmi dobré organizační a komunikační schopnosti, \nodolnost proti stresu, \nsamostatnost, \n\třidičské oprávnění skupiny B výhodou. \n\n6. Platová třída: 10. (dle nařízení vlády č. 341/2017 Sb.) \n7. Přihláška zájemce musí obsahovat: \n- jméno, příjmení a titul zájemce \n- datum a místo narození \n- státní příslušnost \n- místo trvalého pobytu \n- číslo OP nebo dokladu o povolení k pobytu na území ČR \n- datum a podpis zájemce  \n\n8. K přihlášce se připojují tyto doklady: \n\tživotopis, včetně údajů o dosavadních zaměstnáních a odborných znalostech, které se týkají druhu práce (viz bod č. 2), \n\tčestné prohlášení o bezúhonnosti, \n\tkopie dokladu o nejvyšším dosaženém vzdělání. \n\nVybraný uchazeč před vznikem pracovního poměru doloží: \n\tbezúhonnost výpisem z evidence Rejstříku trestů ne starší 3 měsíce; cizinci též obdobným dokladem osvědčujícím bezúhonnost vydaný domovským státem ne starší než 3 měsíce, \n\tověřenou kopie dokladu o nejvyšším dosaženém vzdělání. \n\n9. Doba uzavření pracovního poměru: na dobu neurčitou se 4 zkušební lhůtou. \n10. Lhůta a adresa pro podání přihlášky: \nPřihlášky do výběrového řízení s požadovanými doklady a s uvedením funkce, na kterou \nje přihláška podávána, zašlete nejpozději do 10.12.2026 na adresu: \nMagistrát města Havířova \ntajemník Magistrátu města Havířova \nSvornosti 86/2 \n736 01 Havířov-Město \n11. Místo a způsob podání přihlášky: \nOsobním podáním na podatelnu Magistrátu města Havířova v pracovní dny nebo prostřednictvím provozovatele poštovních služeb. \n12. Informace o zpracování osobních údajů zájemce \n\tzpracovatelem osobních údajů bude statutární město Havířov, Magistrát města Havířova, IČO: 00297488, se sídlem Svornosti 2, 736 01 Havířov-Město, tel. 596 803 111, e-mail: posta@havirov-city.cz, datová schránka: 7zhb6tn (dále jen MMH); \n\tv rámci tohoto výběrového řízení bude MMH zpracovávat osobní údaje zájemce za účelem provedení výběru vhodného zaměstnance a u vybraného zájemce za účelem jednání před uzavřením pracovní smlouvy na výše uvedený druhu práce (viz bod č. 2); \n\tosobní údaje zájemce bude MMH zpracováv",
    "content_hash": "f0ebb6c11143",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314839": {
    "id": "upcr:67314839",
@@ -21193,10 +21232,10 @@
    "description": "Referent/referentka odboru investic\nMísto výkonu práce: statutární město Třinec\nZařazení:\túředník (zákon č. 312/2002 Sb.)\nPlatové zařazení: 10. platová třída (příloha č. 1 nařízení vlády č. 341/2017 Sb.)\nPožadované vzdělání: min. střední vzdělání s maturitní zkouškou\nPracovní poměr: doba neurčitá \nCharakteristika vykonávané práce: \nZajišťování odborných agend při přípravě a realizaci investic stavebního charakteru, kontrola probíhajících staveb, přebírání prací, příprava, uzavírání a provádění změn smluv, prověřování a zajišťování úplnosti investiční dokumentace. Shromažďování a vyhodnocování požadavků na výstavbu. Příprava výběrových řízení investičních akcí po věcné stránce. Zajišťování energetického managementu města, zejména správu a vyhodnocování spotřeby energií a médií v městských objektech, kontrolu fakturace, zpracování přehledů a reportů, optimalizaci nákladů na energie a návrh opatření ke snižování energetické náročnosti a provozních nákladů. \nPlatové podmínky:\nplatová třída 10. – základní platový tarif od 39.840 (zaručený plat); možnost přiznání osobního příplatku v souladu se zákoníkem práce.\nNabízíme:\nJsme stabilní zaměstnavatel. Nabízíme pružnou pracovní dobu, 5 týdnů dovolené, možnost vzdělávání se, příspěvek na stravování, příspěvek na penzijní připojištění, věrnostní odměny a další benefity ze sociálního fondu.\n• vzdělání stavební (technické) zaměření,\n• praxe v oboru výhodou,\n• odborné znalosti a zkušenosti v oblasti přípravy a realizace stavebních prací,\n• orientace v jednotlivých částech projektových dokumentací a technických výkresech,\n• orientace v problematice čerpání dotací výhodou,\n•znalost tvorby rozpočtů, kalkulací stavebních prací a sledování stavební zakázky výhodou,\n• samostatnost, pečlivost, spolehlivost, odpovědnost, schopnost týmové spolupráce, schopnost efektivní komunikace,\n• znalost práce na PC v rozsahu zkoušky ECDL (v životopise specifikujte úroveň znalostí),\n• vítána znalost problematiky územního samosprávného celku,\n• řidičský průkaz sk. B (řízení služebního vozidla při pracovních cestách).\nPředpoklady dle § 4 zákona č. 312/2002 Sb.:\n• občan ČR, EU nebo státu, který je smluvním státem Dohody o Evropském hospodářském prostoru, popřípadě cizinec s trvalým pobytem v ČR,\n• dosažení věku 18 let,\n• plná svéprávnost,\n• bezúhonnost,\n• ovládat český jazyk.\nNáležitosti přihlášky:\n• jméno, příjmení, titul, \n• datum a místo narození, \n• státní příslušnost,\n• místo trvalého pobytu,\n• druh a číslo dokladu prokazujícího totožnost a státní občanství (u cizince též číslo dokladu o povolení k trvalému pobytu),\n• datum a podpis uchazeče,\n• telefon/e-mail (dobrovolný údaj k snadnější komunikaci v rámci daného výběrového řízení).\nPřílohy přihlášky dle § 7 odst. 5 zákona č. 312/2002 Sb.:\n• profesní životopis s časovým vymezením praxí od měsíc/rok do měsíc/rok, včetně zaměření na popis vykonávaných činností a údajů o odborných znalostech a dovednostech,\n• ověřená kopie dokladu o nejvyšším dosaženém vzdělání, příp. také kopie dok",
    "content_hash": "0cb4e0f80ecb",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314819": {
    "id": "upcr:67314819",
@@ -21218,10 +21257,10 @@
    "description": "Aktivizační pracovník/pracovnice\nDo našeho přátelského kolektivu hledáme člověka, který má chuť pomáhat, tvořit a motivovat klienty k aktivnímu životu.\nNáplň práce:\n- organizování volnočasových aktivit a společenských programů\n- tvoření a podpora soběstačnosti klientů\n- pomoc při běžných činnostech a péče o pohodlí klientů\n- zapisování úkonů do programu Cygnus.\nPožadujeme:\n- středoškolské vzdělání ukončené maturitní zkouškou\n- výpis z rejstříku trestu\n- řidičský průkaz sk. B - podmínkou\n- kurz pracovníka v sociálních službách - výhodou\n- empatii, trpělivost.\nNabízíme:\nZaměstnání na dobu: určitou jednoho roku s možností prodloužení\nPracovní úvazek: hlavní pracovní poměr\nPracovní doba: 7:00- 15:30 (40hod./týdně)\nHrubá měsíční mzda: 24.900 - 28.900,-\nDovolená: 25 dní\nObědy: možnost stravování v jídelně\nSvoz: PO-PÁ od zastávky Nýdečanka v 6:10 hod.\nKontakt telefonicky, emailem.",
    "content_hash": "21be56eaae3a",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314817": {
    "id": "upcr:67314817",
@@ -21243,10 +21282,10 @@
    "description": "Automechanik (m/ž)\nNáplň práce: \n- výuka žáků oboru Automechanik, Autoelektrikář v oblasti základních karosářských, lakýrnických a mechanických prací.\nNabízíme:\n- 40 dnů dovolená, 12 dnů studijního volna, příspěvek na penzi, zvýhodněná cena obědů, podpora osobního\nrozvoje.\nKontakt telefonicky v čase 7-16 hod., emailem.",
    "content_hash": "2793a61584d1",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314814": {
    "id": "upcr:67314814",
@@ -21268,10 +21307,10 @@
    "description": "Karosář/lakýrník (m/ž)\nNáplň práce:\n - výuka žáků oboru Automechanik, Autoelektrikář v oblasti základních karosářských,\nlakýrnických a mechanických prací.\nNabízíme:\n- 40 dnů dovolená, 12 dnů studijního volna, příspěvek na penzi, zvýhodněná cena obědů, podpora osobního\nrozvoje.\nKontakt telefonicky v čase 7-16 hod., emailem.",
    "content_hash": "47e9b2995a69",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314663": {
    "id": "upcr:67314663",
@@ -21293,10 +21332,10 @@
    "description": "Místo výkonu práce: Magistrát města Havířova.\nPředpoklady pro vznik pracovního poměru: státní občan ČR, věk min. 18 let, způsobilost k právním úkonům, bezúhonnost, ovládání jednacího jazyka.\nDalší požadavky pro vznik pracovního poměru: \nZnalost právních předpisů, zejména zákona č. 262/2006 Sb., zákoník práce a dalších právních předpisů, které se vztahují ke zpracování platových agend. Požadujeme praxi ve zpracování platů nebo mezd, včetně agendy JMHZ.\nUvítáme velmi dobré komunikační schopnosti. Schopnost samostatné i týmové práce. Vhodným předpokladem je dobrá znalost práce na PC, pečlivost, časová flexibilita.\nV případě zájmu o pracovní pozici zašlete svůj životopis s průvodním dopisem na sídlo zaměstnavatele nebo na e-mail kontaktní osoby.K životopisu přiložte čestné prohlášení o bezúhonnosti, které vybraný uchazeč následně doloží výpisem z evidence Restříku trestů. Doložte prostou kopii dokladu o nejvyšším dosaženém vzdělání.\nDoba trvání pracovního poměru: na dobu určitou 1 rok s možností prodloužení na dobu neurčitou.",
    "content_hash": "7b8a71e6a5d2",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "upcr:67314423": {
    "id": "upcr:67314423",
@@ -21318,10 +21357,10 @@
    "description": "Požadujeme:\n•\tsplnění kvalifikačních požadavků dle zákona č. 108/2006 Sb. o sociálních službách\n•\tvyšší odborné nebo vysokoškolské vzdělání dle § 110 zákona o sociálních službách\n•\torganizační schopnosti, komunikační schopnosti a umění jednat s lidmi\n•\tpozitivní přístup k lidem s postižením\n•\tschopnost týmové práce\n•\tuživatelskou znalost práce na PC \n•\tsamostatnost, pečlivost\n•\tprofesionální vystupování\n•\tochota vzdělávat se\n•\tdobrý zdravotní stav, psychická odolnost\n•\tpraxe v oboru výhodou\n•\tčistý trestní rejstřík\n•\třidičský průkaz skupiny „B“ – aktivní řidič\nVýhodou:\n•\tzkušenost práce v programu Cygnus\n•\tzkušenosti s individuálním plánováním\n•\tznalost problematiky osob s mentálním a kombinovaným postižením\nŽivotopis a motivační dopis zasílejte elektronicky na e-mail: benjamin.protivova@seznam.cz\nNástup 1. 2. 2027.  Uzávěrka příjmu životopisů 31. 12. 2026.\nVybraní uchazeči budou kontaktováni  e-mailem k osobnímu pohovoru.\nNabízíme stabilní pracovní prostředí, možnosti dalšího vzdělávání, možnost seberealizace. \nDále:Příspěvek zaměstnavatele na penzijní připojištění, příspěvek na stravování, 5 týdnů dovolené, 10. platová třída ( dle platné legislativy, od 31 230,- Kč do 45 340,-Kč dle délky praxe + příplatky )",
    "content_hash": "f5a4d1993f0f",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "web:03619770:4e71296e66": {
    "id": "web:03619770:4e71296e66",
@@ -21342,7 +21381,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true
+   "is_new": false
   },
   "web:03619770:c9cd9ed48b": {
    "id": "web:03619770:c9cd9ed48b",
@@ -21363,7 +21402,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice vyžaduje IT vzdělání a vývoj software, což neodpovídá profilu uchazečky.",
@@ -21389,7 +21428,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice vyžaduje atestované lékařské vzdělání, uchazečka je pedagog s administrativní praxí.",
@@ -21412,15 +21451,15 @@
    "description": "Hledáme všeobecnou sestru v domácí péči na dohodu o provedení práce nebo zkrácený úvazek. Nástup možný od 4. 1. 2027 nebo dohodou.",
    "content_hash": "123ac4c0c95e",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 2,
    "category": "Jiné",
    "reason": "Zdravotnická pozice všeobecné sestry nevyhovuje vzdělání ani zaměření uchazečky.",
    "shift_risk": false,
-   "scored_hash": "123ac4c0c95e:2"
+   "scored_hash": "123ac4c0c95e:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:65468562:2b3870cb6b": {
    "id": "web:65468562:2b3870cb6b",
@@ -21441,7 +21480,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 2,
    "category": "Jiné",
    "reason": "Práce v sociálních službách neodpovídá pedagogickému ani administrativnímu zaměření uchazečky.",
@@ -21467,7 +21506,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 2,
    "category": "Jiné",
    "reason": "Práce v sociálních službách neodpovídá pedagogickému ani administrativnímu zaměření uchazečky.",
@@ -21490,15 +21529,15 @@
    "description": "Poskytování právní podpory zejména v oblasti informačních technologií a obchodního práva, příprava a posuzování mezinárodních a IT smluv, podpora při realizaci strategických projektů, řešení kybernetické bezpečnosti a právních rizik. Požadováno VŠ vzdělání v oboru právo, znalost angličtiny min. B2 a orientace v obchodním právu.",
    "content_hash": "5c25b3e30480",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice právníka vyžaduje vysokoškolské vzdělání v oboru právo a znalost angličtiny.",
    "shift_risk": false,
-   "scored_hash": "5c25b3e30480:2"
+   "scored_hash": "5c25b3e30480:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27786161:ceafbe834c": {
    "id": "web:27786161:ceafbe834c",
@@ -21519,7 +21558,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 1,
    "category": "Jiné",
    "reason": "Odborná designérská pozice v cizím jazyce neodpovídá profilu.",
@@ -21545,7 +21584,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 0,
    "category": "Jiné",
    "reason": "Víkendová směnná práce v cizině, což uchazečka výslovně odmítá.",
@@ -21571,7 +21610,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice v zahraniční pobočce neodpovídá požadavkům na dojíždění z Nýdku.",
@@ -21594,15 +21633,15 @@
    "description": "Spontánní přihláška pro zkušené pracovníky a absolventy v rámci mezinárodní skupiny BAUMANN.",
    "content_hash": "2c70945d60ca",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 5,
    "category": "Administrativa",
    "reason": "Obecná spontánní přihláška, možnost uplatnění v administrativě.",
    "shift_risk": false,
-   "scored_hash": "2c70945d60ca:2"
+   "scored_hash": "2c70945d60ca:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27424481:701505993e": {
    "id": "web:27424481:701505993e",
@@ -21620,15 +21659,15 @@
    "description": "Možnost pro personální agentury předkládat kandidáty a životopisy na otevřené pozice.",
    "content_hash": "b03306375839",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 1,
    "category": "Jiné",
    "reason": "Jde o rozhraní pro personální agentury, nikoliv o přímou pracovní nabídku.",
    "shift_risk": false,
-   "scored_hash": "b03306375839:2"
+   "scored_hash": "b03306375839:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27424481:375a821d63": {
    "id": "web:27424481:375a821d63",
@@ -21646,15 +21685,15 @@
    "description": "Hledáme spolehlivou a kvality dbající osobnost s citem pro detail na vizuální kontrolu výrobků.",
    "content_hash": "60be8b0e8b9e",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 2,
    "category": "Jiné",
    "reason": "Jde o vizuální kontrolu ve výrobě, což spadá pod manuální práce, které uchazečka odmítá.",
    "shift_risk": false,
-   "scored_hash": "60be8b0e8b9e:2"
+   "scored_hash": "60be8b0e8b9e:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27424481:02ff12f7a3": {
    "id": "web:27424481:02ff12f7a3",
@@ -21672,15 +21711,15 @@
    "description": "Hledáme servisního technika pro technickou podporu ve strojírenství s orientací na řešení problémů a přímý kontakt se zákazníky.",
    "content_hash": "2a9c33a71a1d",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 2,
    "category": "Jiné",
    "reason": "Servisní technik ve strojírenství neodpovídá aprobaci technické výchovy na ZŠ ani administrativě.",
    "shift_risk": false,
-   "scored_hash": "2a9c33a71a1d:2"
+   "scored_hash": "2a9c33a71a1d:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27607631:f651f9f1a0": {
    "id": "web:27607631:f651f9f1a0",
@@ -21698,15 +21737,15 @@
    "description": "Volná pracovní pozice v SJG Czech s.r.o. V případě zájmu zašlete strukturovaný životopis na prace@sjcz.cz nebo vyplňte online formulář.",
    "content_hash": "ba9bac96174b",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 0,
    "category": "Administrativa",
    "reason": "Směnový mistr předpokládá směnný provoz, který uchazečka odmítá.",
    "shift_risk": true,
-   "scored_hash": "ba9bac96174b:2"
+   "scored_hash": "ba9bac96174b:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:27607631:7b5052ec34": {
    "id": "web:27607631:7b5052ec34",
@@ -21724,15 +21763,15 @@
    "description": "Volná pracovní pozice v SJG Czech s.r.o. V případě zájmu zašlete strukturovaný životopis na prace@sjcz.cz nebo vyplňte online formulář.",
    "content_hash": "ba9bac96174b",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 0,
    "category": "Administrativa",
    "reason": "Směnový mistr předpokládá směnný provoz, který uchazečka odmítá.",
    "shift_risk": true,
-   "scored_hash": "ba9bac96174b:2"
+   "scored_hash": "ba9bac96174b:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:43962394:68ac128112": {
    "id": "web:43962394:68ac128112",
@@ -21750,15 +21789,15 @@
    "description": "Výroba chleba v pekárenské výrobě. Požadujeme vyučení, pracovní morálku, manuální zručnost, zodpovědnost a výborný zdravotní stav pro fyzicky náročnou práci.",
    "content_hash": "da1c478cc030",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 0,
    "category": "Jiné",
    "reason": "Jde o manuální výrobní práci ve směnném provozu, což uchazečka výslovně odmítá.",
    "shift_risk": true,
-   "scored_hash": "da1c478cc030:2"
+   "scored_hash": "da1c478cc030:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:00847046:eca9530af6": {
    "id": "web:00847046:eca9530af6",
@@ -21776,15 +21815,15 @@
    "description": "Požadujeme vzdělání dle zákona č. 108/2006 Sb., praxi min. 1 rok, znalost PC, řidičský průkaz sk. B a trestní bezúhonnost. Náplň práce zahrnuje sociální práci s klienty s mentálním, zdravotním a kombinovaným postižením.",
    "content_hash": "9b226f65957d",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice sociálního pracovníka vyžaduje speciální zákonné vzdělání, které uchazečka nemá.",
    "shift_risk": false,
-   "scored_hash": "9b226f65957d:2"
+   "scored_hash": "9b226f65957d:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:00847461:a2e4c2931d": {
    "id": "web:00847461:a2e4c2931d",
@@ -21802,15 +21841,15 @@
    "description": "Požadujeme splnění kvalifikačních požadavků dle zákona č. 108/2006 Sb., VOŠ nebo VŠ vzdělání, organizační a komunikační schopnosti, kladný přístup k lidem s postižením, týmovou spolupráci, znalost práce na PC, samostatnost, pečlivost, čistý trestní rejstřík a řidičský průkaz skupiny B. Praxe v oboru je výhodou.",
    "content_hash": "401e83d8ca2b",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 1,
    "category": "Jiné",
    "reason": "Pozice vyžaduje VOŠ nebo VŠ sociálního směru a splnění zákona o sociálních službách.",
    "shift_risk": false,
-   "scored_hash": "401e83d8ca2b:2"
+   "scored_hash": "401e83d8ca2b:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:00847461:9eed22be24": {
    "id": "web:00847461:9eed22be24",
@@ -21828,15 +21867,15 @@
    "description": "Odborná způsobilost dle zákona 96/2004 Sb., spolehlivost, zodpovědnost, empatie a týmová spolupráce. Náplní je ošetřovatelská péče a nepedagogická výchovná činnost na podporu rozvoje dětí.",
    "content_hash": "0d6a3487ced0",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 2,
    "category": "Jiné",
    "reason": "Zdravotnická profesi (sestra) neodpovídá profilu ani vzdělání uchazečky.",
    "shift_risk": false,
-   "scored_hash": "0d6a3487ced0:2"
+   "scored_hash": "0d6a3487ced0:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   },
   "web:00297577:078a6fe141": {
    "id": "web:00297577:078a6fe141",
@@ -21857,7 +21896,7 @@
    "last_seen": "2026-12-04",
    "missing_runs": 0,
    "status": "active",
-   "is_new": true,
+   "is_new": false,
    "score": 6,
    "category": "Veřejná správa",
    "reason": "Pozice referenta na MěÚ odpovídá hledané veřejné správě a administrativnímu zaměření.",
@@ -21873,22 +21912,22 @@
    "place": "Sedliště",
    "km": 29.7,
    "wage": "",
-   "shift": "odpolední hodiny 13:00–21:30",
-   "contract": "plný pracovní úvazek (zástup za dočasnou pracovní neschopnost na 1 rok)",
+   "shift": "odpolední hodiny od 13:00 do 21:30",
+   "contract": "plný pracovní úvazek (zástup za dočasnou pracovní neschopnost)",
    "url": "https://www.skola-sedliste.cz/prispevky/nabidka-pracovniho-mista---uklizecka-2092",
    "source_url": "https://www.skola-sedliste.cz",
-   "description": "Nabízíme pracovní místo uklízečky na plný úvazek jako zástup za neschopnost s nástupem od 4. 1. 2027. Předpokládaná doba trvání je 1 rok, pracovní doba převážně odpoledne.",
-   "content_hash": "ed61c727b6fc",
+   "description": "Nabízíme pracovní místo uklízečky na plný pracovní úvazek jako zástup za dočasnou pracovní neschopnost s nástupem od 4. 1. 2027. Předpokládaná doba zaměstnání je jeden rok.",
+   "content_hash": "14f6bd1ca8ce",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "missing_runs": 0,
-   "status": "active",
-   "is_new": true,
    "score": 2,
    "category": "Jiné",
    "reason": "Uklízečka je manuální práce, kterou uchazečka výslovně odmítá.",
    "shift_risk": true,
-   "scored_hash": "ed61c727b6fc:2"
+   "scored_hash": "14f6bd1ca8ce:2",
+   "last_seen": "2026-12-07",
+   "missing_runs": 0,
+   "status": "active",
+   "is_new": false
   }
  }
 }
