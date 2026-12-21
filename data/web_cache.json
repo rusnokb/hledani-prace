@@ -45,15 +45,31 @@
   ]
  },
  "https://pickering.cz/volne-pozice/": {
-  "hash": "b94df2bff4496eb5ffb8b245b36feedd9f914250",
+  "hash": "185b2c488d83891ce66215701666472558b5fcdf",
   "listings": [
+   {
+    "title": "Automatizační technik",
+    "url": "https://pickering.cz/wp-content/uploads/2026/12/shared-image-41.jpg",
+    "place": "Třinec, Česká republika",
+    "contract": "",
+    "shift": "",
+    "description": "Volná pozice automatizačního technika v Třinci. Více informací naleznete v zobrazeném inzerátu."
+   },
+   {
+    "title": "Celní deklarant",
+    "url": "https://pickering.cz/wp-content/uploads/2026/12/PG-INZERAT-Celni-deklarant-12-2026-v1-scaled.jpg",
+    "place": "Bystřice, Česká republika",
+    "contract": "",
+    "shift": "",
+    "description": "Volná pozice celního deklaranta v Bystřici. Podrobnosti jsou uvedeny v inzerátu."
+   },
    {
     "title": "Specialista systému kvality",
     "url": "https://pickering.cz/wp-content/uploads/2026/12/PE-INZERAT-Specialista-systemu-kvality-11-2026-v1-scaled.jpg",
     "place": "Třinec, Česká republika",
     "contract": "",
     "shift": "",
-    "description": "Pozice v oblasti kvality (Pickering Electronics)."
+    "description": "Pozice specialisty systému kvality v Třinci. Detaily naleznete v detailu inzerátu."
    },
    {
     "title": "Junior Embedded Software Developer",
@@ -61,7 +77,7 @@
     "place": "Bystřice, Česká republika",
     "contract": "",
     "shift": "",
-    "description": "Vývoj embedded software pro Pickering Interfaces."
+    "description": "Hledáme Junior Embedded Software Developera do Bystřice. Požadavky a náplň práce v inzerátu."
    },
    {
     "title": "Montážní pracovník",
@@ -69,7 +85,7 @@
     "place": "Třinec, Česká republika",
     "contract": "",
     "shift": "",
-    "description": "Montážní práce v Pickering Electronics."
+    "description": "Volná pracovní pozice montážního pracovníka v Třinci. Více informací v inzerátu."
    },
    {
     "title": "Junior Aplication Software developer",
@@ -77,31 +93,7 @@
     "place": "Bystřice, Česká republika",
     "contract": "",
     "shift": "",
-    "description": "Vývoj aplikačního software pro Pickering Interfaces."
-   },
-   {
-    "title": "Specialista BOZP/PO",
-    "url": "https://pickering.cz/wp-content/uploads/2026/11/PI-INZERAT-Specialista-BOZP-PO-11-2026-scaled.jpg",
-    "place": "Bystřice, Česká republika",
-    "contract": "",
-    "shift": "",
-    "description": "Zajištění úkolů v oblasti bezpečnosti a ochrany zdraví při práci a požární ochrany."
-   },
-   {
-    "title": "Back office technického prodeje",
-    "url": "https://pickering.cz/wp-content/uploads/2026/11/PC-INZERAT-Back-office-technickeho-prodeje-10-2026-v1-scaled.jpg",
-    "place": "Bystřice, Česká republika",
-    "contract": "",
-    "shift": "",
-    "description": "Zázemí pro technický prodej v Pickering Connect."
-   },
-   {
-    "title": "Technik výroby B/NPI",
-    "url": "https://pickering.cz/wp-content/uploads/2026/10/PI-INZERAT-Technik-vyroby-B-NPI-10-2026-v1-scaled.jpg",
-    "place": "Bystřice, Česká republika",
-    "contract": "",
-    "shift": "",
-    "description": "Technická pozice ve výrobě pro Pickering Interfaces."
+    "description": "Hledáme Junior Aplication Software developera v Bystřici. Podrobnosti v přiloženém inzerátu."
    }
   ],
   "more": []
@@ -493,15 +485,15 @@
   "more": []
  },
  "https://www.kohut.cz/prace/": {
-  "hash": "8d000497d800fcc24884a5dbf48cd8016f51548a",
+  "hash": "9b0247208798f5e57a0674ed76f7fe67b375a473",
   "listings": [
    {
     "title": "SERVISNÍ TECHNIK",
     "url": "https://www.kohut.cz/prace/",
-    "place": "Třinec / Smilovice",
+    "place": "Smilovice",
     "contract": "",
-    "shift": "Pracovní doba 6:00 – 14:30, volné víkendy",
-    "description": "Nabízíme zázemí stabilní rodinné společnosti, přátelský kolektiv, obědy zdarma, vzdělávání a mobilní telefon. Požadujeme SŠ/SOU technického směru (příp. chuť se učit), řidičský průkaz skupiny B a zkušenost s opravami stavebních strojů výhodou."
+    "shift": "6:00 – 14:30, volné víkendy",
+    "description": "Požadujeme SŠ nebo SOU technického směru (příp. chuť se učit) a řidičský průkaz skupiny B. Zkušenost s opravami stavebních strojů je výhodou. Nabízíme zázemí stabilní rodinné společnosti, přátelský kolektiv, obědy zdarma, vzdělávání a mobilní telefon."
    }
   ],
   "more": []
@@ -543,7 +535,7 @@
   "more": []
  },
  "https://www.malezdravi.cz/cz/7/kariera": {
-  "hash": "b771fa06dfd5e2c67ebe40766b7664ec1039987c",
+  "hash": "ed2de002dabe077ffdfce0017faf533d7fa3432b",
   "listings": []
  },
  "https://www.malezdravi.cz/nabidka-zamestnani": {
@@ -698,15 +690,15 @@
   ]
  },
  "https://www.mojeambulance.cz/kariera/": {
-  "hash": "d226042304e746ad278e9dd94b7b85f328b08920",
+  "hash": "c041e0de250445055d452b8d9728b4a812590e34",
   "listings": [
    {
-    "title": "Praktický lékař / lékařka s atestací",
+    "title": "Praktický lékař / lékařka s atestací (L3)",
     "url": "https://www.praktikjebudoucnost.cz/svet-praktika/prakticky-lekar-s-atestaci-praha-karlin",
     "place": "Praha - Karlín",
     "contract": "",
     "shift": "",
-    "description": "Do nové ordinace MOJE AMBULANCE v pražském Karlíně hledáme praktické lékařky a lékaře s atestací (L3)."
+    "description": "Do nové ordinace MOJE AMBULANCE v pražském Karlíně hledáme praktické lékařky a lékaře s atestací. Nabízíme moderní vybavení, tým kolegů pro konzultace a minimální administrativu."
    }
   ],
   "more": []
@@ -1012,7 +1004,7 @@
   "more": []
  },
  "https://deluwork.cz/nabidky-prace/": {
-  "hash": "c9481163540eba0aee4ede1a3fcce7b78d96f9f1",
+  "hash": "194528f0455086b40d84e46deb7eee52ca78e754",
   "listings": [
    {
     "title": "Inspektor kvality",
@@ -1107,8 +1099,8 @@
     "url": "https://deluwork.cz/nabidky-prace/operator-vyroby-cesky-tesin",
     "place": "Český Těšín",
     "contract": "Pracovní smlouva",
-    "shift": "Třísměnný provoz",
-    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně. Hlavní pracovní poměr, směnný provoz, svoz z Karviné a Havířova."
+    "shift": "Směnný provoz",
+    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně."
    },
    {
     "title": "Operátor výroby",
@@ -1162,7 +1154,7 @@
   "more": []
  },
  "https://deluwork.cz/job/delnik-ve-strojirenske-vyrobe-rychvald/": {
-  "hash": "c9481163540eba0aee4ede1a3fcce7b78d96f9f1",
+  "hash": "194528f0455086b40d84e46deb7eee52ca78e754",
   "listings": [
    {
     "title": "Inspektor kvality",
@@ -1170,7 +1162,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Vstupní, mezioperační a výstupní kontrola dílů u výrobce dílů pro sedačky v Třinci, měření a evidence neshodných výrobků."
+    "description": "Vstupní, mezioperační a výstupní kontrola dílů u výrobce dílů pro sedačky v Třinci, měření a evidence neshodných výrobků. Třísměnný provoz."
    },
    {
     "title": "Svářeč, dovařovač",
@@ -1178,7 +1170,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Ruční svařování a dovařování dílů u výrobce vlakových sedadel ve Fryčovicích, opravy a začišťování svarů po robotickém svařování."
+    "description": "Ruční svařování a dovařování dílů u výrobce vlakových sedadel ve Fryčovicích, opravy a začišťování svarů po robotickém svařování. Dvousměnný provoz."
    },
    {
     "title": "Skladník / doplňovač s VZV",
@@ -1186,7 +1178,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Skladník s VZV u výrobce dílů pro sedačky v Třinci: příjem a zaskladnění materiálu, zásobování výrobních linek a příprava expedice."
+    "description": "Skladník s VZV u výrobce dílů pro sedačky v Třinci: příjem a zaskladnění materiálu, zásobování výrobních linek a příprava expedice. Třísměnný provoz."
    },
    {
     "title": "Pracovník lakovny a montáže",
@@ -1194,7 +1186,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Lakování a montáž dílů v Třinci: příprava povrchů, práce na lakovací lince a kompletace dílů."
+    "description": "Lakování a montáž dílů v Třinci: příprava povrchů, práce na lakovací lince a kompletace dílů. Třísměnný provoz."
    },
    {
     "title": "Operátor čalounické dílny",
@@ -1202,7 +1194,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Čalounění sedadel u výrobce vlakových sedadel ve Fryčovicích: příprava potahů a výplní, ruční i strojní čalounění."
+    "description": "Čalounění sedadel u výrobce vlakových sedadel ve Fryčovicích: příprava potahů a výplní, ruční i strojní čalounění. Směnný provoz, příspěvek na dopravu."
    },
    {
     "title": "Skladník s VZV",
@@ -1210,7 +1202,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Skladník s VZV u výrobce vlakových sedadel ve Fryčovicích: příjem, vychystávání a nakládka materiálu."
+    "description": "Skladník s VZV u výrobce vlakových sedadel ve Fryčovicích: příjem, vychystávání a nakládka materiálu. Dvousměnný provoz, příspěvek na dopravu."
    },
    {
     "title": "Svářeč",
@@ -1218,7 +1210,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Svařování kovových dílů a konstrukcí u výrobce vlakových sedadel ve Fryčovicích podle výkresů."
+    "description": "Svařování kovových dílů a konstrukcí u výrobce vlakových sedadel ve Fryčovicích podle výkresů. Dvousměnný provoz, příspěvek na dopravu."
    },
    {
     "title": "Svářeč",
@@ -1226,7 +1218,7 @@
     "place": "Karviná",
     "contract": "Hlavní pracovní poměr",
     "shift": "Třísměnný provoz",
-    "description": "Svařování kovových dílů u výrobce výfuků v Karviné podle výkresové dokumentace, včetně kontroly svarů."
+    "description": "Svařování kovových dílů u výrobce výfuků v Karviné podle výkresové dokumentace, včetně kontroly svarů. Hlavní pracovní poměr, třísměnný provoz."
    },
    {
     "title": "Skladník a manipulant s odpadem",
@@ -1234,7 +1226,7 @@
     "place": "Karviná",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Sklad a odpady u výrobce výfuků v Karviné: příjem a výdej materiálu, třídění a lisování odpadu, práce s VZV."
+    "description": "Sklad a odpady u výrobce výfuků v Karviné: příjem a výdej materiálu, třídění a lisování odpadu, práce s VZV. Třísměnný provoz."
    },
    {
     "title": "Operátor výroby",
@@ -1242,7 +1234,7 @@
     "place": "Karviná",
     "contract": "Hlavní pracovní poměr",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních strojů a linek u výrobce výfuků v Karviné, montáž, kontrola a balení dílů."
+    "description": "Obsluha výrobních strojů a linek u výrobce výfuků v Karviné, montáž, kontrola a balení dílů. Hlavní pracovní poměr, třísměnný provoz."
    },
    {
     "title": "Operátor výroby",
@@ -1250,7 +1242,7 @@
     "place": "Chlebovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních strojů a linek u výrobce autodílů v Chlebovicích, montáž a kontrola výrobků."
+    "description": "Obsluha výrobních strojů a linek u výrobce autodílů v Chlebovicích, montáž a kontrola výrobků. Třísměnný provoz."
    },
    {
     "title": "Operátor výroby",
@@ -1258,7 +1250,7 @@
     "place": "Český Těšín",
     "contract": "Hlavní pracovní poměr",
     "shift": "Směnný provoz",
-    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně. Svoz z Karviné a Havířova."
+    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně. Hlavní pracovní poměr, směnný provoz, svoz z Karviné a Havířova."
    },
    {
     "title": "Operátor výroby",
@@ -1266,7 +1258,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních linek a montáž dílů u výrobce dílů pro sedačky v Třinci, včetně kontroly kvality."
+    "description": "Obsluha výrobních linek a montáž dílů u výrobce dílů pro sedačky v Třinci, včetně kontroly kvality. Třísměnný provoz."
    },
    {
     "title": "Skladník, zásobování linek",
@@ -1274,7 +1266,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Skladník u výrobce dílů pro sedačky v Třinci: příjem materiálu, skladový systém a zavážení výrobních linek."
+    "description": "Skladník u výrobce dílů pro sedačky v Třinci: příjem materiálu, skladový systém a zavážení výrobních linek. Třísměnný provoz."
    },
    {
     "title": "Inspektor kvality",
@@ -1282,7 +1274,7 @@
     "place": "Karviná",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Kontrola kvality výrobků u výrobce výfuků v Karviné: vizuální a rozměrová kontrola podle výkresů, práce s měřidly."
+    "description": "Kontrola kvality výrobků u výrobce výfuků v Karviné: vizuální a rozměrová kontrola podle výkresů, práce s měřidly. Třísměnný provoz."
    },
    {
     "title": "Montážní dělník",
@@ -1290,7 +1282,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Montáž vlakových sedadel ve Fryčovicích: předmontáž, finální montáž, kontrola a balení výrobků."
+    "description": "Montáž vlakových sedadel ve Fryčovicích: předmontáž, finální montáž, kontrola a balení výrobků. Dvousměnný provoz."
    },
    {
     "title": "Základač do svařovacího robota",
@@ -1298,7 +1290,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Zakládání dílů do svařovacího robota u výrobce vlakových sedadel ve Fryčovicích a kontrola svarů."
+    "description": "Zakládání dílů do svařovacího robota u výrobce vlakových sedadel ve Fryčovicích a kontrola svarů. Třísměnný provoz, příspěvek na dopravu."
    },
    {
     "title": "Pracovník lakovny",
@@ -1306,7 +1298,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Lakovna u výrobce vlakových sedadel ve Fryčovicích: příprava povrchů, lakování a kontrola povrchové úpravy."
+    "description": "Lakovna u výrobce vlakových sedadel ve Fryčovicích: příprava povrchů, lakování a kontrola povrchové úpravy. Dvousměnný provoz, příspěvek na dopravu."
    }
   ],
   "more": [
@@ -1314,55 +1306,63 @@
   ]
  },
  "https://www.finidr.cz/kariera": {
-  "hash": "de091934ac9e5ae6fb6a78338c573765929a26a4",
+  "hash": "02c5b220841a4148525969aa6d71e11b26b48906",
   "listings": [
    {
     "title": "Vedoucí skladu a interní logistiky",
     "url": "https://www.finidr.cz/pozice/vedouci-skladu-a-interni-logistiky/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
     "shift": "",
-    "description": "Aktuálně volná pracovní pozice vedoucího skladu a interní logistiky ve společnosti FINIDR, s.r.o."
+    "description": "Aktuální volná pracovní pozice Vedoucí skladu a interní logistiky v organizaci FINIDR, s.r.o."
    },
    {
     "title": "VÝVOJÁŘ INTERNÍCH SYSTÉMŮ / SQL SPECIALISTA",
     "url": "https://www.finidr.cz/pozice/senior-it-specialista-pro-sql-a-kyberbezpecnost/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
     "shift": "",
-    "description": "Aktuálně volná pozice vývojáře interních systémů a SQL specialisty."
+    "description": "Aktuální volná pracovní pozice VÝVOJÁŘ INTERNÍCH SYSTÉMŮ / SQL SPECIALISTA v organizaci FINIDR, s.r.o."
    },
    {
     "title": "Směnový mistr výroby / Zástupce vedoucího tisku",
     "url": "https://www.finidr.cz/pozice/smenovy-mistr-vyroby-zastupce-vedouciho-tisku/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
-    "shift": "Směnový provoz",
-    "description": "Volná pozice směnového mistra výroby a zástupce vedoucího tisku."
+    "shift": "",
+    "description": "Aktuální volná pracovní pozice Směnový mistr výroby / Zástupce vedoucího tisku v organizaci FINIDR, s.r.o."
+   },
+   {
+    "title": "Instalatér a Stavební údržbář",
+    "url": "https://www.finidr.cz/pozice/instalater-a-stavebni-udrzbar/",
+    "place": "Český Těšín",
+    "contract": "",
+    "shift": "",
+    "description": "Aktuální volná pracovní pozice Instalatér a Stavební údržbář v organizaci FINIDR, s.r.o."
    },
    {
     "title": "Pomocný pracovník ve výrobě",
     "url": "https://www.finidr.cz/pozice/pomocny-pracovnik-ve-vyrobe/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
     "shift": "",
-    "description": "Volná pozice pomocného pracovníka ve výrobě."
+    "description": "Aktuální volná pracovní pozice Pomocný pracovník ve výrobě v organizaci FINIDR, s.r.o."
    },
    {
     "title": "Skladník/Skladnice",
     "url": "https://www.finidr.cz/pozice/skladnik-skladnice/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
     "shift": "",
-    "description": "Volná pozice skladníka či skladnice."
+    "description": "Aktuální volná pracovní pozice Skladník/Skladnice v organizaci FINIDR, s.r.o."
    },
    {
     "title": "Strojník ve výrobě",
     "url": "https://www.finidr.cz/pozice/strojnik-strojnice-ve-vyrobe/",
-    "place": "",
+    "place": "Český Těšín",
     "contract": "",
     "shift": "",
-    "description": "Volná pozice strojníka nebo strojnice ve výrobě."
+    "description": "Aktuální volná pracovní pozice Strojník ve výrobě v organizaci FINIDR, s.r.o."
    }
   ],
   "more": []
@@ -1533,12 +1533,12 @@
   "more": []
  },
  "https://www.stavorenol.cz/profil-spolecnosti": {
-  "hash": "5144f05a9f2e8c9aeb848396487249f63063b924",
+  "hash": "3ca7c257895a23d18dd7b3aea03275c5ef2689f0",
   "listings": [],
   "more": []
  },
  "https://www.slezskadiakonie.cz/kariera/": {
-  "hash": "c60315a5fe20d5d18d3033201b6860d467024643",
+  "hash": "76e9f3ada9cfe7547f9fdad16eb65056e8fcbf3d",
   "listings": [],
   "more": [
    "https://www.slezskadiakonie.cz/kariera/nabidka-volnych-pracovnich-mist/"
@@ -1700,17 +1700,8 @@
   "listings": []
  },
  "https://hec-czech.cz/volna-mista/": {
-  "hash": "0a4bb505891210ee8b1b1eeda6798027f31be461",
-  "listings": [
-   {
-    "title": "Obsluha a údržba protipožárních systémů a zařízení",
-    "url": "https://hec-czech.cz/obsluha-a-udrzba-protipozarnich-systemu-a-zarizeni/",
-    "place": "",
-    "contract": "",
-    "shift": "",
-    "description": "Aktuální volná pozice pro obsluhu a údržbu protipožárních systémů a zařízení v organizaci HYUNDAI ENGINEERING CZECH s.r.o."
-   }
-  ],
+  "hash": "2413e49c0821837059ac72facb5f55575b9cc1ad",
+  "listings": [],
   "more": []
  },
  "https://www.hyundai-motor.cz/kariera/": {
@@ -1719,23 +1710,15 @@
   "more": []
  },
  "https://www.kariera-hyundai.cz/": {
-  "hash": "73200c7356e6facaeb814c9fbbddfcff8952106a",
+  "hash": "54f9831fc5763f4139185f2d2df901f13b62742c",
   "listings": [
-   {
-    "title": "Robot operátor",
-    "url": "https://www.kariera-hyundai.cz/volne-pozice/robot-operator-3",
-    "place": "Výroba",
-    "contract": "Plný úvazek",
-    "shift": "",
-    "description": "Dělnická pozice v oblasti výroby, zaměřená na práci s roboty a obsluhu provozu."
-   },
    {
     "title": "Inženýr výrobních procesů – elektro & nové modely",
     "url": "https://www.kariera-hyundai.cz/volne-pozice/inzenyr-vyrobnich-procesu--elektro--nove-modely-1",
     "place": "Výroba",
     "contract": "Plný úvazek",
     "shift": "",
-    "description": "Odborná pozice ve výrobě zaměřená na elektro oblasti a zavádění nových modelů."
+    "description": "Odborná pozice zaměřená na výrobní procesy v oblasti elektro a nových modelů."
    },
    {
     "title": "Specialista vývojového inženýrství",
@@ -1743,7 +1726,7 @@
     "place": "Výroba",
     "contract": "Plný úvazek",
     "shift": "",
-    "description": "Odborná pozice pro specialistu v oblasti vývojového inženýrství ve výrobním prostředí."
+    "description": "Odborná pozice pro specialistu v oblasti vývojového inženýrství."
    }
   ],
   "more": [
@@ -1751,23 +1734,15 @@
   ]
  },
  "https://www.kariera-hyundai.cz/volne-pozice": {
-  "hash": "3568a95f4da704479aa037bfd75610062d4228b0",
+  "hash": "6ce6da7be4ac14ae4afcb905c9fe63cb1ae7fc31",
   "listings": [
-   {
-    "title": "Robot operátor",
-    "url": "https://www.kariera-hyundai.cz/volne-pozice/robot-operator-3",
-    "place": "Výroba",
-    "contract": "Plný úvazek",
-    "shift": "",
-    "description": "Dělnická pozice robota operátora v oblasti výroby na plný úvazek."
-   },
    {
     "title": "Inženýr výrobních procesů – elektro & nové modely",
     "url": "https://www.kariera-hyundai.cz/volne-pozice/inzenyr-vyrobnich-procesu--elektro--nove-modely-1",
     "place": "Výroba",
     "contract": "Plný úvazek",
     "shift": "",
-    "description": "Odborná pozice inženýra výrobních procesů se zaměřením na elektro a nové modely."
+    "description": "Odborná pozice v oblasti výroby na plný úvazek."
    },
    {
     "title": "Specialista vývojového inženýrství",
@@ -1775,7 +1750,7 @@
     "place": "Výroba",
     "contract": "Plný úvazek",
     "shift": "",
-    "description": "Odborná pozice specialisty vývojového inženýrství v oblasti výroby."
+    "description": "Odborná pozice v oblasti výroby na plný úvazek."
    }
   ],
   "more": []
@@ -2095,30 +2070,22 @@
   ]
  },
  "https://www.gscaltex.cz/kariera/volne-pozice/": {
-  "hash": "8ee0ff6359eee65ffa6600ec5032f45357cbabc3",
+  "hash": "8c9eff991aee1d55c304dbce5ed9f7413753450b",
   "listings": [
    {
-    "title": "Operátor výroby",
-    "url": "https://www.gscaltex.cz/operator-vyroby/",
+    "title": "Skladník / Řidič VZV",
+    "url": "https://www.gscaltex.cz/skladnik-ridic-vzv/",
     "place": "Karviná",
     "contract": "",
-    "shift": "Nástup ihned",
-    "description": "Obsluha strojů, kontrola a příprava surovin. Nástup ihned."
-   },
-   {
-    "title": "Operátor technického oddělení",
-    "url": "https://www.gscaltex.cz/operator-technickeho-oddeleni/",
-    "place": "Karviná",
-    "contract": "",
-    "shift": "Nástup ihned",
-    "description": "Příprava směsi, obsluha vstřikovacího zařízení, kontrola barevnosti a balení vzorků. Nástup ihned."
+    "shift": "",
+    "description": "Příjem, kontrola, uskladnění a expedice materiálu. Nástup ihned."
    },
    {
     "title": "Specialista obchodního rozvoje",
     "url": "https://www.gscaltex.cz/12218-2/",
     "place": "Karviná",
     "contract": "",
-    "shift": "Nástup ihned",
+    "shift": "",
     "description": "Rozvoj nových zákazníků, obchodních příležitostí a nového businessu na evropském trhu. Nástup ihned."
    }
   ],
@@ -2385,7 +2352,7 @@
   "more": []
  },
  "https://www.medplus.cz/kariera/": {
-  "hash": "9e9ecf9339fa9e9ba1ff3b612c0261dcbe4ae790",
+  "hash": "65e8a3f2c7ec02c708da560eda9426cdc0771d71",
   "listings": [],
   "more": []
  },
@@ -2478,79 +2445,71 @@
   ]
  },
  "https://www.semag.cz/kariera": {
-  "hash": "b28cee4d61a7f5feed90a88f9cb0ec568a2998d4",
+  "hash": "f23feed90c9a53f6eb937cf8911f593ca40732a4",
   "listings": [
    {
     "title": "ELEKTRIKÁŘ - NÁBOROVÝ PŘÍSPĚVEK AŽ 50 000,- Kč",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov-Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "ranní a odpolední dle rozpisu, pondělí - neděle, každý 3. víkend pracovní, úvazek 38,75 hod",
-    "description": "Údržba strojů, zařízení budov a externích provozoven, výměny, opravy, odstraňování provozních závad. Požadujeme praxi min. 3 roky, vyhlášku 50/1978 Sb. § 6, technické myšlení, ŘP skupiny B a čistý trestní rejstřík."
+    "shift": "úvazek 38,75 hod, ranní a odpolední směny, každý 3. víkend pracovní",
+    "description": "Požadujeme praxi minimálně 3 roky, platnou vyhlášku 50/1978 Sb. (§ 6), ŘP skupiny B a technické myšlení. Náplní je údržba strojů, zařízení budov a odstraňování závad."
    },
    {
     "title": "EXPEDIENT/KA - NÁBOROVÝ PŘÍSPĚVEK AŽ 30 000,- Kč",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov - Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "směnný provoz (pondělí - neděle), převážně noční od 19:00, úvazek 30 nebo 35 hod/týdně",
-    "description": "Příprava a vychystávání pečiva dle dodacích listů pro odběratele. Požadujeme vyučení, znalost českého jazyka, výbornou pracovní morálku a spolehlivost, výborné počty."
+    "shift": "úvazek 30,0 nebo 35,0 hod/týden, převážně noční směny od 19:00",
+    "description": "Náplní je příprava a vychystávání pečiva dle dodacích listů pro odběratele. Požadujeme vyučení, dobrou pracovní morálku a spolehlivost."
    },
    {
     "title": "Dělník v pekárenské výrobě - CHLEBA",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov - Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "denní a noční 12hod směny, krátký a dlouhý týden, úvazek 35,0 hod/týdně",
-    "description": "Výroba chleba v pekárenské výrobě. Požadujeme vyučení, pracovní morálku, manuální zručnost, zodpovědnost a výborný zdravotní stav pro fyzicky náročnou práci."
+    "shift": "úvazek 35,0 hod/týdně, denní a noční 12hod směny, krátký/dlouhý týden",
+    "description": "Výroba chleba v pekárenské výrobě. Požadujeme vyučení, pracovní morálku, manuální zručnost a výborný zdravotní stav pro fyzicky náročnou práci."
    },
    {
     "title": "MÍSIČ JEMNÉHO PEČIVA",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov - Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "ranní a odpolední směny, práce o víkendu, úvazek 35,0 hod/týdne",
-    "description": "Mísič jemného pečiva. Práce vhodná pro muže z důvodu vysoké fyzické zátěže a zvedání těžkých břemen. Požadujeme vyučení, základní práci s PC a výborný zdravotní stav."
+    "shift": "úvazek 35,0 hod/týden, ranní a odpolední směny, ranní od 5:00",
+    "description": "Práce vhodná pro muže z důvodu vysoké fyzické zátěže a zvedání těžkých břemen. Požadujeme vyučení a spolehlivost."
    },
    {
     "title": "Dělník v pekárenské výrobě - SMAŽENÁ VÝROBA",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov - Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "ranní a odpolední směny, pondělí - neděle, úvazek 35,00 hod",
-    "description": "Smažená výroba (koblihy, kapsy, rohlíčky), obsluha fritéz, polévání výrobků. Požadujeme vyučení, 5 let praxe, dobrou manuální zručnost a zdravotní průkaz."
+    "shift": "úvazek 35,00 hod, ranní a převážně odpolední směny",
+    "description": "Obsluha fritéz a polévání výrobků (koblihy, kapsy, rohlíčky). Požadujeme 5 let praxe, vyučení a dobrou manuální zručnost."
    },
    {
-    "title": "CUKRÁŘ/KA",
+    "title": "SKLADNÍK",
     "url": "https://www.semag.cz/kariera",
     "place": "Havířov - Šumbark",
     "contract": "Hlavní pracovní poměr",
-    "shift": "ranní a noční směny (ranní po-pá, noční ne-pá)",
-    "description": "Příprava korpusů, náplní, krémů, dezertů a zdobení dortů. Nástup v lednu 2027. Požadujeme výuční list v oboru cukrář/ka, praxi min. 2 roky, manuální zručnost a rychlost."
+    "shift": "pondělí - pátek, 1-2 soboty v měsíci, ranní směny od 6:00",
+    "description": "Příjem surovin, výdej do výroby a práce v myčce přepravních obalů. Požadujeme vyučení, 3 roky praxe, průkaz VZV a výbornou fyzickou zdatnost."
    },
    {
     "title": "PRODAVAČ/KA - POKLADNÍ - PRIMA PEKÁRNA - Ostrava - M. Hory",
     "url": "https://www.semag.cz/kariera",
     "place": "Ostrava - Mariánské Hory",
     "contract": "Hlavní pracovní poměr - 6 hod úvazek",
-    "shift": "pondělí - neděle, ranní (od 4:45) a odpolední směny",
-    "description": "Příprava, vypékání a prodej pekárenských výrobků, obložených baget a polévek. Požadujeme vyučení, komunikativnost, příjemné vystupování a manuální zručnost."
+    "shift": "ranní a odpolední směny, ranní od 4:45",
+    "description": "Příprava, vypékání a prodej pekárenských výrobků, baget a polévek v OD Kaufland. Požadujeme vyučení, komunikativnost a spolehlivost."
    },
    {
     "title": "PRODAVAČ/KA - POKLADNÍ - PRIMA PEKÁRNA - Ostrava - Poruba",
     "url": "https://www.semag.cz/kariera",
     "place": "Ostrava - Poruba",
     "contract": "Hlavní pracovní poměr",
-    "shift": "pondělí - neděle, ranní (od 4:45) a odpolední směny",
-    "description": "Příprava, vypékání a prodej pekárenských výrobků, obložených baget a polévek. Požadujeme vyučení, znalost českého jazyka, komunikativnost a spolehlivost."
-   },
-   {
-    "title": "PRODAVAČ/KA - POKLADNÍ - PRIMA PEKÁRNA - ŠUMPERK",
-    "url": "https://www.semag.cz/kariera",
-    "place": "Šumperk",
-    "contract": "Hlavní pracovní poměr",
-    "shift": "pondělí - neděle, ranní (od 4:45) a odpolední směny",
-    "description": "Příprava, vypékání a prodej pekárenských výrobků, obložených baget a polévek. Požadujeme vyučení, manuální zručnost, spolehlivost a výborný zdravotní stav."
+    "shift": "ranní a odpolední směny, ranní od 4:45",
+    "description": "Příprava, vypékání a prodej pekárenských výrobků v OD Kaufland Poruba. Požadujeme vyučení, znalost českého jazyka a příjemné vystupování."
    }
   ],
   "more": []
@@ -2859,7 +2818,7 @@
   "listings": []
  },
  "https://lakum.cz/": {
-  "hash": "cb07787637612811795cb95802fa77e1c83d59f4",
+  "hash": "660fa4cd8bddd7f63dffe1aa1c2fc6cca5a5a066",
   "listings": []
  },
  "http://sky-cz.com/kariera": {
@@ -2912,7 +2871,7 @@
   "more": []
  },
  "https://www.jobs.cz/": {
-  "hash": "54d62eb830ddf900ebbb0958ac03050be1382559",
+  "hash": "23e147940471adafb201ef5e46b02415f27565ba",
   "listings": [],
   "more": []
  },
@@ -3131,28 +3090,28 @@
   "more": []
  },
  "https://senatorium.cz/gaudium/kariera": {
-  "hash": "a2b9719a5d98f00e13c22c31197556bb13d71f5c",
+  "hash": "6e14eff27dbb9df7e0ee2c0aceb8c6644970ea98",
   "listings": [],
   "more": []
  },
  "https://www.hrsystem.cz/kariera/": {
-  "hash": "602b1a99148ce7298094306d16270e12dc8ca5b5",
+  "hash": "f7ca051085767f846580154527ae8ed6f5c18c19",
   "listings": [
    {
     "title": "Servisní technik/řidič",
     "url": "https://www.hrsystem.cz/kariera/",
     "place": "Brno",
     "contract": "",
-    "shift": "pouze na ranní směny",
-    "description": "Náplní je pravidelná údržba a oprava elektrického, benzínového a zahradního nářadí, příprava a kontrola strojů před a po zapůjčení, drobné zámečnické práce a převoz strojů. Požadujeme technické myšlení, manuální zručnost, základní znalost strojů, spolehlivost a řidičský průkaz sk. B (BE výhodou)."
+    "shift": "práce pouze na ranní směny",
+    "description": "Pravidelná údržba a opravy elektrického, benzínového a zahradního nářadí, kontrola a příprava strojů před i po zapůjčení, drobné zámečnické práce a převoz strojů. Požadujeme technické myšlení, manuální zručnost, spolehlivost a řidičský průkaz sk. B."
    },
    {
     "title": "Obchodní zástupce",
     "url": "https://www.hrsystem.cz/kariera/",
     "place": "PRAHA",
     "contract": "",
-    "shift": "pouze na ranní směny",
-    "description": "Náplní je péče o stávající zákazníky, aktivní vyhledávání nových zákazníků a spolupráce s pobočkami. Požadujeme SŠ vzdělání (min. výuční list), praxi v oboru výhodou, zájem o techniku, řidičský průkaz sk. B, komunikativnost, organizační schopnosti a práci na PC."
+    "shift": "práce pouze na ranní směny",
+    "description": "Péče o stávající zákazníky, aktivní vyhledávání nových zákazníků a spolupráce s pobočkami. Požadujeme středoškolské vzdělání, praxi v oboru výhodou, zájem o techniku, řidičský průkaz sk. B, komunikativnost a znalost práce na PC."
    }
   ],
   "more": []
@@ -3175,31 +3134,31 @@
   "more": []
  },
  "https://www.krevnicentrum.cz/kariera/": {
-  "hash": "0f04c183abbdfa89e862d6ed7b3e26a30f009ef9",
+  "hash": "946f53e925961fa061acd4d8f8d8ced1a08dc9d3",
   "listings": [
    {
-    "title": "Pracovník / pracovnice úklidu – dočasný zástup",
-    "url": "https://www.krevnicentrum.cz/hledame-pracovnika-pracovnici-uklidu-ndash-docasny-zastup-139cz44/",
-    "place": "",
+    "title": "Hledáme zdravotní sestru na transfuzní oddělení v Hranicích",
+    "url": "https://www.krevnicentrum.cz/hledame-zdravotni-sestru-na-transfuzni-oddeleni-v-hranicich-265cz44/",
+    "place": "Hranice",
     "contract": "",
-    "shift": "dočasný zástup",
-    "description": "Hledáme pracovníka nebo pracovnici úklidu jako dočasný zástup."
+    "shift": "",
+    "description": "Hledáme zdravotní sestru na transfuzní oddělení."
    },
    {
-    "title": "Lékař / lékařka v oboru Hematologie a transfuzní lékařství",
+    "title": "Hledáme lékaře/lékařky v oboru Hematologie a transfuzní lékařství",
     "url": "https://www.krevnicentrum.cz/hledame-lekare-lekarky-v-oboru-hematologie-a-transfuzni-lekarstvi-144cz44/",
     "place": "",
     "contract": "",
     "shift": "",
-    "description": "Hledáme lékaře či lékařky v oboru hematologie a transfuzní lékařství."
+    "description": "Hledáme lékaře/lékařky v oboru Hematologie a transfuzní lékařství."
    },
    {
-    "title": "Dvě všeobecné sestry do Nového Jičína - na pondělky odpoledne",
+    "title": "Hledáme dvě všeobecné sestry do Nového Jičína - na pondělky odpoledne",
     "url": "https://www.krevnicentrum.cz/hledame-dve-vseobecne-sestry-do-noveho-jicina-na-pondelky-odpoledne-263cz44/",
     "place": "Nový Jičín",
     "contract": "",
-    "shift": "na pondělky odpoledne",
-    "description": "Hledáme dvě všeobecné sestry do pobočky v Novém Jičíně na práci v pondělky odpoledne."
+    "shift": "pondělky odpoledne",
+    "description": "Hledáme dvě všeobecné sestry do Nového Jičína na pondělky odpoledne."
    }
   ],
   "more": []
@@ -3360,39 +3319,21 @@
   "more": []
  },
  "https://trestles.cz/kariera/": {
-  "hash": "7289adde7b6e5ae430e16796546a0d7a82b1e015",
+  "hash": "d5f59747b004d7d41f713241b4bc6268b40cf58c",
   "listings": []
  },
  "https://www.csptrinec.cz/o-nas/kariera/": {
-  "hash": "fdf1dbf740365d3a5a8b3e56028ac494165f840e",
-  "listings": [
-   {
-    "title": "Pracovník v sociálních službách v Osobní asistenci",
-    "url": "https://www.csptrinec.cz/volna-pracovni-pozice-pracovnik-v-socialnich-sluzbach-v-osobni-asistenci/",
-    "place": "",
-    "contract": "",
-    "shift": "",
-    "description": "Volná pracovní pozice na pozici pracovník v sociálních službách pro oblast Osobní asistence."
-   }
-  ],
+  "hash": "43c4c8121bcb0334cb6a4ac2279fcd136502bd0f",
+  "listings": [],
   "more": []
  },
  "https://www.csptrinec.cz/rubriky/kariera/": {
-  "hash": "d21e64265ea7ce43204b2c0b231e5deda5b01b71",
-  "listings": [
-   {
-    "title": "Pracovník v sociálních službách v Osobní asistenci",
-    "url": "https://www.csptrinec.cz/volna-pracovni-pozice-pracovnik-v-socialnich-sluzbach-v-osobni-asistenci/",
-    "place": "",
-    "contract": "",
-    "shift": "",
-    "description": "Volná pracovní pozice na pozici pracovník v sociálních službách v Osobní asistenci."
-   }
-  ],
+  "hash": "e1d53e80ed1064e16801585d43c05edc84044055",
+  "listings": [],
   "more": []
  },
  "https://www.knihovnatrinec.cz/o-knihovne/pracovni-prilezitosti/": {
-  "hash": "bcb522ea45c92c18ae360adcb8778e1616482572",
+  "hash": "650eae723cb6f67fe446bec6610805fb6a8d79ec",
   "listings": [],
   "more": []
  },
@@ -3521,7 +3462,7 @@
   "more": []
  },
  "https://www.sante-havirov.cz/cs/nabidka-prace.html": {
-  "hash": "150309fb813dfbb1879900ebb388a17f8e2f0f81",
+  "hash": "e6a1776ea7b477220678a5dce123263393d993b3",
   "listings": [],
   "more": []
  },
@@ -3620,12 +3561,12 @@
   "listings": []
  },
  "https://www.dsfm.cz/kontakt/kariera/": {
-  "hash": "7ed98553a8940b2d707b9ab81dd2a8747e4b8de4",
+  "hash": "05982ac997980e9c9c858f945d9748e313bde3c3",
   "listings": [
    {
     "title": "Pracovník v sociálních službách",
     "url": "https://www.dsfm.cz/kontakt/kariera/pracovnik-v-socialnich-sluzbach-2182cs.html",
-    "place": "Domov pro seniory Frýdek-Místek",
+    "place": "Frýdek-Místek",
     "contract": "",
     "shift": "",
     "description": "Do pracovního týmu přijmeme pracovníky na pozici pracovník v sociálních službách na pobytovou sociální službu domova pro seniory."
@@ -3633,7 +3574,7 @@
    {
     "title": "Všeobecná sestra v sociálních službách pro Domov se zvláštním režimem",
     "url": "https://www.dsfm.cz/kontakt/kariera/vseobecna-sestra-vsocialnich-sluzbach-pro-domov-se-zvlastnim-rezimem-2192cs.html",
-    "place": "Domov se zvláštním režimem",
+    "place": "Frýdek-Místek",
     "contract": "",
     "shift": "",
     "description": "Hledáme všeobecnou sestru v sociálních službách pro domov se zvláštním režimem."
@@ -3854,44 +3795,38 @@
   "more": []
  },
  "https://domovbreziny.cz/volna-pracovni-mista": {
-  "hash": "aa23dd25e17b9fb404a4a4c9d9a2ef0e8c7555c2",
+  "hash": "5aabdef27cf88c64f4d88148b7d5603e289f4a41",
   "listings": [
    {
-    "title": "Kuchař / Kuchařka",
-    "url": "https://domovbreziny.cz/volna-pracovni-mista",
-    "place": "Domov Březiny, Petřvald",
-    "contract": "",
-    "shift": "",
-    "description": "Hledáme vyučeného kuchaře / kuchařku s praxí v oboru pro nové pracoviště. V případě zájmu kontaktujte vedoucí stravovacího provozu Marcelu Bajtkovou na tel.: 733 494 153."
-   },
-   {
     "title": "Pracovník přímé obslužné péče",
-    "url": "https://domovbreziny.cz/volna-pracovni-mista",
-    "place": "Domov Březiny, Petřvald",
+    "url": "https://www.domovbreziny.cz/volna-pracovni-mista/pracovnik-prime-obsluzne-pece",
+    "place": "Petřvald",
     "contract": "",
     "shift": "",
-    "description": "Hledáme pracovníky do nově vznikajících týmů přímé péče. Požadujeme odbornou způsobilost (lze doplnit do 12 měsíců), bezúhonnost, zdravotní způsobilost, schopnost práce na PC, komunikační a týmové schopnosti, empatii a spolehlivost. Životopisy zasílejte vedoucí úseku přímé péče Mgr. Zuzaně Fránkové."
+    "description": "Do nově vznikajících týmů hledáme pracovníky přímé péče pro nové pracoviště organizace DOMOV BŘEZINY, p. o."
    }
   ],
   "more": []
  },
  "https://www.nydek.cz/sluzby-pro-obcany/nabidka-prace/": {
-  "hash": "868e57b46f3deefbcb46580eade63b26941ff947",
+  "hash": "eb7ab32da310d487e014b2677c4ab6f5fa3d9c72",
   "listings": [],
   "more": []
  },
  "https://www.bystrice.cz/uvod/nabidky-prace/": {
-  "hash": "b57efd1e9eeea766ab2606cb92f7958663ef0d7f",
+  "hash": "12535fa55c74a2abcff030bbc71b7f0fe6957f88",
   "listings": [],
-  "more": []
+  "more": [
+   "https://www.bystrice.cz/urad/uredni-deska/"
+  ]
  },
  "https://www.vendryne.cz/obec/sluzby-obce/nabidka-prace/": {
-  "hash": "b9b93df5679f7f8ace823e1e7e06c40d69c644a5",
+  "hash": "ee59c046a1bdef736955093ab95ef1c36075de90",
   "listings": [],
   "more": []
  },
  "https://obechradek.cz/": {
-  "hash": "b462af71b76a8aec327cd4b81e3662950c995a29",
+  "hash": "ed9f69b220a4ad2a1fede521293771535c877987",
   "listings": []
  },
  "https://www.navsi.cz/": {
@@ -3913,20 +3848,20 @@
   ]
  },
  "https://www.obecpisecna.cz/": {
-  "hash": "a04cdd91fc84ba7cd5c40178d119908513ee92f2",
+  "hash": "69a409933ff449b04ea175f100d11f668996c9d9",
   "listings": [],
   "more": []
  },
  "http://www.obecmilikov.cz/": {
-  "hash": "9b5ea7346f3dc41fb513069de700e4f0d25966ee",
+  "hash": "5d5d5a11df4dd9e424bc360836aa677b147c70b3",
   "listings": []
  },
  "https://www.jablunkov.cz/": {
-  "hash": "56a6b16e441a01a9bcf5b886487654d556634090",
+  "hash": "5f527c82bd3858d56349780622a1c0e1f25d0462",
   "listings": []
  },
  "https://www.kosariska.cz/": {
-  "hash": "60173cd327a16592b8f0fcef3e7972e0d6f3d811",
+  "hash": "fcc31d73ad059c52707d9818bb4cc4e32471b64d",
   "listings": []
  },
  "https://www.obecpisek.cz/": {
@@ -3945,15 +3880,15 @@
   "listings": []
  },
  "https://www.ropice.cz/": {
-  "hash": "54fa374042632ad6cea360d088a74d58701acef7",
+  "hash": "df913282d9706eb40f73ff0097b0b5140474c776",
   "listings": []
  },
  "https://www.smilovice.cz/": {
-  "hash": "5a3647e7ba39ec84c05d4d43f9d519f111c91da5",
+  "hash": "46de369b9c60fdcf035429a228e9b742cab677d2",
   "listings": []
  },
  "https://www.obecstritez.cz/": {
-  "hash": "b6df7275cb2e92f4655c0996bcb9e4273a30791b",
+  "hash": "ec956e54e290ac56812f5a84540b58f53767e763",
   "listings": []
  },
  "https://reka.cz/": {
@@ -3961,11 +3896,11 @@
   "listings": []
  },
  "https://www.bukovec.cz/": {
-  "hash": "d88e55c10fa6b1713423302abd5e21051a8f2048",
+  "hash": "0a9cbf4e76b3066ccb4c31766ac1d10eab887baf",
   "listings": []
  },
  "https://www.velopoli.cz/": {
-  "hash": "7a9b87d26ce0764de795c1a5e016ca877c029cc7",
+  "hash": "8988c59ac03d1a11585dffd5c1ce9c9a63f5dc96",
   "listings": []
  },
  "https://www.tesin.cz/volna%2Dpracovni%2Dmista/ds-1600/archiv=0": {
@@ -3998,42 +3933,42 @@
   ]
  },
  "https://www.dolnilomna.cz/": {
-  "hash": "4eeac576d61a34d0123b78755d2ba6523d7aa487",
+  "hash": "57b099cf940d1e878b7d81f0ed948febf158a45e",
   "listings": []
  },
  "https://www.hnojnik.cz/": {
-  "hash": "6d998c7e1be98a41bc1a8ee7701d301ac5739e4d",
+  "hash": "4c064eafbb90a6cac2b851601e2463055595f65a",
   "listings": []
  },
  "https://www.mostyujablunkova.cz/": {
-  "hash": "02cb54dd3d6f611ee6926625ff70d24b0f0c1bdc",
+  "hash": "943014bbafaf10c51b6aa62356c0fd1d83ff7f21",
   "listings": [],
   "more": [
    "https://www.mostyujablunkova.cz/uredni-deska"
   ]
  },
  "https://www.mostyujablunkova.cz/uredni-deska": {
-  "hash": "33ea14066bafb745ad631b68e5758ff752e8e489",
+  "hash": "9aef77c84c001dedbd487ef6ae2a895b7ad2c117",
   "listings": []
  },
  "https://www.obechrcava.cz/": {
-  "hash": "0e75341f588c84df3c44c0a9daa6ec93f9fc4dfb",
+  "hash": "10ad10957efb307584f52174a2c0e03ea9f23073",
   "listings": []
  },
  "https://www.komorni-lhotka.cz/": {
-  "hash": "5b7c938e518308dd89948f00ce6dbf8a632f3599",
+  "hash": "43a0fa3a192d3aaf44e68b78e291188c8d8ca1d9",
   "listings": []
  },
  "https://www.chotebuz.cz/": {
-  "hash": "57744b3d1a4dd20e1555d81938003260520492b4",
+  "hash": "84b316b200578bcd6eac88b3f989bbddf5584da0",
   "listings": []
  },
  "https://www.tranovice.cz/": {
-  "hash": "e2f397d8ea0476ffd10a3200e606ddf50fa82453",
+  "hash": "fc5c64e2848d4391ce1f2e5c504e33d99c89de02",
   "listings": []
  },
  "https://www.hornitosanovice.cz/vyberova-rizeni": {
-  "hash": "8c9d0e33261e04480e1ac4f463db2a129eee390f",
+  "hash": "c9ae2d30a02ef277d988266db6b8ad96de80e140",
   "listings": [],
   "more": []
  },
@@ -4042,11 +3977,11 @@
   "listings": []
  },
  "https://www.dolnitosanovice.cz/": {
-  "hash": "b7f266a9372e2283d94a33e55ceb93e1a4cf5b15",
+  "hash": "b077144e6fac8f12a59234df9f77ad6e63e61266",
   "listings": []
  },
  "https://www.dobratice.cz/": {
-  "hash": "79887b3f679cbc0227503af0c7a4c0c9eadd4185",
+  "hash": "ef558d6390fc55d577e89412506d5050deada7ee",
   "listings": [],
   "more": [
    "https://www.dobratice.cz/aktuality",
@@ -4054,31 +3989,30 @@
   ]
  },
  "https://terlicko.cz/": {
-  "hash": "0a2e42d0fb75d21aceea27aae14d9718071bf562",
+  "hash": "2a9dab98302ff35e99170cae79abfb2de0856851",
   "listings": []
  },
  "https://www.obecalbrechtice.cz/": {
-  "hash": "77c760d9d2fb5f368fd273d2b2335a1304d1c8f3",
+  "hash": "781d195e3d00d6051000203a90b7d5a5ebe8d38e",
   "listings": []
  },
  "https://www.prazmo.cz/": {
-  "hash": "c6723009c0c0d8209326f4222669d9f6748fb1e7",
+  "hash": "5ef729f41d0eb6edca8ebf8d128e54f6c3a713d7",
   "listings": []
  },
  "https://www.sobesovice.cz/": {
-  "hash": "617eaffbb41833a7dd9f8530fd785e28b2b574d5",
+  "hash": "a4ba12d9bc14fcc20d19a809e76548ffe76df54f",
   "listings": []
  },
  "https://www.niznilhoty.cz/": {
-  "hash": "06aafd3eaaad24865686975babbe6fdf4b3b286f",
+  "hash": "7cca236de95f2ad08710666aab3e90b73bcaa210",
   "listings": []
  },
  "https://www.raskovice.cz/": {
-  "hash": "ccb1e5302719e96c105ea37a2dcf34999934c89c",
+  "hash": "104e3b1e86218c84e1a98bf3be9261103f41ac9d",
   "listings": [],
   "more": [
-   "https://www.raskovice.cz/uredni-deska",
-   "https://www.raskovice.cz/obecni-urad"
+   "https://www.raskovice.cz/uredni-deska"
   ]
  },
  "https://www.raskovice.cz/uredni-deska": {
@@ -4094,7 +4028,7 @@
   "listings": []
  },
  "https://www.lucina.cz/": {
-  "hash": "7d3b836815c12115231dfc897987a4761bc913e7",
+  "hash": "5e72b6424f6d6963f901298cd9f2f48d95b0022a",
   "listings": []
  },
  "https://www.nosovice.cz/": {
@@ -4102,11 +4036,11 @@
   "listings": []
  },
  "https://www.hornisucha.cz/": {
-  "hash": "eb8b3b1dfaeb2e52dfb6c855550b24eda26f037e",
+  "hash": "f72f01abccc011e5083aded6ba43d4e995c4bbfe",
   "listings": []
  },
  "https://www.horni-bludovice.cz/": {
-  "hash": "becfa90ad5806ca930577d255ccb68069af656e8",
+  "hash": "caa95c0f7543687634fb99e1b89c2b38479e3207",
   "listings": []
  },
  "https://www.bruzovice.cz/": {
@@ -4117,35 +4051,35 @@
   ]
  },
  "https://www.havirov-city.cz/": {
-  "hash": "22bc20cff05cfc8b9b2e1cc5d231462ea57ef602",
+  "hash": "9df99f1016bd3090ff90ef3e99339f3f49675ecf",
   "listings": []
  },
  "https://www.malenovice.eu/": {
-  "hash": "cc32ab957b6543d6ce793c31b37c123863e207c5",
+  "hash": "9afbd17c5881dc38610030358cd209bfda4bba18",
   "listings": []
  },
  "https://www.obeckanovice.cz/": {
-  "hash": "fec3e774a5131578806369ed74e4dbff5ae0d4d0",
+  "hash": "08b1014b33bc2a67837a49ebedcc0aec8c737206",
   "listings": []
  },
  "https://www.baska.cz/": {
-  "hash": "990aa805e0c60d8b9f94e416d9ccc9e94089edad",
+  "hash": "ae37ada78adadb2d54b8f0ac95eab3b8e5dea8ab",
   "listings": []
  },
  "https://www.przno.cz/": {
-  "hash": "ceb3bd87f2a0bde56c2262a8fa86989752004a30",
+  "hash": "69caa71d97e76f579953ac85b51173131c982c02",
   "listings": []
  },
  "https://www.obecsedliste.cz/": {
-  "hash": "49f258ab3a9da62abfaba6fe9f862670c8016897",
+  "hash": "be6aca831bf6879203abde98f6c1b9336be79a5c",
   "listings": []
  },
  "https://www.frydlantno.cz/": {
-  "hash": "7faabdd7c2c37902770b39054459d64b30092adb",
+  "hash": "15227b73131396ec0d0eaca952cba3258a73e173",
   "listings": []
  },
  "https://www.stare-hamry.cz/": {
-  "hash": "6c981bad63687f88ca498f340d75a81f351bfada",
+  "hash": "f397f06e5bcd2017bc0e30638815e62a844f1186",
   "listings": []
  },
  "https://mesto-senov.cz/": {
@@ -4153,7 +4087,7 @@
   "listings": []
  },
  "https://www.sviadnov.cz/": {
-  "hash": "1181faf62246401ad2f4d3dead61eaef278de341",
+  "hash": "7fc033728438e83441a925eca2f86091632f2baa",
   "listings": []
  },
  "https://www.zsnydek.cz/": {
@@ -4161,15 +4095,15 @@
   "listings": []
  },
  "https://zs-bystrice.cz/": {
-  "hash": "2b859b7d06e91210fed42c472b26079afdfe350c",
+  "hash": "7f4793d4d8a97cea2e8ebe06cf55e28f5ed0c65d",
   "listings": []
  },
  "https://pspbystrice.cz/": {
-  "hash": "e0d067a38809541f1e97286c266e6997fa609305",
+  "hash": "413f7da625a13968b2f42e2afa97a0cc7f4767cd",
   "listings": []
  },
  "https://www.zsnavsi.cz/": {
-  "hash": "b30a5a61976f08b0c5d9943c55f0e1b6a0f0e1a2",
+  "hash": "55a3948971af0ea33c54e9ddca1ad2a9f6695cca",
   "listings": []
  },
  "https://www.czstrinec.cz/": {
@@ -4181,7 +4115,7 @@
   "listings": []
  },
  "https://www.zstrinec.cz/": {
-  "hash": "119f24129b8d27771ce3e2dd5d88f8b3648be12e",
+  "hash": "fe9c5661f43a0a97b8450583c605b1b60c5cfb44",
   "listings": []
  },
  "https://www.tria-tr.cz/": {
@@ -4208,11 +4142,11 @@
   "listings": []
  },
  "https://www.6zstrinec.cz/": {
-  "hash": "327a48ee376781ae1ed5a28f01a8779e0a6ced31",
+  "hash": "f13549fc868df3a1e28da9642b39a99cc4f19927",
   "listings": []
  },
  "https://www.zsmilikov.cz/": {
-  "hash": "e4ab3aecb1a5630241193ee7575c1b4b2d61febd",
+  "hash": "c41d5cb11e36e850731e5b8b9579ae07a10c283c",
   "listings": []
  },
  "https://www.ddmjablunkov.cz/": {
@@ -4236,11 +4170,11 @@
   "listings": []
  },
  "https://www.zsstritez.cz/": {
-  "hash": "7aa4af06f2d3f0d3fa99ddf9eeb9caf4d9e71f4a",
+  "hash": "fa244570822d269e817955f912447227e32efd33",
   "listings": []
  },
  "https://www.zsbukovec.cz/": {
-  "hash": "f6016b0a1f0221c0122e91dac9f1cf1a9247ba8e",
+  "hash": "ff079492875ef6235f54394581c6e94fd5ff878e",
   "listings": []
  },
  "https://skolasd.eu/uredni-deska/pracovni-prilezitosti/": {
@@ -4258,7 +4192,7 @@
   "more": []
  },
  "https://www.oact.cz/": {
-  "hash": "2ed038dd5d8400821fa43d119052c6b5c750f896",
+  "hash": "a05f8eb26e4a70fcf0694558f273470ceea05eb6",
   "listings": []
  },
  "https://www.zsptesin.cz/": {
@@ -4266,7 +4200,7 @@
   "listings": []
  },
  "https://www.gympol.cz/": {
-  "hash": "b3fd55a7430467d698ddcbfc02df798ca8b1343c",
+  "hash": "279325d91b94a9a1bf09519f0d6c2c9ce4bb3632",
   "listings": []
  },
  "https://www.zusaplus.cz/": {
@@ -4314,33 +4248,23 @@
   "listings": []
  },
  "https://www.zsalbrechtice.cz/": {
-  "hash": "575416da1b51cb645aec924b1017a26dba192284",
-  "listings": [
-   {
-    "title": "Asistentka pedagoga",
-    "url": "https://www.zsalbrechtice.cz/hledame-asistentku-pedagoga/",
-    "place": "Albrechtice",
-    "contract": "",
-    "shift": "",
-    "description": "Základní škola a mateřská škola Albrechtice přijme do svého týmu asistentku pedagoga s nástupem od 4. ledna 2027. Náplň práce: podpora žáků."
-   }
-  ],
-  "more": []
+  "hash": "6ae44f895b22211c8f75636f0e4dbd671f03487e",
+  "listings": []
  },
  "https://pspolbrachcice.cz/": {
   "hash": "f20da3b93d757d6ae728c4ffee31659fd9087665",
   "listings": []
  },
  "https://www.zssobesovice.cz/": {
-  "hash": "5392ccfeda728f8cea0e1bae9067cc694b9b678f",
+  "hash": "82d0c3949d33f9ac830196f83aae6598f212a981",
   "listings": []
  },
  "https://www.zsraskovice.cz/": {
-  "hash": "59b5b366bad87e46a385aabbf6fffdd1f81d31dc",
+  "hash": "16afe322ff75672ea12685da17b4bf5ffa28c159",
   "listings": []
  },
  "https://www.pspsuchagorna.cz/": {
-  "hash": "4bb561fc2ee24248d67130555a7e66cac1306af2",
+  "hash": "4980c0ba9b5701486968426aad143b02f8ca7185",
   "listings": []
  },
  "https://www.zs-hornisucha.cz/": {
@@ -4352,7 +4276,7 @@
   "listings": []
  },
  "https://www.gym-karvina.cz/": {
-  "hash": "8255b9354cd0e57756c337c259bd90415626dea5",
+  "hash": "8c23ac7220ebaa40f702d85cfe7f1c2e99008c8d",
   "listings": []
  },
  "https://www.sosoom.cz/": {
@@ -4360,7 +4284,7 @@
   "listings": []
  },
  "https://sps-karvina.cz/": {
-  "hash": "a2796f4d23619f6c57243e14224bc48e24afc69c",
+  "hash": "7c1a1b7e4907f8af0e7fa31689387b6ef8d3ce70",
   "listings": []
  },
  "https://www.sszdra-karvina.cz/": {
@@ -4368,7 +4292,7 @@
   "listings": []
  },
  "https://szmkarvina.cz/": {
-  "hash": "eccc8edecb1f88d4274fb8639a3fef12c86b07d1",
+  "hash": "037ac3af0b867c7e4d7b7ca33209ecd341999ee7",
   "listings": []
  },
  "https://www.open-school-karvina.cz": {
@@ -4376,7 +4300,7 @@
   "listings": []
  },
  "https://www.cihelni.cz/": {
-  "hash": "6ec583a76100e5ce7abc3f4a3de2f9219e022ae3",
+  "hash": "df22f6b47d3bdd7fffa8b8b3429b7b27fe91feff",
   "listings": []
  },
  "https://zsdruzby.cz/": {
@@ -4384,7 +4308,7 @@
   "listings": []
  },
  "https://www.zs-delnicka.cz/": {
-  "hash": "6b794dc1725e629571c2b41cdffd4c04e611dafc",
+  "hash": "f145d5c735bc36cd9f689842d1d82dd5f7b4bdea",
   "listings": []
  },
  "https://www.mendelova.cz/": {
@@ -4406,7 +4330,7 @@
   ]
  },
  "https://www.zs-slovenska.eu/": {
-  "hash": "1997a06d690f4f3460a2d7b0acadba05b5b4554d",
+  "hash": "2c98cc865e81306359f350d68231b32e72a5f020",
   "listings": []
  },
  "https://www.ulesakarvina.cz/": {
@@ -4430,11 +4354,11 @@
   "listings": []
  },
  "https://www.csvc.cz/": {
-  "hash": "0770560bcb9b23fd8064c531043fa37dd5ac42b8",
+  "hash": "cfa055b0d999438cfbdbb5759988dd1d39326649",
   "listings": []
  },
  "https://gsh.cz/": {
-  "hash": "6d981e86292d53de664889eed59dc1e452572607",
+  "hash": "ab7df8ecd6c751d963dbefcfed1f33f406291985",
   "listings": []
  },
  "https://www.obaka-havirov.cz/": {
@@ -4454,11 +4378,11 @@
   "listings": []
  },
  "https://www.zs1maje.cz/": {
-  "hash": "ccb7a49c2a7c8c5b7f126813b62107250c8a8728",
+  "hash": "d4783aa2abbc29a7a41d2299cd01e81dbbed2c7b",
   "listings": []
  },
  "https://zssvobody.cz/": {
-  "hash": "1b98c0bc266f9ede32b37e9a38f91a07ffa62559",
+  "hash": "7f4bc39ed4992da5589755363d861d7dbcb94b69",
   "listings": []
  },
  "https://www.zsgh.cz/": {
@@ -4470,7 +4394,7 @@
   "listings": []
  },
  "https://www.zsjasioka-havirov.cz/": {
-  "hash": "c04b11dffab4efda3d5ed3c4178b1fedeb860dbb",
+  "hash": "5b951976154a93f4d56408bfcccc14745fa6990f",
   "listings": [],
   "more": [
    "https://www.zsjasioka-havirov.cz/volna-pracovni-mista"
@@ -4481,15 +4405,15 @@
   "listings": []
  },
  "https://www.zsph.cz/zakladni-skola/uvod.php": {
-  "hash": "0b84bc1de6f28d3af8f6e59ef74974ee0d94e486",
+  "hash": "3ab008b5011b1b9b1ccdf594facc81b5abde9a25",
   "listings": []
  },
  "https://www.mladezka.cz/": {
-  "hash": "afe07a72ea1b5d4870c54450b7ef1df580e4c6b5",
+  "hash": "bd7add075d82355933a6fd063c62da0ef2540a76",
   "listings": []
  },
  "https://www.zsmoravska.cz/": {
-  "hash": "706403671af17cba365b1b60e4254e64b587a704",
+  "hash": "79b21c7b5a0ab2f5021cfc15cfd81dc952f797e4",
   "listings": []
  },
  "https://www.psp.bledowice.cz/": {
@@ -4497,11 +4421,11 @@
   "listings": []
  },
  "https://zakovska-havirov.cz/": {
-  "hash": "4f26e499a2dd0d9d724673c6e8855cae0e11f95e",
+  "hash": "be44090d6a9a6c0529c418f89ec3cb23bcd323e9",
   "listings": []
  },
  "https://www.skolastaremesto.cz/": {
-  "hash": "019f760f28ea234b24a54f30ba79b369decf5d1d",
+  "hash": "12befda0f3de119921da1932b40470e03f9790a7",
   "listings": []
  },
  "https://www.zsprzno.cz/": {
@@ -4521,15 +4445,15 @@
   "listings": []
  },
  "https://www.gymfrydl.cz/": {
-  "hash": "852310f0866816aa42e6f08105e7b1ad9af8ce1c",
+  "hash": "3d50be6d5c8146bba3d28a1e07fdbcb1da282636",
   "listings": []
  },
  "https://www.zskomenskehofno.cz/": {
-  "hash": "09500ddf2e9a97d32bdf5a6f32805680bc1dead2",
+  "hash": "45d7943b38565a046dd0072a20b348ef37c99e1b",
   "listings": []
  },
  "https://zsfrydlant.cz/": {
-  "hash": "bd092e39d994e3362c9af309a3eb2d6ea6dcd2c7",
+  "hash": "b95ee9214d194527bcb5f9e801cb31eef30e45ba",
   "listings": []
  },
  "https://www.skolananamesti.cz/": {
@@ -4545,11 +4469,11 @@
   "listings": []
  },
  "https://zsostravice.cz/": {
-  "hash": "1d06f0d3cf0bdf455c8940aef543156ac9e8948b",
+  "hash": "0ea6215123b84712aaf2d1ce589959f88043d2fe",
   "listings": []
  },
  "https://www.zus-senov.cz/": {
-  "hash": "90c9414023e97918e5a3cab78b979836529fcf41",
+  "hash": "43fbee29e0e437ccdfeda1ac44fed882b63a76df",
   "listings": []
  },
  "https://zsgalileoschool.edupage.org/": {
@@ -4557,11 +4481,11 @@
   "listings": []
  },
  "https://www.gcfm.cz/": {
-  "hash": "4870205fc1543d8cd63f570e5cfb762e4b599bd9",
+  "hash": "38cf40fb2d3dec4cc6ff929f9e373843392f167b",
   "listings": []
  },
  "https://www.ssosfm.cz/": {
-  "hash": "13235ba4dc6f756d6a819a7d216cae1b5460e99b",
+  "hash": "81c3ee3238a1bd968c8f5864abe062ac3d14e4f5",
   "listings": []
  },
  "https://pojfm.cz/": {
@@ -4573,7 +4497,7 @@
   "listings": []
  },
  "https://www.zdrskolafm.cz/": {
-  "hash": "431d0b7eb0f33a50765d1d96e7babdbc06976d72",
+  "hash": "4e4fb18f07d6c6232e80dffbc470926f70b945e6",
   "listings": []
  },
  "https://www.ruzovka.eu/zakladni-informace/zakladni-informace-o-skole.php": {
@@ -4581,15 +4505,15 @@
   "listings": []
  },
  "https://www.zusfm.cz/": {
-  "hash": "d45ec09548c5af3981a8f176f1419f4ffbad0200",
+  "hash": "211c11b4b11e2153f70ad5a560a3c6a5df7f9d98",
   "listings": [
    {
-    "title": "Učitel / učitelka hry na elektrickou kytaru",
+    "title": "Výběrové řízení učitel/učitelka hry na elektrickou kytaru",
     "url": "https://www.zusfm.cz/aktuality/vyberove-rizeni-ucitelucitelka-hry-na-elektrickou-kytaru",
     "place": "Frýdek-Místek",
     "contract": "",
     "shift": "",
-    "description": "Výběrové řízení na pozici učitel / učitelka hry na elektrickou kytaru. Hledáme nového kolegu či kolegyni do našeho pedagogického týmu."
+    "description": "Hledáme nového kolegu či kolegyni do našeho pedagogického týmu na pozici učitel/učitelka hry na elektrickou kytaru."
    }
   ],
   "more": [
@@ -4601,28 +4525,28 @@
   "listings": []
  },
  "https://7zsfm.cz/": {
-  "hash": "4b01f7c0b3a995815a5653c08177cbf4be285ce9",
+  "hash": "5d7bc371d458d65d99cd403adf060444ff65addd",
   "listings": [],
   "more": []
  },
  "https://www.5zsfm.cz/": {
-  "hash": "b9a8131486ba38897d3276fa5a7b9f2883a41793",
+  "hash": "841380a117452ccb5820c544190cad5dacb9dfa4",
   "listings": []
  },
  "https://www.2zsfm.cz/": {
-  "hash": "feba0a723f25779fd2803a0c0e860d1d16a5ded1",
+  "hash": "1133134a6ccc3adae2a8f32b217b88d4b0b1aa24",
   "listings": []
  },
  "https://www.11zsfm.cz/": {
-  "hash": "d8d0d416f68b4855e6d19f205686a4649f3fdebf",
+  "hash": "676ea80f303d4d9653942cfad4acc16a9b2fb2e2",
   "listings": []
  },
  "https://www.4zsfm.cz/": {
-  "hash": "0325fcb1c3029d9882cdd2195e0e157a8d115cf1",
+  "hash": "7fc34431b803300ec63aad51ea150dc7b7c2ff3e",
   "listings": []
  },
  "https://web.sestka-fm.cz": {
-  "hash": "77f3cb729b8d4a2d48fb7e1a81f87bbd3f2bcdbb",
+  "hash": "7f508ac90cb670be69fef868d5f07392421d7b3d",
   "listings": []
  },
  "https://osmicka.cz/": {
@@ -4638,11 +4562,11 @@
   "listings": []
  },
  "https://www.liskovec.cz/": {
-  "hash": "afa71c8fc349519924598f973b9567067359fcc0",
+  "hash": "3024975c25601b76ccb3a9afe7e926b570bafa3e",
   "listings": []
  },
  "https://www.ddmorlova.cz/": {
-  "hash": "2c2fd7a95d69d0ce5bc5756eb254a8424e278489",
+  "hash": "ef8cea2638868f2968b6aa35f875e250d968e1ed",
   "listings": [],
   "more": []
  },
@@ -4651,11 +4575,11 @@
   "listings": []
  },
  "https://www.goa-orlova.cz/": {
-  "hash": "3e1f38ebc3ea65606630fa4281c517ac041e2192",
+  "hash": "f92a652a7e0b61f4f84e3b5515866a566f40195e",
   "listings": []
  },
  "https://www.zspianeta.cz/": {
-  "hash": "2d8d492850e8e43ad0f6a2595fdb0ee165f6e5d2",
+  "hash": "d88a3c303694a9986cc9fec33946cf74a5cea9db",
   "listings": []
  },
  "https://www.nosch.cz/": {
@@ -4663,11 +4587,11 @@
   "listings": []
  },
  "https://www.zsskolni.org/": {
-  "hash": "c950bc7bed381240eb27de8b252aa0d4fe7bf6e7",
+  "hash": "5ec60f2a159ea06972e566dc4bfd8557649ed013",
   "listings": []
  },
  "https://www.zsrepiste.cz/": {
-  "hash": "4f0b4f9219a1ed3f6a08d0e0e773c4e5eefc9141",
+  "hash": "628cba54d0e3b30b6f0ff7d7487ae45b02ed6bf7",
   "listings": []
  },
  "https://stonava.cz/vyberova-rizeni": {
@@ -4676,20 +4600,20 @@
   "more": []
  },
  "https://www.obeczermanice.cz/obecni-urad/vyberova-rizeni/": {
-  "hash": "5313b09f5de0b512f6d0f6272f4f97d1dec6effd",
+  "hash": "210d7695aae92368d2f1e7cdd2e1b338b78287bb",
   "listings": [],
   "more": []
  },
  "https://www.dobra.cz/": {
-  "hash": "c2fad1b0d5682e306f19c71647cf3c231b4d08b4",
+  "hash": "afa15ee88f57f607cff0f39c4757b72a863c6758",
   "listings": [
    {
-    "title": "Úředník OÚ Pazderna",
+    "title": "Výběrové řízení na obsazení pozice úředníka OÚ Pazderna",
     "url": "https://www.dobra.cz/obec-dobra/aktuality/vyberove-rizeni-na-obsazeni-pozice-urednika-ou-pazderna/",
     "place": "OÚ Pazderna",
     "contract": "",
     "shift": "",
-    "description": "Výběrové řízení na obsazení pozice úředníka OÚ Pazderna."
+    "description": "Výběrové řízení na obsazení pozice úředníka Obecního úřadu Pazderna."
    }
   ],
   "more": [
@@ -4702,33 +4626,8 @@
   "listings": []
  },
  "https://www.karvina.cz/mestska-policie/volna-pracovni-mista": {
-  "hash": "c0f621e70f958d8898e8620169ec35815cd28802",
-  "listings": [
-   {
-    "title": "Dohoda o provední práce - úklid",
-    "url": "https://www.karvina.cz/stranka/dohoda-o-provedni-prace-uklid",
-    "place": "Karviná",
-    "contract": "DPP",
-    "shift": "",
-    "description": "Pracovní pozice zaměřená na úklid na dohodo o provedení práce."
-   },
-   {
-    "title": "Výběrové řízení - asistentka ředitele Městské policie Karviná",
-    "url": "https://www.karvina.cz/stranka/vyberove-rizeni-asistentka-reditele-mestske-policie-karvina",
-    "place": "Karviná",
-    "contract": "",
-    "shift": "",
-    "description": "Výběrové řízení na pozici asistentka ředitele Městské policie Karviná."
-   },
-   {
-    "title": "Výběrové řízení - strážník - Metodik výcviku Městské policie Karviná",
-    "url": "https://www.karvina.cz/stranka/vyberove-rizeni-straznik-metodik-vycviku-mestske-policie-karvina",
-    "place": "Karviná",
-    "contract": "",
-    "shift": "",
-    "description": "Výběrové řízení na pozici strážník - metodik výcviku Městské policie Karviná."
-   }
-  ],
+  "hash": "1d45a17340d871de1c63833f9191f76fe0906709",
+  "listings": [],
   "more": []
  },
  "https://www.karvina.cz/magistrat/uredni-deska?category=10&submit=Filtrovat": {
@@ -4736,11 +4635,11 @@
   "listings": []
  },
  "https://www.stare-mesto.cz/": {
-  "hash": "b176396bec8f40ea6a8e2012f85a8116c496a972",
+  "hash": "4642d0e52b82578a49bd7274e7322dffe5fef8f9",
   "listings": [],
   "more": [
-   "https://www.stare-mesto.cz/aktuality",
-   "https://www.stare-mesto.cz/uredni-deska"
+   "https://www.stare-mesto.cz/uredni-deska",
+   "https://www.stare-mesto.cz/aktuality"
   ]
  },
  "https://www.stare-mesto.cz/uredni-deska": {
@@ -4756,15 +4655,15 @@
   ]
  },
  "https://www.doubrava.cz/cs": {
-  "hash": "712ab1a18b90b3a4e8cd8837c4e5af56608fc4c8",
+  "hash": "a06bba375e12ce0448fa2b45b4074f8edc77009b",
   "listings": [
    {
-    "title": "Knihovník / knihovnice",
+    "title": "Knihovník/knihovnice",
     "url": "https://www.doubrava.cz/cs/hledame-knihovnika-knihovnici-do-nasi-knihovny/3709-r-8",
     "place": "Obec Doubrava",
     "contract": "",
     "shift": "",
-    "description": "Hledáme knihovníka či knihovnici do obecní knihovny. Požadujeme vztah ke knihám, práci s lidmi a schopnost zajišťovat provoz v klidném a příjemném prostředí."
+    "description": "Hledáme knihovníka/knihovnici do naší knihovny. Máte rádi knihy, práci s lidmi, klidné a příjemné prostředí knihovny? Přidejte se k nám."
    }
   ],
   "more": [
@@ -4773,20 +4672,20 @@
   ]
  },
  "https://www.doubrava.cz/cs/uredni-deska/1-w-m": {
-  "hash": "2e9a694c3bfbad2e3608bd272208d68f4deb44e2",
+  "hash": "dd9dcc13ccde8502c52775fa8f8864bead7a9d7f",
   "listings": []
  },
  "https://www.doubrava.cz/cs/aktuality/5-w-m": {
-  "hash": "0d5e0fb354c09119c9caee4c1de5f76d8134fa07",
+  "hash": "9a4d57b8c5be68692ff443c0e23ddc2bbc3b6eac",
   "listings": []
  },
  "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/": {
-  "hash": "23fbb7389d795a1f3215e80135952c0233235f5a",
+  "hash": "db7bc41549f2ddb6a86a7ec8ad83e5ce3de15ba7",
   "listings": [
    {
     "title": "Číšníci, na úklid, pomoc v kuchyni",
     "url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/beskydsky-pivovarek-hleda-posily-do-tymu-3327cs.html",
-    "place": "Ostravice",
+    "place": "Beskydský pivovárek",
     "contract": "",
     "shift": "",
     "description": "Beskydský pivovárek hledá posily do týmu na pozice číšníci, úklid a pomoc v kuchyni."
@@ -4802,10 +4701,10 @@
    {
     "title": "Matrika a evidence obyvatel",
     "url": "https://www.obec-ostravice.cz/aktualne/volna-pracovni-mista/starosta-obce-ostravice-vyhlasuje-vyberove-rizeni-c-1-2026-na-obsazeni-pracovniho-mista-3298cs.html",
-    "place": "Ostravice",
-    "contract": "HPP",
+    "place": "Obec Ostravice",
+    "contract": "",
     "shift": "",
-    "description": "Starosta obce Ostravice vyhlašuje výběrové řízení č. 1/2026 na obsazení pracovního místa pro matriku a evidenci obyvatel."
+    "description": "Starosta obce Ostravice vyhlašuje výběrové řízení č. 1/2026 na obsazení pracovního místa pro úsek matriky a evidence obyvatel."
    }
   ],
   "more": []
@@ -4841,16 +4740,16 @@
   "more": []
  },
  "https://www.mesto-orlova.cz/cz/radnice/pracovni-prilezitosti/": {
-  "hash": "e798dd25392bd42b78e4419810fa124b8a565721",
+  "hash": "1183c86764f62f22ede92138411d2c4e13a22a0d",
   "listings": [],
   "more": []
  },
  "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/": {
-  "hash": "88d68b5659dd389f5c99710afc473dd7a1cc13c1",
+  "hash": "58ff60e930e446c1ccb76e345aaf1dacfc27909e",
   "listings": [],
   "more": [
-   "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/radnice/pracovni-prilezitosti/",
-   "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/zpravodajstvi/nabidky-prace/"
+   "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/zpravodajstvi/nabidky-prace/",
+   "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/radnice/pracovni-prilezitosti/"
   ]
  },
  "https://www.mesto-orlova.cz/cz/radnice/pracovni-prilezitosti/cz/radnice/pracovni-prilezitosti/": {
@@ -4861,7 +4760,7 @@
   ]
  },
  "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/zpravodajstvi/nabidky-prace/": {
-  "hash": "b011d7cc11a6fcf0746bd3344c2e353f12730c23",
+  "hash": "cecc422bbbe365c8604a6c8071494e65eda66977",
   "listings": [],
   "more": [
    "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/zpravodajstvi/nabidky-prace/cz/radnice/pracovni-prilezitosti/",
@@ -4869,7 +4768,7 @@
   ]
  },
  "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/radnice/pracovni-prilezitosti/": {
-  "hash": "f8951cf833fe1268f70499331550c93ea60d39bc",
+  "hash": "59bf97094910229d7d088a437a62216ab47b581f",
   "listings": [],
   "more": [
    "https://www.mesto-orlova.cz/cz/zamestnani-a-podnikani/cz/radnice/pracovni-prilezitosti/cz/zpravodajstvi/nabidky-prace/",
@@ -4877,29 +4776,31 @@
   ]
  },
  "https://metylovice.cz/vse-o-metylovicich/aktuality/2512-volne-pracovni-misto-v-zakladni-skole": {
-  "hash": "5172e48a0aebbf70c508cd790ab1f8462a6a8cbc",
+  "hash": "936dfa36e1f4580043c2cc6cba215f53717bc40b",
   "listings": [
    {
-    "title": "Volné pracovní místo v základní škole",
+    "title": "Posila do kolektivu (Základní škola)",
     "url": "https://metylovice.cz/vse-o-metylovicich/aktuality/2512-volne-pracovni-misto-v-zakladni-skole",
     "place": "Základní škola Mjr. Ambrože Bílka a Mateřská škola Metylovice, p.o.",
     "contract": "",
     "shift": "",
-    "description": "Základní škola a mateřská škola Metylovice hledá novou posilu do svého kolektivu. Nástup je možný již od 1. října 2026."
+    "description": "Základní škola Mjr. Ambrože Bílka a Mateřská škola Metylovice hledá novou posilu do kolektivu. Nástup je možný od 1. října 2026."
    }
   ],
-  "more": []
+  "more": [
+   "https://metylovice.cz/vse-o-metylovicich/aktuality"
+  ]
  },
  "https://www.detmarovice.cz/": {
-  "hash": "5808b9e8d00c7b19165c077f4193acf12db0e60c",
+  "hash": "fd49cb7f254ca76e5a3cfa5a500214190600b86d",
   "listings": []
  },
  "https://www.ddmbystrice.cz/": {
-  "hash": "3c54afb9c560d863c1aa2ccf54d5f13024708012",
+  "hash": "215ffaf0b34346943675420c443b906e65432e58",
   "listings": []
  },
  "https://www.zshradek.cz/zakladni-skola/volna-mista/": {
-  "hash": "5154480a8b2fb2b34efec6450dd58219238c6a17",
+  "hash": "e011f28a7257d174eae7f1a9745202329037ae37",
   "listings": [
    {
     "title": "učitel/ka 1. stupně",
@@ -4907,7 +4808,7 @@
     "place": "Hrádek",
     "contract": "",
     "shift": "",
-    "description": "Volná pozice učitele či učitelky pro 1. stupeň základní školy v aktuálním školním roce 2024/25."
+    "description": "Volná pozice učitele/ky 1. stupně v Základní škole a Mateřské škole Hrádek pro aktuální školní rok 2024/25."
    },
    {
     "title": "učitel/ka AJ",
@@ -4915,18 +4816,18 @@
     "place": "Hrádek",
     "contract": "",
     "shift": "",
-    "description": "Volná pozice učitele či učitelky anglického jazyka v aktuálním školním roce 2024/25."
+    "description": "Volná pozice učitele/ky anglického jazyka v Základní škole a Mateřské škole Hrádek pro aktuální školní rok 2024/25."
    }
   ],
   "more": []
  },
  "https://www.zshradek.cz/materska-skola/volna-mista/": {
-  "hash": "944b812265209109b611b3e09436b15d155f22fd",
+  "hash": "8f45eec597d669f83f5e6ebee0af36f393b743c7",
   "listings": [],
   "more": []
  },
  "https://www.gymtri.cz/": {
-  "hash": "b5c94762977eb0753599fb4c63688100a0e1260d",
+  "hash": "1f14b3c9320cc6fdff1d47fe7388a3933bee732a",
   "listings": [],
   "more": []
  },
@@ -4991,7 +4892,7 @@
   "more": []
  },
  "https://zspisecna.cz/": {
-  "hash": "498520c919317a60afbad30545f860ab92f9e891",
+  "hash": "4c4dde1651ffb81a3b6bc7dde2d5a4f3e074d87a",
   "listings": []
  },
  "https://www.zsjablunkov.cz/cs/vyberova-rizeni": {
@@ -5024,7 +4925,7 @@
   "more": []
  },
  "https://www.zsdolnilomna.cz/": {
-  "hash": "5de3705722269ca9d89f039a35af196bf33d2470",
+  "hash": "ec568fb820ecc67be32e79d59aa46523261c661e",
   "listings": []
  },
  "https://zshrabina.cz/o-skole/volna-pracovni-mista": {
@@ -5139,7 +5040,7 @@
   "more": []
  },
  "https://zuskarvina.cz/": {
-  "hash": "f9accdd4a461f94b53402de35abd7169afa5555c",
+  "hash": "dde379527fc69a888271e0add544b29b8382e839",
   "listings": []
  },
  "https://www.borovskeho.cz/": {
@@ -5230,20 +5131,20 @@
   "more": []
  },
  "https://www.zuslj-havirov.cz/cs/kariera.html": {
-  "hash": "fa1ecaeb115bb09fe9796a1ba8837ef6c6f3d75f",
+  "hash": "31a65d469cdd31aefd85b122d2e87a32d955f82d",
   "listings": [],
   "more": []
  },
  "https://zsnabrezi.cz/": {
-  "hash": "96cf8b0f0d5e886082c68276c1e856743bfaf13b",
+  "hash": "834a59351ee16775b6eaea38e12633b6d20258f5",
   "listings": [
    {
-    "title": "Kuchař / kuchařka ve školní kuchyni",
+    "title": "Kuchař či kuchařka",
     "url": "https://zsnabrezi.cz/",
-    "place": "Havířov",
+    "place": "ZŠ Na Nábřeží, Havířov",
     "contract": "",
     "shift": "",
-    "description": "Do kuchyně ZŠ Na Nábřeží hledáme vyučeného kuchaře či kuchařku s praxí. Pro další informace kontaktujte vedoucí školní jídelny na tel. č. 596 802 537 nebo na mailu."
+    "description": "Do kuchyně ZŠ Na Nábřeží hledáme vyučeného kuchaře či kuchařku s praxí. Pro další informace kontaktujte vedoucí školní jídelny na tel. č. 596 802 537."
    }
   ],
   "more": []
@@ -5262,18 +5163,21 @@
   "listings": []
  },
  "https://www.skola-sedliste.cz": {
-  "hash": "0c8953aa4b47cc20884fc7bfcc705f3c6b863e67",
+  "hash": "735a9fbe13098bb356a68727494e380b236cc16e",
   "listings": [
    {
-    "title": "uklízečka",
-    "url": "https://www.skola-sedliste.cz/prispevky/nabidka-pracovniho-mista---uklizecka-2092",
+    "title": "Uklízečka",
+    "url": "https://www.skola-sedliste.cz/prispevky/nabidka-pracovni-mista---uklizecka-2092",
     "place": "Sedliště",
     "contract": "plný pracovní úvazek (zástup za dočasnou pracovní neschopnost)",
     "shift": "odpolední hodiny od 13:00 do 21:30",
-    "description": "Nabízíme pracovní místo uklízečky na plný úvazek jako zástup za neschopnost s nástupem od 4. 1. 2027. Předpokládaná doba zaměstnání je jeden rok."
+    "description": "Nabízíme pracovní místo uklízečky na plný pracovní úvazek jako zástup za dočasnou pracovní neschopnost s nástupem od 4. 1. 2027. Předpokládaná doba zaměstnání je jeden rok."
    }
   ],
-  "more": []
+  "more": [
+   "https://www.skola-sedliste.cz/zs/novinky",
+   "https://www.skola-sedliste.cz/ms/novinky"
+  ]
  },
  "https://www.dakol-karvina.cz/cz/volna-pracovni-mista/": {
   "hash": "0ce1f8598bb27d755d2f0d78fd7e4749067bbcbc",
@@ -5370,13 +5274,8 @@
   "more": []
  },
  "https://hzscr.gov.cz/kariera": {
-  "hash": "17c66aeec6170eaa3393c7276d44008ef418b884",
-  "listings": [],
-  "more": [
-   "https://hzscr.gov.cz/nabidka-volnych-pracovnich-mist",
-   "https://hzscr.gov.cz/obsazovani-sluzebnich-mist",
-   "https://hzscr.gov.cz/pridejte-se-k-nam"
-  ]
+  "hash": "gone",
+  "listings": []
  },
  "https://hzscr.gov.cz/sluzebni-pomer": {
   "hash": "79d3121e93bde332099248b63f9599f4eea1378b",
@@ -5583,28 +5482,33 @@
   "listings": []
  },
  "https://www.dobra.cz/obec-dobra/aktuality/": {
-  "hash": "6695f4a6c2a96487c38dd852771e2b7560fb3a6b",
+  "hash": "ca0f400cbca0c64544a4cb37c3277a49234b8d77",
   "listings": [
+   {
+    "title": "Úředník OÚ Pazderna",
+    "url": "https://www.dobra.cz/files/aktuality/2026_plakaty/VR_urednik_Obec_Pazderna.pdf",
+    "place": "Obec Pazderna",
+    "contract": "",
+    "shift": "",
+    "description": "Výběrové řízení na obsazení pozice úředníka OÚ Pazderna. Více informací v přiloženém PDF dokumentu."
+   },
    {
     "title": "Pracovník / pracovnice v sociálních službách",
     "url": "https://www.dobra.cz/obec-dobra/aktuality/",
     "place": "Domov pro seniory SAREPTA Komorní Lhotka",
     "contract": "HPP",
-    "shift": "nerovnoměrně rozvržená pracovní doba: ranní a noční směny 11,5 hodiny (ranní 6:30–18:30, noční 18:30–6:30), úvazek 1,0",
-    "description": "Poskytování přímé obslužné péče seniorům (hygiena, stravování, domácnost), podpora soběstačnosti, vedení dokumentace. Požadujeme vzdělání dle zákona o sociálních službách (nebo doplnění kurzu), bezúhonnost, spolehlivost a uživatelskou znalost PC."
+    "shift": "nerovnoměrně rozvržená pracovní doba (ranní a noční směny 11,5 hodiny)",
+    "description": "Slezská diakonie hledá pracovníka v sociálních službách pro přímou obslužnou péči seniorům. Požadavky: vzdělání dle zákona o sociálních službách nebo kurz (možno doplnit), bezúhonnost, týmová spolupráce, uživatelská znalost PC. Nabízí úvazek 1,0, mzdu od 27 300 Kč + osobní ohodnocení a příplatky, stravenkový paušál, příspěvek na penzijní připojištění."
    }
   ],
-  "more": [
-   "https://www.dobra.cz/obec-dobra/aktuality/uredni-deska/",
-   "https://www.dobra.cz/obec-dobra/aktuality/obecni-urad/"
-  ]
+  "more": []
  },
  "https://www.dobra.cz/obec-dobra/vyzvy-obce/": {
   "hash": "d634f3280db9d494ea35a679a534bf3af258dc72",
   "listings": []
  },
  "https://www.zsjasioka-havirov.cz/volna-pracovni-mista": {
-  "hash": "3f62b0c4a412a3617dec03d1ec82d8184289535b",
+  "hash": "342e2b14100fbaf59c01133184917b650c4ea4b4",
   "listings": [],
   "more": []
  },
@@ -5669,21 +5573,12 @@
   "more": []
  },
  "https://www.dobratice.cz/aktuality": {
-  "hash": "f78f3868d4062dffc593f36f22a0627cf9fd95fa",
-  "listings": [
-   {
-    "title": "Výběrové řízení na obsazení pozice úředníka OÚ Pazderna",
-    "url": "https://www.dobratice.cz/aktuality/vyberove-rizeni-na-obsazeni-pozice-urednika-ou-pazderna",
-    "place": "OÚ Pazderna",
-    "contract": "",
-    "shift": "",
-    "description": "Výběrové řízení na obsazení pozice úředníka pro Obecní úřad Pazderna."
-   }
-  ],
+  "hash": "ed1551432e5360bb135609eda6a7fa32da435c3c",
+  "listings": [],
   "more": []
  },
  "https://www.dobratice.cz/uredni-deska": {
-  "hash": "c2e12bd281cadf87082b8c6a5ab12de67eec9c00",
+  "hash": "d691406f27c9a057ac850ce3b9847aaa66759fa9",
   "listings": []
  },
  "https://www.stare-mesto.cz/urad": {
@@ -5883,45 +5778,36 @@
   "listings": []
  },
  "https://metylovice.cz/vse-o-metylovicich/aktuality": {
-  "hash": "2dde551ea24de38cc31dff36b9b4cb2356b278aa",
-  "listings": [
-   {
-    "title": "Volné pracovní místo v základní škole",
-    "url": "https://metylovice.cz/vse-o-metylovicich/aktuality/2512-volne-pracovni-misto-v-zakladni-skole",
-    "place": "Základní škola Metylovice",
-    "contract": "",
-    "shift": "",
-    "description": "Volné pracovní místo v základní škole v Metylovicích."
-   }
-  ],
+  "hash": "6feb8ffa554d7c4c5439112f4c9568146647a01c",
+  "listings": [],
   "more": []
  },
  "https://deluwork.cz/nabidky-prace": {
-  "hash": "c9481163540eba0aee4ede1a3fcce7b78d96f9f1",
+  "hash": "194528f0455086b40d84e46deb7eee52ca78e754",
   "listings": [
    {
     "title": "Inspektor kvality",
     "url": "https://deluwork.cz/nabidky-prace/inspektor-kvality",
-    "place": "třinec",
+    "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Vstupní, mezioperační a výstupní kontrola dílů u výrobce dílů pro sedačky v Třinci, měření a evidence neshodných výrobků. Třísměnný provoz."
+    "description": "Vstupní, mezioperační a výstupní kontrola dílů u výrobce dílů pro sedačky v Třinci, měření a evidence neshodných výrobků."
    },
    {
     "title": "Svářeč, dovařovač",
     "url": "https://deluwork.cz/nabidky-prace/svarec-dovarovac",
-    "place": "fryčovice",
+    "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Ruční svařování a dovařování dílů u výrobce vlakových sedadel ve Fryčovicích, opravy a začišťování svarů po robotickém svařování. Dvousměnný provoz."
+    "description": "Ruční svařování a dovařování dílů u výrobce vlakových sedadel ve Fryčovicích, opravy a začišťování svarů po robotickém svařování."
    },
    {
     "title": "Skladník / doplňovač s VZV",
     "url": "https://deluwork.cz/nabidky-prace/skladnik-doplnovac-s-vzv",
-    "place": "třinec",
+    "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Skladník s VZV u výrobce dílů pro sedačky v Třinci: příjem a zaskladnění materiálu, zásobování výrobních linek a příprava expedice. Třísměnný provoz."
+    "description": "Skladník s VZV u výrobce dílů pro sedačky v Třinci: příjem a zaskladnění materiálu, zásobování výrobních linek a příprava expedice."
    },
    {
     "title": "Pracovník lakovny a montáže",
@@ -5929,7 +5815,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Lakování a montáž dílů v Třinci: příprava povrchů, práce na lakovací lince a kompletace dílů. Třísměnný provoz."
+    "description": "Lakování a montáž dílů v Třinci: příprava povrchů, práce na lakovací lince a kompletace dílů."
    },
    {
     "title": "Operátor čalounické dílny",
@@ -5937,7 +5823,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Čalounění sedadel u výrobce vlakových sedadel ve Fryčovicích: příprava potahů a výplní, ruční i strojní čalounění. Směnný provoz, příspěvek na dopravu."
+    "description": "Čalounění sedadel u výrobce vlakových sedadel ve Fryčovicích: příprava potahů a výplní, ruční i strojní čalounění."
    },
    {
     "title": "Skladník s VZV",
@@ -5945,7 +5831,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Skladník s VZV u výrobce vlakových sedadel ve Fryčovicích: příjem, vychystávání a nakládka materiálu. Dvousměnný provoz, příspěvek na dopravu."
+    "description": "Skladník s VZV u výrobce vlakových sedadel ve Fryčovicích: příjem, vychystávání a nakládka materiálu."
    },
    {
     "title": "Svářeč",
@@ -5953,15 +5839,15 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Svařování kovových dílů a konstrukcí u výrobce vlakových sedadel ve Fryčovicích podle výkresů. Dvousměnný provoz, příspěvek na dopravu."
+    "description": "Svařování kovových dílů a konstrukcí u výrobce vlakových sedadel ve Fryčovicích podle výkresů."
    },
    {
     "title": "Svářeč",
     "url": "https://deluwork.cz/nabidky-prace/svarec-karvina",
     "place": "Karviná",
-    "contract": "Hlavní pracovní poměr",
+    "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Svařování kovových dílů u výrobce výfuků v Karviné podle výkresové dokumentace, včetně kontroly svarů. Hlavní pracovní poměr, třísměnný provoz."
+    "description": "Svařování kovových dílů u výrobce výfuků v Karviné podle výkresové dokumentace, včetně kontroly svarů."
    },
    {
     "title": "Skladník a manipulant s odpadem",
@@ -5969,15 +5855,15 @@
     "place": "Karviná",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Sklad a odpady u výrobce výfuků v Karviné: příjem a výdej materiálu, třídění a lisování odpadu, práce s VZV. Třísměnný provoz."
+    "description": "Sklad a odpady u výrobce výfuků v Karviné: příjem a výdej materiálu, třídění a lisování odpadu, práce s VZV."
    },
    {
     "title": "Operátor výroby",
     "url": "https://deluwork.cz/nabidky-prace/operator-vyroby-karvina",
     "place": "Karviná",
-    "contract": "Hlavní pracovní poměr",
+    "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních strojů a linek u výrobce výfuků v Karviné, montáž, kontrola a balení dílů. Hlavní pracovní poměr, třísměnný provoz."
+    "description": "Obsluha výrobních strojů a linek u výrobce výfuků v Karviné, montáž, kontrola a balení dílů."
    },
    {
     "title": "Operátor výroby",
@@ -5985,15 +5871,15 @@
     "place": "Chlebovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních strojů a linek u výrobce autodílů v Chlebovicích, montáž a kontrola výrobků. Třísměnný provoz."
+    "description": "Obsluha výrobních strojů a linek u výrobce autodílů v Chlebovicích, montáž a kontrola výrobků."
    },
    {
     "title": "Operátor výroby",
     "url": "https://deluwork.cz/nabidky-prace/operator-vyroby-cesky-tesin",
     "place": "Český Těšín",
-    "contract": "Hlavní pracovní poměr",
-    "shift": "směnný provoz",
-    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně. Hlavní pracovní poměr, směnný provoz, svoz z Karviné a Havířova."
+    "contract": "Pracovní smlouva",
+    "shift": "Směnný provoz",
+    "description": "Obsluha strojů, montáž a kontrola dílů u výrobce autodílů v Českém Těšíně. Hlavní pracovní poměr, svoz z Karviné a Havířova."
    },
    {
     "title": "Operátor výroby",
@@ -6001,7 +5887,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Obsluha výrobních linek a montáž dílů u výrobce dílů pro sedačky v Třinci, včetně kontroly kvality. Třísměnný provoz."
+    "description": "Obsluha výrobních linek a montáž dílů u výrobce dílů pro sedačky v Třinci, včetně kontroly kvality."
    },
    {
     "title": "Skladník, zásobování linek",
@@ -6009,7 +5895,7 @@
     "place": "Třinec",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Skladník u výrobce dílů pro sedačky v Třinci: příjem materiálu, skladový systém a zavážení výrobních linek. Třísměnný provoz."
+    "description": "Skladník u výrobce dílů pro sedačky v Třinci: příjem materiálu, skladový systém a zavážení výrobních linek."
    },
    {
     "title": "Inspektor kvality",
@@ -6017,7 +5903,7 @@
     "place": "Karviná",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Kontrola kvality výrobků u výrobce výfuků v Karviné: vizuální a rozměrová kontrola podle výkresů, práce s měřidly. Třísměnný provoz."
+    "description": "Kontrola kvality výrobků u výrobce výfuků v Karviné: vizuální a rozměrová kontrola podle výkresů, práce s měřidly."
    },
    {
     "title": "Montážní dělník",
@@ -6025,7 +5911,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Montáž vlakových sedadel ve Fryčovicích: předmontáž, finální montáž, kontrola a balení výrobků. Dvousměnný provoz."
+    "description": "Montáž vlakových sedadel ve Fryčovicích: předmontáž, finální montáž, kontrola a balení výrobků."
    },
    {
     "title": "Základač do svařovacího robota",
@@ -6033,7 +5919,7 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Třísměnný provoz",
-    "description": "Zakládání dílů do svařovacího robota u výrobce vlakových sedadel ve Fryčovicích a kontrola svarů. Třísměnný provoz, příspěvek na dopravu."
+    "description": "Zakládání dílů do svařovacího robota u výrobce vlakových sedadel ve Fryčovicích a kontrola svarů."
    },
    {
     "title": "Pracovník lakovny",
@@ -6041,10 +5927,14 @@
     "place": "Fryčovice",
     "contract": "Pracovní smlouva",
     "shift": "Dvousměnný provoz",
-    "description": "Lakovna u výrobce vlakových sedadel ve Fryčovicích: příprava povrchů, lakování a kontrola povrchové úpravy. Dvousměnný provoz, příspěvek na dopravu."
+    "description": "Lakovna u výrobce vlakových sedadel ve Fryčovicích: příprava povrchů, lakování a kontrola povrchové úpravy."
    }
   ],
-  "more": []
+  "more": [
+   "https://deluwork.cz/nabidky-prace?f%5B%5D=shuttle",
+   "https://deluwork.cz/nabidky-prace?f%5B%5D=weekly_advances",
+   "https://deluwork.cz/nabidky-prace?f%5B%5D=immediate_start"
+  ]
  },
  "https://www.velopoli.cz/aktuality": {
   "hash": "1bb911ae4c28e6b4fe66a9e65637076df20ab3d8",
@@ -6466,7 +6356,7 @@
   "more": []
  },
  "https://www.bystrice.cz/urad/uredni-deska/": {
-  "hash": "62481b53883623789f09c87ab48499ce9d15c13a",
+  "hash": "ad424a79667a336a846b5a5a6549f5e77249193c",
   "listings": []
  },
  "https://www.chotebuz.cz/obecni-urad": {
@@ -6488,5 +6378,62 @@
  "https://www.mendelova.cz/mapa-stranek": {
   "hash": "30c048a4736b0fbe0aafbe32ae9ba203121e7098",
   "listings": []
+ },
+ "https://www.bruzovice.cz/obec/novinky/": {
+  "hash": "49d7efea92f51a3f009af0ece5c16119a45fec36",
+  "listings": [
+   {
+    "title": "ÚŘEDNÍK / REFERENT OBECNÍHO ÚŘADU PAZDERNA",
+    "url": "https://www.bruzovice.cz/obec/novinky/obec-pazderna-1597cs.html",
+    "place": "Obecní úřad Pazderna",
+    "contract": "",
+    "shift": "",
+    "description": "Oznámení o vyhlášení výběrového řízení na pozici úředník / referent obecního úřadu Pazderna."
+   },
+   {
+    "title": "účetní - administrativní pracovník",
+    "url": "https://www.bruzovice.cz/obec/novinky/verejna-vyzva-vyberove-rizeni-na-pozici-ucetni-administrativni-pracovnik-horni-domaslavice-1583cs.html",
+    "place": "Horní Domaslavice",
+    "contract": "doba neurčitá",
+    "shift": "",
+    "description": "Veřejná výzva – výběrové řízení na obsazení pracovního místa účetní – administrativní pracovník. Předpokládaný nástup 12/2026, pracovní poměr na dobu neurčitou s 4měsíční zkušební dobou."
+   }
+  ],
+  "more": [
+   "https://www.bruzovice.cz/obec/novinky/?page=all"
+  ]
+ },
+ "https://www.skola-sedliste.cz/zs/novinky": {
+  "hash": "ae5d9599d8283aeba2070e8b96830acf93aeba4c",
+  "listings": [
+   {
+    "title": "uklízečka",
+    "url": "https://www.skola-sedliste.cz/prispevky/nabidka-pracovniho-mista---uklizecka-2092",
+    "place": "",
+    "contract": "plný pracovní úvazek",
+    "shift": "odpolední hodiny od 13:00 do 21:30",
+    "description": "Nabízíme pracovní místo uklízečky na plný pracovní úvazek jako zástup za dočasnou pracovní neschopnost s nástupem od 4. 1. 2027. Předpokládaná doba zaměstnání je jeden rok."
+   }
+  ],
+  "more": []
+ },
+ "https://www.skola-sedliste.cz/ms/novinky": {
+  "hash": "d2c3f5e598da54817dbac95eb07c5d3b35c63637",
+  "listings": [],
+  "more": []
+ },
+ "https://www.zusfm.cz/aktuality": {
+  "hash": "e80d05a7a124f919e3306cc7b6db6c77afc27294",
+  "listings": [
+   {
+    "title": "Učitel/učitelka hry na elektrickou kytaru",
+    "url": "https://www.zusfm.cz/aktuality/vyberove-rizeni-ucitelucitelka-hry-na-elektrickou-kytaru",
+    "place": "Frýdek-Místek",
+    "contract": "",
+    "shift": "",
+    "description": "Hledáme nového kolegu či kolegyni do našeho pedagogického týmu na pozici učitel/učitelka hry na elektrickou kytaru."
+   }
+  ],
+  "more": []
  }
 }
